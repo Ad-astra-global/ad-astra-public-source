@@ -16,8 +16,22 @@
   if(!ctx){caption.textContent="3D visualization unavailable. Synthetic dataset description remains available.";return;}
   const motion=window.matchMedia("(prefers-reduced-motion: reduce)");
   const saveData=!!navigator.connection?.saveData;
-  let yaw=.58,step=0,playing=false,raf=0,lastTime=0;
+  const CAMERA_STORAGE_KEY='ad-astra-camera-state-v1';
+  const clamp=(value,min,max)=>Math.max(min,Math.min(max,value));
+  function readCameraState(){
+    try{
+      const state=JSON.parse(sessionStorage.getItem(CAMERA_STORAGE_KEY)||'null');
+      if(!state||![state.yaw,state.pitch,state.zoom].every(Number.isFinite))return null;
+      return {yaw:clamp(state.yaw,-3.1,3.1),pitch:clamp(state.pitch,-0.72,0.72),zoom:clamp(state.zoom,0.72,1.42)};
+    }catch{return null;}
+  }
+  let camera=readCameraState();
+  let yaw=camera?.yaw??.58,pitch=camera?.pitch??.54,zoom=camera?.zoom??1;
+  let step=0,playing=false,raf=0,lastTime=0;
   let width=0,height=0,dpr=1;
+  function saveCameraState(){
+    try{sessionStorage.setItem(CAMERA_STORAGE_KEY,JSON.stringify({yaw,pitch,zoom}));}catch{}
+  }
   function resize(){
     const bounds=canvas.getBoundingClientRect();
     width=Math.max(200,Math.round(bounds.width));
@@ -40,10 +54,10 @@
     const gradient=ctx.createLinearGradient(0,0,0,height);
     gradient.addColorStop(0,"#061726");gradient.addColorStop(1,"#0e2a3a");
     ctx.fillStyle=gradient;ctx.fillRect(0,0,width,height);
-    const scale=Math.min(width*.30,height*.52);
+    const scale=Math.min(width*.30,height*.52)*zoom;
     const centerX=width*.51,centerY=height*.57;
     const points=frame.points.map(p=>{
-      const projected=model.project(p,yaw,.54);
+      const projected=model.project(p,yaw,pitch);
       return {x:centerX+projected.x*scale,y:centerY-projected.y*scale,depth:projected.depth,height:p.y};
     });
     const idx=(row,col)=>row*(frame.resolution+1)+col;
@@ -84,8 +98,8 @@
     raf=requestAnimationFrame(animate);
   }
   time.addEventListener("input",()=>{stop();step=Number(time.value);draw();});
-  rotateLeft.addEventListener("click",()=>{yaw=Math.max(-3.1,yaw-.25);draw();});
-  rotateRight.addEventListener("click",()=>{yaw=Math.min(3.1,yaw+.25);draw();});
+  rotateLeft.addEventListener("click",()=>{yaw=Math.max(-3.1,yaw-.25);saveCameraState();draw();});
+  rotateRight.addEventListener("click",()=>{yaw=Math.min(3.1,yaw+.25);saveCameraState();draw();});
   toggle.addEventListener("click",()=>{
     if(playing){stop();return;}
     if(motion.matches||saveData){caption.textContent="Animation disabled by reduced-motion or data-saver preference. Manual time controls remain available.";return;}
