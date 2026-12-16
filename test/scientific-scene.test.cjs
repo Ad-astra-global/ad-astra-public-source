@@ -27,7 +27,9 @@ test('scientific viewport has keyboard, time and numeric alternative with no liv
  assert.match(js,/prefers-reduced-motion: reduce/);
  assert.match(js,/navigator\.connection\?\.saveData/);
  assert.match(js,/cancelAnimationFrame/);
- assert.doesNotMatch(js,/fetch\s*\(|XMLHttpRequest|WebSocket|localStorage|sessionStorage|sendBeacon/);
+ assert.match(js,/CAMERA_STORAGE_KEY=['"]ad-astra-camera-state-v1['"]/);
+ assert.equal((js.match(/sessionStorage\.(?:getItem|setItem)\(/g)||[]).length,2);
+ assert.doesNotMatch(js,/fetch\s*\(|XMLHttpRequest|WebSocket|localStorage|sendBeacon/);
  const source=read('scientific/scene-model.js');
  assert.doesNotMatch(source,/fetch\s*\(|XMLHttpRequest|WebSocket|localStorage|sessionStorage|sendBeacon/);
 });
