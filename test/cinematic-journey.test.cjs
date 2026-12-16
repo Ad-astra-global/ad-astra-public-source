@@ -26,4 +26,16 @@ test('shared cinematic journey is the first-class staging visual',()=>{
   assert.match(engine,/wheel/);
   assert.match(engine,/IntersectionObserver/);
   assert.match(engine,/static fallback/);
+  assert.match(engine,/CAMERA_STORAGE_KEY='ad-astra-camera-state-v1'/);
+  assert.match(engine,/sessionStorage\.setItem\(CAMERA_STORAGE_KEY/);
+  assert.match(engine,/updateScene\(button\.dataset\.cinematicLayer,'control'\)/);
+  assert.match(engine,/document\.addEventListener\('play',stopRender,true\)/);
+  assert.match(engine,/document\.addEventListener\('pause',startRender,true\)/);
+  const science=fs.readFileSync(path.join(root,'scientific','viewer.js'),'utf8');
+  assert.match(science,/sessionStorage\.getItem\(CAMERA_STORAGE_KEY/);
+  assert.match(science,/model\.project\(p,yaw,pitch\)/);
+  const evolution=fs.readFileSync(path.join(root,'graphics','evolution.js'),'utf8');
+  assert.match(evolution,/sessionStorage\.getItem\(storageKey\)/);
+  assert.match(evolution,/host\.dataset\.cinematicScene=String\(scene\.index\)/);
+  assert.doesNotMatch(evolution, /\.click\(/);
 });
