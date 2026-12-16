@@ -181,7 +181,8 @@ function updateReading() {
   progress.style.transform = `scaleX(${available > 0 ? Math.min(1, Math.max(0, scrollY / available)) : 0})`;
   const active = [...sections].reverse().find(section => section.getBoundingClientRect().top <= innerHeight * 0.4) || sections[0];
   document.body.dataset.activeScene = active.dataset.scene;
-  document.getElementById('scene-label').textContent = `${active.dataset.sceneIndex} / ${sceneNames[active.dataset.scene]}`;
+  const sceneLabel = document.getElementById('scene-label');
+  if (sceneLabel) sceneLabel.textContent = `${active.dataset.sceneIndex} / ${sceneNames[active.dataset.scene]}`;
   chapters.forEach(link => {if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current');});
 }
 window.addEventListener('scroll', () => {if (!scrollFrame) scrollFrame = requestAnimationFrame(updateReading);}, {passive:true});
