@@ -212,6 +212,12 @@
   document.addEventListener('pause',startRender,true);
   document.addEventListener('ended',startRender,true);
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stopRender();else startRender();});
+  if('MutationObserver' in window){
+    const pauseObserver=new MutationObserver(()=>{
+      if(document.body.classList.contains('paused'))stopRender();else startRender();
+    });
+    pauseObserver.observe(document.body,{attributes:true,attributeFilter:['class']});
+  }
   const start=()=>{
     try{
       gl=canvas.getContext('webgl2',{alpha:true,antialias:false,depth:false,preserveDrawingBuffer:false,powerPreference:'high-performance'});
