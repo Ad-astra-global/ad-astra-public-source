@@ -31,6 +31,7 @@ test('shared cinematic journey is the first-class staging visual',()=>{
   assert.match(engine,/updateScene\(button\.dataset\.cinematicLayer,'control'\)/);
   assert.match(engine,/document\.addEventListener\('play',stopRender,true\)/);
   assert.match(engine,/document\.addEventListener\('pause',startRender,true\)/);
+  assert.match(engine,/pauseObserver\.observe\(document\.body/);
   const science=fs.readFileSync(path.join(root,'scientific','viewer.js'),'utf8');
   assert.match(science,/sessionStorage\.getItem\(CAMERA_STORAGE_KEY/);
   assert.match(science,/model\.project\(p,yaw,pitch\)/);
