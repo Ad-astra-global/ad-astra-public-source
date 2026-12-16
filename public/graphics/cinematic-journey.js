@@ -130,6 +130,19 @@
   let scene=0,yaw=-0.16,pitch=0.06,zoom=1.0,energy=0.4,visible=true;
   let dragging=false,lastX=0,lastY=0;
   const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+  const CAMERA_STORAGE_KEY='ad-astra-camera-state-v1';
+  function readCameraState(){
+    try{
+      const state=JSON.parse(sessionStorage.getItem(CAMERA_STORAGE_KEY)||'null');
+      if(!state||![state.yaw,state.pitch,state.zoom].every(Number.isFinite))return null;
+      return {yaw:clamp(state.yaw,-3.1,3.1),pitch:clamp(state.pitch,-0.72,0.72),zoom:clamp(state.zoom,0.72,1.42)};
+    }catch{return null;}
+  }
+  function saveCameraState(){
+    try{sessionStorage.setItem(CAMERA_STORAGE_KEY,JSON.stringify({yaw,pitch,zoom}));}catch{}
+  }
+  const savedCamera=readCameraState();
+  if(savedCamera){yaw=savedCamera.yaw;pitch=savedCamera.pitch;zoom=savedCamera.zoom;}
   const sceneFromName=(name)=>{
     const value=String(name||'').toLowerCase();
     if(/science|product|horizon|approach|experience|knowledge/.test(value))return 1;
@@ -141,6 +154,7 @@
   };
   const updateScene=(next,source='control')=>{
     scene=clamp(Number(next)||0,0,2);
+    try{sessionStorage.setItem('ad-astra-graphics-scene-v1',['arrival','science','solutions'][scene]);}catch{}
     host.dataset.cinematicScene=String(scene);
     host.dataset.cinematicLabel=scenes[scene].label;
     host.dispatchEvent(new CustomEvent('ad-astra:scene-change',{detail:{index:scene,source}}));
@@ -184,11 +198,20 @@
     gl.uniform1f(uniforms.energy,energy);
     gl.drawArrays(gl.TRIANGLES,0,3);
   };
+  const canAnimate=()=>!document.hidden&&visible&&!document.body.classList.contains('paused')&&!reduced.matches&&!saveData&&
+    ![...document.querySelectorAll('video')].some(video=>!video.paused&&!video.ended);
   const render=(now)=>{
     if(!frame)return;
-    if(!document.hidden&&visible&&!document.body.classList.contains('paused')&&!reduced.matches&&!saveData)draw(now);
+    if(!canAnimate()){frame=0;return;}
+    draw(now);
     frame=requestAnimationFrame(render);
   };
+  const stopRender=()=>{if(frame)cancelAnimationFrame(frame);frame=0;};
+  const startRender=()=>{if(!frame&&gl&&program&&canAnimate())frame=requestAnimationFrame(render);};
+  document.addEventListener('play',stopRender,true);
+  document.addEventListener('pause',startRender,true);
+  document.addEventListener('ended',startRender,true);
+  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopRender();else startRender();});
   const start=()=>{
     try{
       gl=canvas.getContext('webgl2',{alpha:true,antialias:false,depth:false,preserveDrawingBuffer:false,powerPreference:'high-performance'});
@@ -224,19 +247,19 @@
         const rect=canvas.getBoundingClientRect();
         energy=clamp((event.clientX-rect.left)/Math.max(rect.width,1),0.15,1.0);
         if(!dragging)return;
-        yaw+=((event.clientX-lastX)/Math.max(rect.width,1))*2.6;
+        yaw=clamp(yaw+((event.clientX-lastX)/Math.max(rect.width,1))*2.6,-3.1,3.1);
         pitch=clamp(pitch+((event.clientY-lastY)/Math.max(rect.height,1))*2.0,-0.72,0.72);
-        lastX=event.clientX;lastY=event.clientY;draw(performance.now());
+        lastX=event.clientX;lastY=event.clientY;saveCameraState();draw(performance.now());
       });
       const endDrag=event=>{dragging=false;canvas.releasePointerCapture?.(event.pointerId);canvas.classList.remove('is-dragging');};
       canvas.addEventListener('pointerup',endDrag);canvas.addEventListener('pointercancel',endDrag);
       canvas.addEventListener('wheel',event=>{
         if (!event.shiftKey) return;
-        event.preventDefault();zoom=clamp(zoom-event.deltaY*0.0008,0.72,1.42);draw(performance.now());
+        event.preventDefault();zoom=clamp(zoom-event.deltaY*0.0008,0.72,1.42);saveCameraState();draw(performance.now());
       },{passive:false});
       
       if('ResizeObserver' in window)new ResizeObserver(resize).observe(host);else window.addEventListener('resize',resize,{passive:true});
-      if ('IntersectionObserver' in window) new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }).observe(host);
+      if ('IntersectionObserver' in window) new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; if(visible)startRender();else stopRender(); }).observe(host);
       const sections=[...document.querySelectorAll('[data-scene]')];
       if('IntersectionObserver' in window&&sections.length){
         const observer=new IntersectionObserver(entries=>{
@@ -246,11 +269,11 @@
         sections.forEach(section=>observer.observe(section));
       }
       window.addEventListener('resize',resize,{passive:true});
-      reduced.addEventListener?.('change',()=>{if(reduced.matches)draw(0);});
+      reduced.addEventListener?.('change',()=>{if(reduced.matches){stopRender();draw(0);}else startRender();});
       host.classList.add('cinematic-ready');
       updateScene(host.dataset.cinematicScene||0,'control');
       resize();
-      if(!reduced.matches&&!saveData){frame=requestAnimationFrame(render);}else setStatus(labels[scene]+' · static fallback for this device preference');
+      if(!reduced.matches&&!saveData){startRender();}else setStatus(labels[scene]+' · static fallback for this device preference');
     }catch(error){
       host.classList.add('cinematic-fallback');
       setStatus('WebGL2 is unavailable. Static cinematic fallback remains available.');
@@ -260,6 +283,7 @@
   for (const button of buttons) {
     button.addEventListener('click', () => {
       if (reduced.matches || saveData) {
+        updateScene(button.dataset.cinematicLayer,'control');
         setStatus('Still image shown for your motion or data preference.');
         return;
       }
