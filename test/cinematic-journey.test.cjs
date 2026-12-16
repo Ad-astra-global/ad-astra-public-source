@@ -36,6 +36,6 @@ test('shared cinematic journey is the first-class staging visual',()=>{
   assert.match(science,/model\.project\(p,yaw,pitch\)/);
   const evolution=fs.readFileSync(path.join(root,'graphics','evolution.js'),'utf8');
   assert.match(evolution,/sessionStorage\.getItem\(storageKey\)/);
-  assert.match(evolution,/host\.dataset\.cinematicScene=String\(scene\.index\)/);
+  assert.match(evolution,/host\.dataset\.cinematicScene\s*=\s*String\(scene\.index\)/);
   assert.doesNotMatch(evolution, /\.click\(/);
 });
