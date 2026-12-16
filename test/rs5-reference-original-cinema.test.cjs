@@ -34,6 +34,8 @@ test('DJI reference is interaction inspiration only; Ad Astra uses its original 
  assert.match(cinema,/src="\/assets\/ad-astra-horizon-motion\.mp4"/);
  assert.match(cinema,/src="\/assets\/ad-astra-horizon-motion\.vtt"/);
  assert.match(cinema,/poster="\/assets\/astra-lumen-neural-horizon\.png"/);
+ assert.match(cinema,/Media rights review remains pending/);
+ assert.doesNotMatch(cinema,/from approved website assets/);
 });
 test('film modal is explicitly activated, accessible and stops playback on close',()=>{
  assert.match(cinema,/<dialog id="experience-film"/);
