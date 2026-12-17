@@ -8,8 +8,9 @@ test('seven-system canonical browser compiler matches server-reviewed compiler',
  const server=read('lib/graphics-intelligence-core.cjs');
  const browser=read('public/graphics/core.js');
  const original='module.exports={GRAPHICS_CORE_VERSION,SYSTEMS,VISUAL_TOKENS,CORE_SCENES,compileScene,buildGraphicsAtlas,validateScene};';
+ const lineBreak=server.includes('\r\n')?'\r\n':'\n';
  assert.ok(server.includes(original));
- assert.equal(browser,'/* Public-safe mirror of the canonical Graphics Intelligence Core. Test requires exact source equivalence except export. No tenant data. */\n'+server.replace(original,'window.AdAstraGraphicsCore=Object.freeze({GRAPHICS_CORE_VERSION,SYSTEMS,VISUAL_TOKENS,CORE_SCENES,compileScene,buildGraphicsAtlas,validateScene});'));
+ assert.equal(browser,'/* Public-safe mirror of the canonical Graphics Intelligence Core. Test requires exact source equivalence except export. No tenant data. */'+lineBreak+server.replace(original,'window.AdAstraGraphicsCore=Object.freeze({GRAPHICS_CORE_VERSION,SYSTEMS,VISUAL_TOKENS,CORE_SCENES,compileScene,buildGraphicsAtlas,validateScene});'));
  const core=require('../lib/graphics-intelligence-core.cjs');
  assert.equal(core.buildGraphicsAtlas().scenes.length,7);
 });
