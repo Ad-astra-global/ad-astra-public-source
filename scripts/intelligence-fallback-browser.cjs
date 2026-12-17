@@ -52,7 +52,11 @@ async function main() {
         const errors = [], backendRequests = [], blockedExternalAssets = [];
         await context.route('**/*', route => {
           const request = route.request(), url = new URL(request.url());
-          if (url.pathname.startsWith('/api/') || request.method() !== 'GET' || ['fetch', 'xhr', 'websocket'].includes(request.resourceType())) {
+          const localStaticManifest = request.method() === 'GET' && url.origin === origin &&
+            url.pathname === '/graphics/evolution-manifest.json' && url.search === '' &&
+            request.resourceType() === 'fetch';
+          if (url.pathname.startsWith('/api/') || request.method() !== 'GET' ||
+              (!localStaticManifest && ['fetch', 'xhr', 'websocket'].includes(request.resourceType()))) {
             backendRequests.push({ method: request.method(), origin: url.origin, path: url.pathname, resourceType: request.resourceType() });
             return route.abort();
           }

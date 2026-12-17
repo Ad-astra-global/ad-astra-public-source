@@ -102,7 +102,9 @@ function syncMotion() {
   const permitted = !motionPaused && !document.hidden && !(filmDialog && filmDialog.open);
   document.body.classList.toggle('motion-suspended', !permitted);
   motionVideos.forEach(video => {
-    if (!permitted || !visibleVideos.has(video) || video.dataset.failed === 'true') {video.pause(); return;}
+    const spatialMode = video.hasAttribute('data-cinema-film') &&
+      document.querySelector('.hero-cinema-v3')?.dataset.cinemaMode === 'spatial';
+    if (!permitted || spatialMode || !visibleVideos.has(video) || video.dataset.failed === 'true') {video.pause(); return;}
     // The Runway hero is a camera approach, not a seamless loop. Hold its last frame.
     if (video.ended && !video.loop) return;
     video.play().catch(error => {
@@ -131,6 +133,7 @@ motionButton.addEventListener('click', () => {
 });
 reducedMotion.addEventListener('change', event => {motionPaused = event.matches; syncMotion();});
 document.addEventListener('visibilitychange', syncMotion);
+document.addEventListener('ad-astra:cinema-mode-change', syncMotion);
 syncMotion();
 
 // Film premiere is withheld until final audiovisual acceptance.
@@ -178,7 +181,8 @@ function updateReading() {
   progress.style.transform = `scaleX(${available > 0 ? Math.min(1, Math.max(0, scrollY / available)) : 0})`;
   const active = [...sections].reverse().find(section => section.getBoundingClientRect().top <= innerHeight * 0.4) || sections[0];
   document.body.dataset.activeScene = active.dataset.scene;
-  document.getElementById('scene-label').textContent = `${active.dataset.sceneIndex} / ${sceneNames[active.dataset.scene]}`;
+  const sceneLabel = document.getElementById('scene-label');
+  if (sceneLabel) sceneLabel.textContent = `${active.dataset.sceneIndex} / ${sceneNames[active.dataset.scene]}`;
   chapters.forEach(link => {if (link.hash === '#' + active.id) link.setAttribute('aria-current', 'location'); else link.removeAttribute('aria-current');});
 }
 window.addEventListener('scroll', () => {if (!scrollFrame) scrollFrame = requestAnimationFrame(updateReading);}, {passive:true});
