@@ -8,7 +8,7 @@ const surfaces=[
   ['about','arrival'],['agent','intelligence'],['company','arrival'],['film','arrival'],
   ['markets','arrival'],['platform-preview','arrival'],['pricing','arrival'],['services','arrival'],
   ['knowledge','intelligence'],['life','life'],['products','products'],['workspace','workspace'],
-  ['journey','arrival'],['scientific','products']
+  ['journey','arrival'],['scientific','products'],['experience','arrival']
 ];
 
 test('public surfaces share one governed journey navigation',()=>{
