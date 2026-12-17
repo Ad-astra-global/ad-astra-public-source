@@ -11,13 +11,19 @@ http.createServer((req, res) => {
   let pathname;
   try { pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname); }
   catch { res.writeHead(400); return res.end(); }
+  if (pathname.includes('\0')) {res.writeHead(400); return res.end('Invalid path');}
   if (pathname.startsWith('/api/')) {
     res.writeHead(503, {'Content-Type':'application/json'});
     return res.end(JSON.stringify({available:false, error:'Local static preview. Customer services are available only through the deployed workspace.'}));
   }
-  let file = path.resolve(root, '.' + pathname);
-  if (!file.startsWith(root + path.sep) && file !== root) {res.writeHead(403); return res.end();}
-  if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
+  let file;
+  try {
+    file = path.resolve(root, '.' + pathname);
+    if (!file.startsWith(root + path.sep) && file !== root) {res.writeHead(403); return res.end();}
+    if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
+  } catch {
+    res.writeHead(400); return res.end('Invalid path');
+  }
   fs.stat(file, (error, stat) => {
     if (error || !stat.isFile()) {res.writeHead(404); return res.end('Not found');}
     res.setHeader('Content-Type', types[path.extname(file)] || 'application/octet-stream');
