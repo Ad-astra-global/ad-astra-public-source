@@ -23,6 +23,14 @@ test('public entry keeps canonical, accessibility and anchor destinations', () =
   assert.doesNotMatch(html, /href=["']javascript:/i);
 });
 
+test('mobile navigation keeps every drawer label legible on its dark background', () => {
+  const refresh = fs.readFileSync(path.join(root, 'public/site-refresh.css'), 'utf8');
+  assert.match(refresh, /#mobile-nav\{[^}]*background:#091a29/);
+  assert.match(refresh, /#mobile-nav \.mobile-primary\{[^}]*color:#eff6fb/);
+  assert.match(refresh, /#mobile-nav summary\{[^}]*color:#eff6fb/);
+  assert.match(refresh, /#mobile-nav details a\{[^}]*color:#b9ceda/);
+});
+
 test('API and private routes remain nonindexed by deployment policy', () => {
   const config = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
   assert.equal(config.git.deploymentEnabled, false);
