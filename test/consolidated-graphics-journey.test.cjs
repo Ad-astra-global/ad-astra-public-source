@@ -4,12 +4,13 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs'),path=require('node:path');
 const root=path.join(__dirname,'..');
 const read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const normalizeEol=value=>value.replace(/\r\n/g,'\n');
 test('seven-system canonical browser compiler matches server-reviewed compiler',()=>{
  const server=read('lib/graphics-intelligence-core.cjs');
  const browser=read('public/graphics/core.js');
  const original='module.exports={GRAPHICS_CORE_VERSION,SYSTEMS,VISUAL_TOKENS,CORE_SCENES,compileScene,buildGraphicsAtlas,validateScene};';
  assert.ok(server.includes(original));
- assert.equal(browser,'/* Public-safe mirror of the canonical Graphics Intelligence Core. Test requires exact source equivalence except export. No tenant data. */\n'+server.replace(original,'window.AdAstraGraphicsCore=Object.freeze({GRAPHICS_CORE_VERSION,SYSTEMS,VISUAL_TOKENS,CORE_SCENES,compileScene,buildGraphicsAtlas,validateScene});'));
+ assert.equal(normalizeEol(browser),'/* Public-safe mirror of the canonical Graphics Intelligence Core. Test requires exact source equivalence except export. No tenant data. */\n'+normalizeEol(server).replace(original,'window.AdAstraGraphicsCore=Object.freeze({GRAPHICS_CORE_VERSION,SYSTEMS,VISUAL_TOKENS,CORE_SCENES,compileScene,buildGraphicsAtlas,validateScene});'));
  const core=require('../lib/graphics-intelligence-core.cjs');
  assert.equal(core.buildGraphicsAtlas().scenes.length,7);
 });
