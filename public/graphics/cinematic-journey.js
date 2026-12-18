@@ -129,6 +129,7 @@
 
   let gl=null,program=null,buffer=null,uniforms=null,frame=0;
   let scene=0,yaw=-0.16,pitch=0.06,zoom=1.0,energy=0.4,visible=true;
+  let observerInitialized=false,pendingSceneSelection=false;
   let dragging=false,lastX=0,lastY=0;
   const clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
   const sceneFromName=(name)=>{
@@ -269,6 +270,10 @@
       const sections=[...document.querySelectorAll('[data-scene]')];
       if('IntersectionObserver' in window&&sections.length){
         const observer=new IntersectionObserver(entries=>{
+          if(!observerInitialized){
+            observerInitialized=true;
+            if(pendingSceneSelection){pendingSceneSelection=false;return;}
+          }
           const current=entries.filter(entry=>entry.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
           if(current)updateScene(current.target.dataset.cinematicScene||sceneFromName(current.target.dataset.scene),'scroll');
         },{threshold:[0.28,0.55,0.8]});
@@ -294,6 +299,7 @@
   for (const button of buttons) {
     button.addEventListener('click',()=>{
       const index=Number(button.dataset.cinematicLayer);
+      pendingSceneSelection=true;
       if(!reduced.matches&&!saveData&&!gl&&!host.classList.contains('cinematic-fallback'))start();
       updateScene(index,'control');
     });
