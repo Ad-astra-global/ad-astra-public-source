@@ -33,7 +33,11 @@
     "route": "/workspace/",
     "api": "/api/workspace",
     "protocol": "ad-astra-customer-workspace/v1",
-    "products": ["day", "learn", "career"],
+    "products": [
+      "day",
+      "learn",
+      "career"
+    ],
     "persistence": "canonical-customer-runtime",
     "executionAuthority": "server-verified-membership-subscription-release-and-budget",
     "productionAccepted": false
@@ -72,5 +76,48 @@
   },
   "dailyModelBudgetUSD": 10,
   "rollbackBaseline": "dpl_GUQqWJ3jTy9f73XqfQFvmbqhnHUy",
-  "source": "isolated AD ASTRA source; see route release evidence"
+  "source": "isolated AD ASTRA source; see route release evidence",
+  "revenueCatalog": {
+    "schema": "ad-astra/global-revenue-catalog/v1",
+    "route": "/products/revenue-catalog.json",
+    "products": 4,
+    "solutions": 4,
+    "activation": "qualification-gated",
+    "checkoutEnabled": false,
+    "paymentCollectionEnabled": false,
+    "productionAccepted": false,
+    "regionalMultiplierPolicy": "global base with 1.1x pinned regional review",
+    "plans": [
+      "free",
+      "pro",
+      "api",
+      "enterprise"
+    ],
+    "workspaceBindings": [
+      {
+        "productId": "astra-lumen",
+        "runtimeProductId": "learn",
+        "route": "/workspace/?product=learn",
+        "status": "preview-bound"
+      },
+      {
+        "productId": "beyond-physics",
+        "runtimeProductId": null,
+        "route": "/products/",
+        "status": "catalog-only"
+      },
+      {
+        "productId": "neural-visual-experience",
+        "runtimeProductId": null,
+        "route": "/products/",
+        "status": "catalog-only"
+      },
+      {
+        "productId": "governed-workflows",
+        "runtimeProductId": null,
+        "route": "/services/",
+        "status": "catalog-only"
+      }
+    ]
+  }
 }

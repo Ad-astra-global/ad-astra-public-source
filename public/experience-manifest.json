@@ -128,5 +128,58 @@
     "customerPortal": "authenticated-preview",
     "neuralArtwork": "public-static-preview-private-generation",
     "video": "public-motion-study-premiere-gated"
+  },
+  "revenueProducts": {
+    "contract": "ad-astra/global-revenue-catalog/v1",
+    "route": "/products/revenue-catalog.json",
+    "directions": [
+      "beyond-physics",
+      "astra-lumen",
+      "neural-visual-experience",
+      "governed-workflows"
+    ],
+    "solutionFamilies": [
+      "personal-intelligence",
+      "team-knowledge",
+      "enterprise-governance",
+      "federal-readiness"
+    ],
+    "commercialActivation": "qualification-gated",
+    "checkoutEnabled": false,
+    "paymentCollectionEnabled": false,
+    "productionAccepted": false,
+    "canonicalPublicModelName": "Astra Polaris",
+    "plans": [
+      "free",
+      "pro",
+      "api",
+      "enterprise"
+    ],
+    "workspaceBindings": [
+      {
+        "productId": "astra-lumen",
+        "runtimeProductId": "learn",
+        "route": "/workspace/?product=learn",
+        "status": "preview-bound"
+      },
+      {
+        "productId": "beyond-physics",
+        "runtimeProductId": null,
+        "route": "/products/",
+        "status": "catalog-only"
+      },
+      {
+        "productId": "neural-visual-experience",
+        "runtimeProductId": null,
+        "route": "/products/",
+        "status": "catalog-only"
+      },
+      {
+        "productId": "governed-workflows",
+        "runtimeProductId": null,
+        "route": "/services/",
+        "status": "catalog-only"
+      }
+    ]
   }
 }
