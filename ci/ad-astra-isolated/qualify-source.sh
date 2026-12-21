@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-sha='f5c12b09a63b3f5bf1dc5b19141b1798a4f3cfac'
+sha='ee9920730ca664eee3c90141505a951827bed803'
 repo=${1:?Pass the path to the Public Source checkout}
 node_bin="$(command -v node)"
 [[ "$node_bin" = /* && "$("$node_bin" --version)" = v24.* ]] || { echo 'Node 24 is required'; exit 1; }
