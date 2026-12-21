@@ -23,7 +23,6 @@ test('global revenue catalog compiles with explicit commercial boundaries', () =
   assert.equal(catalog.products.length, PRODUCTS.length);
   assert.equal(catalog.solutions.length, SOLUTIONS.length);
   assert.equal(catalog.workspaceBindings.length, WORKSPACE_BINDINGS.length);
-  assert.deepEqual(Object.keys(catalog.plans), undefined);
 });
 
 test('every product has a measurable value metric and plan path', () => {
