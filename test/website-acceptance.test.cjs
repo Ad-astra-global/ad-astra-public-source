@@ -14,7 +14,7 @@ test('public entry does not misrepresent a paused intelligence engine as live', 
 });
 
 test('public entry keeps canonical, accessibility and anchor destinations', () => {
-  assert.match(html, /<link rel="canonical" href="https:\/\/adastra\.global\/"/);
+  assert.match(html, /<link rel="canonical" href="https:\/\/www\.adastra\.global\/"/);
   assert.match(html, /<a class="skip" href="#main">Skip to content<\/a>/);
   assert.match(html, /<main\b[^>]*id="main"/);
   const ids = new Set([...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]));

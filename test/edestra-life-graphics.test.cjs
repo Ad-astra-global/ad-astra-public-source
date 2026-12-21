@@ -11,7 +11,7 @@ const release = JSON.parse(fs.readFileSync(path.join(root,'public/release-manife
 test('Life candidate has exactly one governed public experience and does not claim release', () => {
   assert.match(life,/name="robots" content="noindex,follow"/);
   assert.match(life,/Preview candidate/);
-  assert.match(life,/rel="canonical" href="https:\/\/adastra\.global\/life\/"/);
+  assert.match(life,/rel="canonical" href="https:\/\/www\.adastra\.global\/life\/"/);
   assert.equal(release.publicLaunchEnabled,false);
   assert.equal(release.engineAvailable,false);
 });

@@ -173,7 +173,7 @@ test('canonical runtime failure never automatically retries or refunds ambiguous
 });
 test('status requires the same customer runtime and never performs model or quota work',async()=>{
  const anonymous=response();await status({method:'GET'},anonymous);assert.equal(anonymous.body.available,false);assert.deepEqual(Object.keys(anonymous.body).sort(),['available','message']);assert.equal(calls.length,0);
- const signed=response();await status({method:'GET',headers:{authorization:'Bearer '+token()}},signed);assert.equal(signed.body.available,true);assert.deepEqual(actions(),['status']);
+ const signed=response();await status({method:'GET',headers:{host:'adastra.global',authorization:'Bearer '+token()}},signed);assert.equal(signed.body.available,true);assert.deepEqual(actions(),['status']);
  assert.ok(!calls.some(c=>c.url==='https://redis.invalid'));
  process.env.AD_ASTRA_SECURITY_REVIEW_APPROVED='false';const held=response();await status({method:'GET'},held);assert.equal(held.body.available,false);
 });
@@ -196,6 +196,19 @@ test('return paths reject external URLs and preserve only authorized workspace s
  assert.equal(safe('/workspace/?session=not-an-id'),'/workspace/');
  assert.equal(safe('/knowledge/?mode=learn#ask-ad-astra'),'/knowledge/?mode=learn#ask-ad-astra');
  assert.equal(safe('/account/billing/?return=https://evil.example'),'/account/billing/');
+});
+test('www can authenticate only with its own authorized party and matching origin',async()=>{
+ const session=require('../api/session');
+ const headers={host:'www.adastra.global',origin:'https://www.adastra.global','x-ad-astra-request':'public-v1',authorization:'Bearer '+token({azp:'https://www.adastra.global'})};
+ for(const [overrides,code] of [
+  [{},200],
+  [{authorization:'Bearer '+token()},401],
+  [{origin:'https://adastra.global'},403]
+ ]){
+  const res=response(); await session({method:'POST',headers:{...headers,...overrides}},res);
+  assert.equal(res.statusCode,code);
+ }
+ assert.deepEqual(actions(),[]);
 });
 test('session handshake verifies identity without runtime or quota access',async()=>{
  const session=require('../api/session');

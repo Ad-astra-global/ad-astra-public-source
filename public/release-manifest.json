@@ -1,6 +1,6 @@
 {
   "release": "ad-astra-california-canary-2026-11-11",
-  "canonical": "https://adastra.global/",
+  "canonical": "https://www.adastra.global/",
   "releaseScope": "public-site-and-governed-workspace-candidate",
   "routeEvidenceFile": "route-release-evidence.json",
   "publicLaunchEnabled": false,
