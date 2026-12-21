@@ -30,3 +30,24 @@ test('public status strips provider configuration and requires complete producti
  const held=await responseFor('production',fixture);assert.equal(held.body.available,false,'An unaccepted customer usage bridge must prevent availability claims');
  const original=gates.workspaceReady;try{gates.workspaceReady=()=>true;const ready=await responseFor('production',fixture);assert.equal(ready.body.available,true);}finally{gates.workspaceReady=original;}
 });
+
+test('preview and held runtime never contact the subscription provider',async()=>{
+ const original={fetch:global.fetch,gate:gates.workspaceReady,environment:process.env.AD_ASTRA_SUBSCRIPTION_ENVIRONMENT};
+ let calls=0;
+ global.fetch=async()=>{calls++;throw Error('unexpected provider access');};
+ try{
+  for(const [selector,ready] of [['development',true],['production',false]]){
+   process.env.AD_ASTRA_SUBSCRIPTION_ENVIRONMENT=selector;
+   gates.workspaceReady=()=>ready;
+   let status,body;
+   await handler({method:'GET'},{setHeader(){},set statusCode(x){status=x;},end(x){body=JSON.parse(x);}});
+   assert.equal(status,503);
+   assert.deepEqual(body,{market:'US-CA',available:false});
+  }
+  assert.equal(calls,0,'held routes must not attempt an upstream request');
+ }finally{
+  global.fetch=original.fetch;gates.workspaceReady=original.gate;
+  if(original.environment===undefined)delete process.env.AD_ASTRA_SUBSCRIPTION_ENVIRONMENT;
+  else process.env.AD_ASTRA_SUBSCRIPTION_ENVIRONMENT=original.environment;
+ }
+});
