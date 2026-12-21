@@ -86,6 +86,38 @@
     "checkoutEnabled": false,
     "paymentCollectionEnabled": false,
     "productionAccepted": false,
-    "regionalMultiplierPolicy": "global base with 1.1x pinned regional review"
+    "regionalMultiplierPolicy": "global base with 1.1x pinned regional review",
+    "plans": [
+      "free",
+      "pro",
+      "api",
+      "enterprise"
+    ],
+    "workspaceBindings": [
+      {
+        "productId": "astra-lumen",
+        "runtimeProductId": "learn",
+        "route": "/workspace/?product=learn",
+        "status": "preview-bound"
+      },
+      {
+        "productId": "beyond-physics",
+        "runtimeProductId": null,
+        "route": "/products/",
+        "status": "catalog-only"
+      },
+      {
+        "productId": "neural-visual-experience",
+        "runtimeProductId": null,
+        "route": "/products/",
+        "status": "catalog-only"
+      },
+      {
+        "productId": "governed-workflows",
+        "runtimeProductId": null,
+        "route": "/services/",
+        "status": "catalog-only"
+      }
+    ]
   }
 }
