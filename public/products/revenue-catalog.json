@@ -41,14 +41,14 @@
       ]
     },
     {
-      "id": "team",
-      "billingModel": "seat-subscription",
-      "buyer": "organization",
+      "id": "api",
+      "billingModel": "prepaid-api-credits",
+      "buyer": "developer",
       "checkoutEnabled": false,
       "entitlements": [
-        "shared_workspace",
-        "governed_workflows",
-        "usage_controls"
+        "api_access",
+        "usage_metering",
+        "routing_controls"
       ]
     },
     {
@@ -79,16 +79,18 @@
       "eligiblePlans": [
         "free",
         "pro",
-        "team",
+        "api",
         "enterprise"
       ],
       "solutionFamily": "intelligence-discovery",
       "activation": "qualification-gated",
-      "status": "implemented-candidate"
+      "status": "implemented-candidate",
+      "runtimeProductId": null,
+      "runtimeStatus": "catalog-only"
     },
     {
       "id": "astra-lumen",
-      "title": "Astra Lumen",
+      "title": "Astra Polaris",
       "direction": "astra-lumen",
       "offerType": "guided-intelligence",
       "buyer": [
@@ -102,7 +104,10 @@
       ],
       "solutionFamily": "personal-intelligence",
       "activation": "qualification-gated",
-      "status": "implemented-candidate"
+      "status": "implemented-candidate",
+      "legacyTitle": "Astra Lumen",
+      "runtimeProductId": "learn",
+      "runtimeStatus": "preview-bound"
     },
     {
       "id": "neural-visual-experience",
@@ -115,12 +120,14 @@
       "valueMetric": "published_experience",
       "commercialModel": "project-subscription",
       "eligiblePlans": [
-        "team",
+        "api",
         "enterprise"
       ],
       "solutionFamily": "visual-intelligence",
       "activation": "qualification-gated",
-      "status": "implemented-candidate"
+      "status": "implemented-candidate",
+      "runtimeProductId": null,
+      "runtimeStatus": "catalog-only"
     },
     {
       "id": "governed-workflows",
@@ -138,7 +145,9 @@
       ],
       "solutionFamily": "governed-operations",
       "activation": "qualification-gated",
-      "status": "implemented-candidate"
+      "status": "implemented-candidate",
+      "runtimeProductId": null,
+      "runtimeStatus": "catalog-only"
     }
   ],
   "solutions": [
@@ -192,6 +201,32 @@
       "valueMetric": "approved_workflow_run",
       "firstAction": "commercial-and-assurance-review",
       "activation": "explicit-qualification"
+    }
+  ],
+  "workspaceBindings": [
+    {
+      "productId": "astra-lumen",
+      "runtimeProductId": "learn",
+      "route": "/workspace/?product=learn",
+      "status": "preview-bound"
+    },
+    {
+      "productId": "beyond-physics",
+      "runtimeProductId": null,
+      "route": "/products/",
+      "status": "catalog-only"
+    },
+    {
+      "productId": "neural-visual-experience",
+      "runtimeProductId": null,
+      "route": "/products/",
+      "status": "catalog-only"
+    },
+    {
+      "productId": "governed-workflows",
+      "runtimeProductId": null,
+      "route": "/services/",
+      "status": "catalog-only"
     }
   ]
 }
