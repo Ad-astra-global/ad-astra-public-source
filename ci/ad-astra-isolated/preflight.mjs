@@ -7,7 +7,7 @@ export const TARGET = Object.freeze({
   projectName: 'ad-astra-public-om69',
   environment: 'env_0x8C2QZ9rXRQprnTl97kRn71qEg1',
   slug: 'isolated-qa',
-  commit: '92106eab004d8e71fd6d23b70de6730d3d1d14c7',
+  commit: '8c0194d781786906f5dd1d47d47a16944de7e9fe',
 });
 
 export async function verifyTarget(token, request = fetch) {

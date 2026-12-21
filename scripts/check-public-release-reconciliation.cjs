@@ -18,6 +18,17 @@ function validate() {
   assert.equal(reconciliation.schema, 'ad-astra/public-release-reconciliation/v1');
   assert.match(reconciliation.candidateSha, /^[0-9a-f]{40}$/);
   assert.match(reconciliation.preflightMergeSha, /^[0-9a-f]{40}$/);
+  assert.ok(reconciliation.sourceWorkflowRun === null ||
+    (Number.isSafeInteger(reconciliation.sourceWorkflowRun) && reconciliation.sourceWorkflowRun > 0));
+  const pins = [
+    ['.github/workflows/adastra-isolated-ci.yml', /^\s*ref: ([a-f0-9]{40})\s*$/m],
+    ['ci/ad-astra-isolated/preflight.mjs', /^\s*commit: '([a-f0-9]{40})',\s*$/m],
+    ['ci/ad-astra-isolated/qualify-source.sh', /^sha='([a-f0-9]{40})'$/m],
+  ];
+  for (const [file, pattern] of pins) {
+    assert.equal(fs.readFileSync(path.join(ROOT, file), 'utf8').match(pattern)?.[1],
+      reconciliation.candidateSha, 'QA candidate pin mismatch: ' + file);
+  }
   assert.equal(reconciliation.releaseStatus, 'qualification-gated');
   assert.equal(reconciliation.publicLaunchEnabled, false);
   assert.equal(reconciliation.engineAvailable, false);
