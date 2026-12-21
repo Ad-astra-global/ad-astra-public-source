@@ -1,0 +1,49 @@
+name: Ad Astra isolated QA preflight
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ad-astra-isolated-qa-preflight
+  cancel-in-progress: false
+jobs:
+  qualify-source:
+    if: github.repository == 'Centauri-corp/ad-astra-public-source' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out reviewed CI tools
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          path: tooling
+      - name: Check out the exact release candidate
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ee9920730ca664eee3c90141505a951827bed803
+          persist-credentials: false
+          path: candidate
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - run: node --test tooling/ci/ad-astra-isolated/preflight.test.mjs
+      - run: bash tooling/ci/ad-astra-isolated/qualify-source.sh candidate
+  read-vercel-target:
+    if: github.repository == 'Centauri-corp/ad-astra-public-source' && github.ref == 'refs/heads/main'
+    needs: qualify-source
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # Create and protect this GitHub Environment separately before enabling the job.
+    environment: ad-astra-isolated-qa-read
+    steps:
+      - name: Check out reviewed CI tools only
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24.24.0'
+      - name: Read the exact team-scoped Vercel target
+        env:
+          VERCEL_TOKEN: ${{ secrets.AD_ASTRA_VERCEL_PREFLIGHT_TOKEN }}
+        run: node ci/ad-astra-isolated/preflight.mjs
