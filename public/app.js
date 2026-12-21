@@ -192,7 +192,7 @@ updateReading();
 
 document.getElementById('save-launch').addEventListener('click', async () => {
   const result = document.getElementById('save-result');
-  const url = 'https://adastra.global/';
+  const url = 'https://www.adastra.global/';
   try {
     if (navigator.share) {await navigator.share({title:'Ad Astra', text:'A new horizon for human curiosity. Ad Astra is coming soon.', url}); result.textContent = '';}
     else if (navigator.clipboard) {await navigator.clipboard.writeText(url); result.textContent = 'Launch-page link copied. Share it with a curious mind.';}

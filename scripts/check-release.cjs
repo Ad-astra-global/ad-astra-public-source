@@ -28,7 +28,7 @@ for(const f of files){
  const text=fs.readFileSync(f,'utf8');
  assert.ok(!/sk-proj-[A-Za-z0-9_-]{16}|SANITY_API_TOKEN|Bearer sk-|energy-america|ad-astra-cognitive|chatgpt\.site/i.test(text),'Public privacy scan: '+rel);
  if(rel.endsWith('.html')){
-  assert.ok(text.includes('rel="canonical"'),rel+' missing canonical');
+  assert.ok(/rel="canonical" href="https:\/\/www\.adastra\.global\//.test(text),rel+' missing canonical');
   if(rel!=='index.html')assert.ok(/name="robots" content="noindex,follow"/.test(text),rel+' missing noindex');
  }
 }
@@ -40,7 +40,7 @@ for(const caption of ['ad-astra-runway-orbital-motion.vtt','ad-astra-horizon-mot
 const evidence=JSON.parse(fs.readFileSync(path.join(root,'public/route-release-evidence.json'),'utf8'));
 const sitemap=fs.readFileSync(path.join(root,'public/sitemap.xml'),'utf8');
 const sitemapRoutes=[...sitemap.matchAll(/<loc>\s*([^<]+)\s*<\/loc>/gi)].map(match=>match[1].trim());
-assert.deepEqual(sitemapRoutes,evidence.approvedRoutes.map(route=>new URL(route,'https://adastra.global').href));
+assert.deepEqual(sitemapRoutes,evidence.approvedRoutes.map(route=>new URL(route,'https://www.adastra.global').href));
 assert.equal(JSON.parse(fs.readFileSync(path.join(root,'vercel.json'))).git.deploymentEnabled,false);
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'public/release-manifest.json')));
 const experience=JSON.parse(fs.readFileSync(path.join(root,'public/experience-manifest.json')));
