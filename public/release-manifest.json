@@ -119,5 +119,17 @@
         "status": "catalog-only"
       }
     ]
+  },
+  "acceptance": {
+    "gtx": {
+      "status": "unverified",
+      "productionRequired": true,
+      "evidenceRef": null
+    },
+    "crcSeparation": {
+      "status": "unverified",
+      "productionRequired": true,
+      "evidenceRef": null
+    }
   }
 }
