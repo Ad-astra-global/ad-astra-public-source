@@ -35,6 +35,12 @@ assert.deepEqual(sitemapRoutes,evidence.approvedRoutes.map(route=>new URL(route,
 assert.equal(JSON.parse(fs.readFileSync(path.join(root,'vercel.json'))).git.deploymentEnabled,false);
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'public/release-manifest.json')));
 const experience=JSON.parse(fs.readFileSync(path.join(root,'public/experience-manifest.json')));
+if(manifest.revenueCatalog?.productionAccepted===true){
+ assert.equal(manifest.acceptance?.gtx?.status,'verified','GTX evidence required before production acceptance');
+ assert.equal(manifest.acceptance?.crcSeparation?.status,'verified','CRC separation evidence required before production acceptance');
+ assert.ok(manifest.acceptance.gtx.evidenceRef,'GTX evidence reference required');
+ assert.ok(manifest.acceptance.crcSeparation.evidenceRef,'CRC separation evidence reference required');
+}
 assert.equal(manifest.publicLaunchEnabled,false);assert.equal(manifest.engineAvailable,false);
 assert.equal(manifest.customerPortal,'authenticated-preview');
 assert.equal(manifest.customerAiModel,'astra-lumen');
