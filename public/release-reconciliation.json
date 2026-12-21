@@ -1,0 +1,25 @@
+{
+  "schema": "ad-astra/public-release-reconciliation/v1",
+  "candidateSha": "ee9920730ca664eee3c90141505a951827bed803",
+  "preflightMergeSha": "3d764a72fa72523f95f411f6dad49967b51475df",
+  "sourceWorkflowRun": 50832617428,
+  "releaseStatus": "qualification-gated",
+  "publicLaunchEnabled": false,
+  "engineAvailable": false,
+  "customerProductLaunchEnabled": false,
+  "checkoutEnabled": false,
+  "paymentCollectionEnabled": false,
+  "productionAccepted": false,
+  "indexableRoutes": [],
+  "approvedRoutes": [],
+  "automaticVercelDeployments": false,
+  "requiredHostedGates": [
+    "protected-github-environment",
+    "vercel-project-and-environment-identity",
+    "scoped-variable-isolation",
+    "supabase-runtime-binding",
+    "exact-sha-hosted-deployment",
+    "rollback-rehearsal",
+    "independent-release-approval"
+  ]
+}
