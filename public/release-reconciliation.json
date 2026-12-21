@@ -2,7 +2,7 @@
   "schema": "ad-astra/public-release-reconciliation/v1",
   "candidateSha": "8c0194d781786906f5dd1d47d47a16944de7e9fe",
   "preflightMergeSha": "e28563d3574f0a0eefbea8fba3074069cd97a041",
-  "sourceWorkflowRun": null,
+  "sourceWorkflowRun": 50878712922,
   "releaseStatus": "qualification-gated",
   "publicLaunchEnabled": false,
   "engineAvailable": false,
