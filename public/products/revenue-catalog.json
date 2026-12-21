@@ -1,0 +1,197 @@
+{
+  "schema": "ad-astra/global-revenue-catalog/v1",
+  "version": "1.0.0",
+  "publicRoute": "/products/",
+  "claimBoundary": "directional-offer; no automatic checkout or production-acceptance claim",
+  "activation": {
+    "mode": "qualification-gated",
+    "checkoutEnabled": false,
+    "paymentCollectionEnabled": false,
+    "productionAccepted": false,
+    "approvalRequired": true
+  },
+  "regionalPricing": {
+    "base": "global",
+    "multipliers": {
+      "global": 1,
+      "pinnedRegional": 1.1
+    },
+    "rule": "pinned regional delivery may apply a 1.1x multiplier after commercial and tax review"
+  },
+  "plans": [
+    {
+      "id": "free",
+      "billingModel": "no-charge-preview",
+      "buyer": "individual",
+      "checkoutEnabled": false,
+      "entitlements": [
+        "guided_modes",
+        "limited_workspace"
+      ]
+    },
+    {
+      "id": "pro",
+      "billingModel": "workspace-subscription",
+      "buyer": "individual",
+      "checkoutEnabled": false,
+      "entitlements": [
+        "guided_modes",
+        "research_workspace",
+        "saved_work"
+      ]
+    },
+    {
+      "id": "team",
+      "billingModel": "seat-subscription",
+      "buyer": "organization",
+      "checkoutEnabled": false,
+      "entitlements": [
+        "shared_workspace",
+        "governed_workflows",
+        "usage_controls"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "billingModel": "annual-contract",
+      "buyer": "organization",
+      "checkoutEnabled": false,
+      "entitlements": [
+        "tenant_controls",
+        "audit_exports",
+        "regional_policy",
+        "support_review"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "beyond-physics",
+      "title": "Beyond Physics",
+      "direction": "beyond-physics",
+      "offerType": "knowledge-workspace",
+      "buyer": [
+        "individual",
+        "organization"
+      ],
+      "valueMetric": "active_workspace",
+      "commercialModel": "workspace-subscription",
+      "eligiblePlans": [
+        "free",
+        "pro",
+        "team",
+        "enterprise"
+      ],
+      "solutionFamily": "intelligence-discovery",
+      "activation": "qualification-gated",
+      "status": "implemented-candidate"
+    },
+    {
+      "id": "astra-lumen",
+      "title": "Astra Lumen",
+      "direction": "astra-lumen",
+      "offerType": "guided-intelligence",
+      "buyer": [
+        "individual"
+      ],
+      "valueMetric": "active_member",
+      "commercialModel": "member-subscription",
+      "eligiblePlans": [
+        "free",
+        "pro"
+      ],
+      "solutionFamily": "personal-intelligence",
+      "activation": "qualification-gated",
+      "status": "implemented-candidate"
+    },
+    {
+      "id": "neural-visual-experience",
+      "title": "Neural Visual Experience",
+      "direction": "neural-visual-experience",
+      "offerType": "visual-decision-system",
+      "buyer": [
+        "organization"
+      ],
+      "valueMetric": "published_experience",
+      "commercialModel": "project-subscription",
+      "eligiblePlans": [
+        "team",
+        "enterprise"
+      ],
+      "solutionFamily": "visual-intelligence",
+      "activation": "qualification-gated",
+      "status": "implemented-candidate"
+    },
+    {
+      "id": "governed-workflows",
+      "title": "Governed AI Workflows",
+      "direction": "governed-workflows",
+      "offerType": "controlled-workflow",
+      "buyer": [
+        "organization",
+        "federal"
+      ],
+      "valueMetric": "approved_workflow_run",
+      "commercialModel": "annual-contract",
+      "eligiblePlans": [
+        "enterprise"
+      ],
+      "solutionFamily": "governed-operations",
+      "activation": "qualification-gated",
+      "status": "implemented-candidate"
+    }
+  ],
+  "solutions": [
+    {
+      "id": "personal-intelligence",
+      "title": "Personal Intelligence",
+      "audience": "individual",
+      "products": [
+        "astra-lumen",
+        "beyond-physics"
+      ],
+      "revenuePath": "member-subscription",
+      "valueMetric": "active_member",
+      "firstAction": "workspace-preview",
+      "activation": "explicit-qualification"
+    },
+    {
+      "id": "team-knowledge",
+      "title": "Team Knowledge",
+      "audience": "organization",
+      "products": [
+        "beyond-physics",
+        "neural-visual-experience"
+      ],
+      "revenuePath": "seat-and-project-subscription",
+      "valueMetric": "active_workspace",
+      "firstAction": "solution-qualification",
+      "activation": "explicit-qualification"
+    },
+    {
+      "id": "enterprise-governance",
+      "title": "Enterprise Governance",
+      "audience": "organization",
+      "products": [
+        "governed-workflows",
+        "neural-visual-experience"
+      ],
+      "revenuePath": "annual-contract",
+      "valueMetric": "approved_workflow_run",
+      "firstAction": "security-and-solution-review",
+      "activation": "explicit-qualification"
+    },
+    {
+      "id": "federal-readiness",
+      "title": "Federal Readiness",
+      "audience": "federal",
+      "products": [
+        "governed-workflows"
+      ],
+      "revenuePath": "annual-contract",
+      "valueMetric": "approved_workflow_run",
+      "firstAction": "commercial-and-assurance-review",
+      "activation": "explicit-qualification"
+    }
+  ]
+}
