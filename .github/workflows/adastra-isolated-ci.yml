@@ -20,7 +20,7 @@ jobs:
       - name: Check out the exact release candidate
         uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
-          ref: ee9920730ca664eee3c90141505a951827bed803
+          ref: f5c12b09a63b3f5bf1dc5b19141b1798a4f3cfac
           persist-credentials: false
           path: candidate
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
