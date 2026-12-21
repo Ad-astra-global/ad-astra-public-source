@@ -13,6 +13,7 @@
   function message(error) {
     const messages = {
       authentication_required:'Please sign in again to continue.',
+      authentication_unavailable:'Secure sign-in is unavailable. Reload the page to try again.',
       authentication_invalid:'Your session could not be verified. Please sign in again.',
       authentication_changed:'Your account changed. Reload the workspace before continuing.',
       customer_access_required:'Execution is not available for this account and release. Saved work can still be viewed when authorized.',
@@ -227,7 +228,8 @@
     }
     clerk=window.Clerk;
     if(!clerk)throw Error('authentication_unavailable');
-    await clerk.load();
+    try { await clerk.load(); }
+    catch { throw Error('authentication_unavailable'); }
     if(!clerk.session){$('auth-message').textContent='Sign in to view your workspace and check product access.';return;}
     await window.adAstraVerifySession(clerk);
     signedIdentity=identity();
