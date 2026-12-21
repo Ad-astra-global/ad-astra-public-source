@@ -1,7 +1,7 @@
 'use strict';
 const directions={
   'beyond-physics':{label:'DISCOVERY',title:'Beyond Physics',copy:'Connect questions, evidence and perspective across disciplines.',motif:'orbital-knowledge-field'},
-  'astra-lumen':{label:'LEARNING',title:'Astra Lumen',copy:'Turn complex subjects into clearer, human-directed next steps.',motif:'luminous-neural-core'},
+  'astra-lumen':{label:'LEARNING',title:'Astra Polaris',copy:'Turn complex subjects into clearer, human-directed next steps.',motif:'luminous-neural-core'},
   'neural-visual-experience':{label:'VISUALIZATION',title:'Neural Visual Experience',copy:'Make systems, patterns and possibilities easier to see.',motif:'responsive-signal-lattice'},
   'governed-workflows':{label:'OPERATIONS',title:'Governed AI Workflows',copy:'Move from intent to action through explicit controls and review.',motif:'approval-control-plane'}
 };
