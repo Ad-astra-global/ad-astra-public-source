@@ -12,12 +12,21 @@ const deploymentTarget = {
   project: 'prj_FX8QO3TIqUNAfFR4enz0bALmjeg1',
   organization: 'team_IfWG0oxCyAGP7Cg86T6aWFqX',
 };
+const protectedQaProject = 'prj_sMN1EDQPBMML5SsZdFQRdiBzHU3A';
 const projectId = process.env.VERCEL_PROJECT_ID;
 const organizationId = process.env.VERCEL_ORG_ID;
 const hostedBuild = process.env.VERCEL === '1' || Boolean(process.env.VERCEL_ENV || process.env.VERCEL_DEPLOYMENT_ID);
 if (hostedBuild || projectId !== undefined || organizationId !== undefined) {
-  assert.equal(projectId, deploymentTarget.project, 'Unexpected or missing Ad Astra Vercel project');
-  assert.equal(organizationId, deploymentTarget.organization, 'Unexpected or missing Ad Astra Vercel organization');
+  if (projectId === protectedQaProject) {
+    assert.equal(organizationId, deploymentTarget.organization, 'Unexpected or missing Ad Astra Vercel organization');
+    assert.equal(process.env.VERCEL, '1', 'Protected QA requires a Vercel build');
+    assert.equal(process.env.VERCEL_ENV, 'preview', 'Protected QA requires Preview');
+    assert.equal(process.env.VERCEL_TARGET_ENV, 'preview', 'Protected QA requires the built-in Preview target');
+    assert.notEqual(process.env.AD_ASTRA_CUSTOMER_RUNTIME_ENABLED, 'true', 'Protected QA cannot enable the customer runtime');
+  } else {
+    assert.equal(projectId, deploymentTarget.project, 'Unexpected or missing Ad Astra Vercel project');
+    assert.equal(organizationId, deploymentTarget.organization, 'Unexpected or missing Ad Astra Vercel organization');
+  }
 }
 const files=walk(path.join(root,'public'));
 for(const f of files){
