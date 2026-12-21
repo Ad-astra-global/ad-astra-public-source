@@ -10,7 +10,7 @@ Catalog: `/products/revenue-catalog.json`
 - A versioned revenue catalog contract in `lib/revenue-products.cjs`.
 - Four governed products:
   - Beyond Physics — knowledge workspace.
-  - Astra Lumen — guided intelligence.
+  - Astra Polaris — guided intelligence (internal ID: astra-lumen; legacy title: Astra Lumen).
   - Neural Visual Experience — visual decision system.
   - Governed AI Workflows — controlled workflow.
 - Four solution families:
@@ -20,10 +20,12 @@ Catalog: `/products/revenue-catalog.json`
   - Federal Readiness.
 - Explicit value metrics: active member, active workspace, published experience and approved workflow run.
 - Commercial models: member subscription, workspace subscription, seat/project subscription and annual contract.
-- Plan eligibility across Free, Pro, Team and Enterprise.
+- Plan eligibility across Free, Pro, API and Enterprise.
 - Global pricing base with a 1.1x pinned-regional review multiplier.
 - Product-surface cards and qualification CTAs on `/products/`.
 - Release and experience manifest binding to the catalog.
+- Astra Polaris is LearnPath preview-bound; Beyond Physics, Neural Visual Experience and Governed AI Workflows are catalog-only, not execution-ready.
+- The public catalog does not replace canonical subscription, entitlement, or workspace authorization.
 - Automated tests for schema integrity, product-to-plan mapping, solution references, privacy boundaries and activation gates.
 
 ## Acceptance boundary

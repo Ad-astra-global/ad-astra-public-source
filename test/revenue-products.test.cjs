@@ -44,6 +44,7 @@ test('public catalog matches the governed implementation contract', () => {
   const publicPath = path.join(__dirname, '../public/products/revenue-catalog.json');
   const publicCatalog = JSON.parse(fs.readFileSync(publicPath, 'utf8'));
   assert.equal(validateRevenueCatalog(publicCatalog), true);
+  assert.deepEqual(publicCatalog, compileRevenueCatalog());
   assert.deepEqual(publicCatalog.products.map(product => product.id), PRODUCTS.map(product => product.id));
   assert.deepEqual(publicCatalog.solutions.map(solution => solution.id), SOLUTIONS.map(solution => solution.id));
   assert.deepEqual(publicCatalog.workspaceBindings.map(binding => binding.productId), WORKSPACE_BINDINGS.map(binding => binding.productId));
@@ -55,4 +56,39 @@ test('public catalog matches the governed implementation contract', () => {
   assert.equal(publicCatalog.claimBoundary.includes('no automatic checkout'), true);
   assert.equal('tenantId' in publicCatalog, false);
   assert.equal('credentials' in publicCatalog, false);
+});
+
+
+test('strict catalog contract rejects altered activation, plans, bindings and injected fields', () => {
+  const changes = [
+    c => {c.activation.approvalRequired = false;},
+    c => {c.plans[0].checkoutEnabled = true;},
+    c => {c.workspaceBindings[0].runtimeProductId = 'day';},
+    c => {c.workspaceBindings[1] = {...c.workspaceBindings[0]};},
+    c => {c.products[0].runtimeStatus = 'preview-bound';},
+    c => {c.workspaceBindings[0].route = '/account/';},
+    c => {c.products[0].unexpected = 'synthetic-injected-field';},
+    c => {c.activation.paymentCollectionEnabled = true;}
+  ];
+  for (const change of changes) {
+    const candidate = structuredClone(compileRevenueCatalog());
+    change(candidate);
+    assert.throws(() => validateRevenueCatalog(candidate));
+  }
+});
+
+test('release and experience manifests agree with all governed revenue bindings and flags', () => {
+  const catalog = compileRevenueCatalog();
+  const release = JSON.parse(fs.readFileSync(path.join(__dirname, '../public/release-manifest.json'), 'utf8'));
+  const experience = JSON.parse(fs.readFileSync(path.join(__dirname, '../public/experience-manifest.json'), 'utf8'));
+  for (const manifest of [release.revenueCatalog, experience.revenueProducts]) {
+    assert.deepEqual(manifest.plans, catalog.plans.map(plan => plan.id));
+    assert.deepEqual(manifest.workspaceBindings, catalog.workspaceBindings);
+    for (const flag of ['checkoutEnabled','paymentCollectionEnabled','productionAccepted']) {
+      assert.equal(manifest[flag], catalog.activation[flag]);
+    }
+  }
+  assert.equal(release.publicLaunchEnabled, false);
+  assert.equal(release.engineAvailable, false);
+  assert.equal(experience.publicLaunchEnabled, false);
 });
