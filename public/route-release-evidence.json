@@ -31,41 +31,6 @@
   },
   "routes": [
     {
-      "path": "/",
-      "decision": "held",
-      "gates": {
-        "contentAndClaims": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "pending",
-          "evidenceRef": null
-        }
-      },
-      "reason": "No independent route approval and human release authorization are bound to this source commit."
-    },
-    {
       "path": "/about/",
       "decision": "held",
       "gates": {
@@ -99,77 +64,6 @@
         }
       },
       "reason": "No independent route approval and human release authorization are bound to this source commit."
-    },
-    {
-      "path": "/accessibility/",
-      "decision": "held",
-      "gates": {
-        "contentAndClaims": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "pending",
-          "evidenceRef": null
-        }
-      },
-      "reason": "Protected review source candidate only. Route content, accessibility, rights, privacy, independent review and executive admission not accepted."
-    },
-    {
-      "path": "/account/billing/",
-      "decision": "held",
-      "gates": {
-        "contentAndClaims": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "pending",
-          "evidenceRef": null
-        }
-      },
-      "reason": "Existing source route was missing from the evidence register. No approval is inferred; retain current public/customer boundary.",
-      "surface": "authenticated-preview"
     },
     {
       "path": "/agent/",
@@ -242,41 +136,6 @@
       "reason": "No independent route approval and human release authorization are bound to this source commit."
     },
     {
-      "path": "/contact/",
-      "decision": "held",
-      "gates": {
-        "contentAndClaims": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "pending",
-          "evidenceRef": null
-        }
-      },
-      "reason": "Protected review source candidate only. Route content, accessibility, rights, privacy, independent review and executive admission not accepted."
-    },
-    {
       "path": "/film/",
       "decision": "held",
       "gates": {
@@ -312,7 +171,7 @@
       "reason": "No independent route approval and human release authorization are bound to this source commit."
     },
     {
-      "path": "/knowledge/",
+      "path": "/",
       "decision": "held",
       "gates": {
         "contentAndClaims": {
@@ -347,43 +206,7 @@
       "reason": "No independent route approval and human release authorization are bound to this source commit."
     },
     {
-      "path": "/life/",
-      "decision": "held",
-      "gates": {
-        "contentAndClaims": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "pending",
-          "evidenceRef": null
-        }
-      },
-      "reason": "Existing source route was missing from the evidence register. No approval is inferred; retain current public/customer boundary.",
-      "surface": "public-preview"
-    },
-    {
-      "path": "/markets/",
+      "path": "/knowledge/",
       "decision": "held",
       "gates": {
         "contentAndClaims": {
@@ -768,6 +591,41 @@
       "reason": "No independent route approval and human release authorization are bound to this source commit."
     },
     {
+      "path": "/markets/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
       "path": "/markets/legal-compliance/",
       "decision": "held",
       "gates": {
@@ -1048,7 +906,7 @@
       "reason": "No independent route approval and human release authorization are bound to this source commit."
     },
     {
-      "path": "/platform-preview/",
+      "path": "/platform/",
       "decision": "held",
       "gates": {
         "contentAndClaims": {
@@ -1083,7 +941,7 @@
       "reason": "No independent route approval and human release authorization are bound to this source commit."
     },
     {
-      "path": "/platform/",
+      "path": "/platform-preview/",
       "decision": "held",
       "gates": {
         "contentAndClaims": {
@@ -1151,77 +1009,6 @@
         }
       },
       "reason": "No independent route approval and human release authorization are bound to this source commit."
-    },
-    {
-      "path": "/privacy/",
-      "decision": "held",
-      "gates": {
-        "contentAndClaims": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "pending",
-          "evidenceRef": null
-        }
-      },
-      "reason": "Protected review source candidate only. Route content, accessibility, rights, privacy, independent review and executive admission not accepted."
-    },
-    {
-      "path": "/products/",
-      "decision": "held",
-      "gates": {
-        "contentAndClaims": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "pending",
-          "evidenceRef": null
-        }
-      },
-      "reason": "Existing source route was missing from the evidence register. No approval is inferred; retain current public/customer boundary.",
-      "surface": "public-preview"
     },
     {
       "path": "/services/",
@@ -1292,112 +1079,6 @@
         }
       },
       "reason": "No independent route approval and human release authorization are bound to this source commit."
-    },
-    {
-      "path": "/status/",
-      "decision": "held",
-      "gates": {
-        "contentAndClaims": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "pending",
-          "evidenceRef": null
-        }
-      },
-      "reason": "Protected review source candidate only. Route content, accessibility, rights, privacy, independent review and executive admission not accepted."
-    },
-    {
-      "path": "/terms/",
-      "decision": "held",
-      "gates": {
-        "contentAndClaims": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "pending",
-          "evidenceRef": null
-        }
-      },
-      "reason": "Protected review source candidate only. Route content, accessibility, rights, privacy, independent review and executive admission not accepted."
-    },
-    {
-      "path": "/workspace/",
-      "decision": "held",
-      "gates": {
-        "contentAndClaims": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "pending",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "pending",
-          "evidenceRef": null
-        }
-      },
-      "reason": "Existing source route was missing from the evidence register. No approval is inferred; retain current public/customer boundary.",
-      "surface": "authenticated-preview"
     }
   ]
 }
