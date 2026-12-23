@@ -95,15 +95,6 @@
           "value": "noindex, nofollow"
         }
       ]
-    },
-    {
-      "source": "/(privacy|terms|accessibility|contact|status)(.*)",
-      "headers": [
-        {
-          "key": "X-Robots-Tag",
-          "value": "noindex, follow"
-        }
-      ]
     }
   ],
   "git": {
