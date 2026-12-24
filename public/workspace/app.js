@@ -231,10 +231,12 @@
     try { await clerk.load(); }
     catch { throw Error('authentication_unavailable'); }
     if(!clerk.session){$('auth-message').textContent='Sign in to view your workspace and check product access.';return;}
-    await window.adAstraVerifySession(clerk);
+    const sessionVerification=await window.adAstraVerifySession(clerk);
+    const statusOnly=sessionVerification?.qaStatusOnly===true;
     signedIdentity=identity();
     client=window.AdAstraWorkspaceClient.createClient({getToken:()=>clerk.session && clerk.session.getToken(),getIdentity:identity});
     $('auth-state').hidden=true;$('workspace').hidden=false;$('sign-out').hidden=false;
+    if(!statusOnly){
     $('workspace-form').addEventListener('submit',submit);
     radios.forEach(radio=>radio.addEventListener('change',()=>{choose(radio.value);newSession();}));
     $('new-session').addEventListener('click',newSession);
@@ -243,6 +245,7 @@
     $('recover-request').addEventListener('click',recoverLastRequest);
     $('export-result').addEventListener('click',exportResult);
     $('load-older').addEventListener('click',()=>loadOlder().catch(error=>{$('request-status').textContent=message(error);}));
+    }
     $('sign-out').addEventListener('click',async()=>{
       clearPrivateView();$('auth-message').textContent='Signing out…';
       try{await clerk.signOut();$('auth-message').textContent='You are signed out.';}
@@ -251,6 +254,19 @@
     if(clerk.addListener)clerk.addListener(()=>{
       if(identity()!==signedIdentity){clearPrivateView();$('auth-message').textContent='Your account changed. Reload to continue securely.';}
     });
+    if(statusOnly) {
+      $('workspace-layout').hidden=true;
+      $('environment-note').hidden=false;
+      $('environment-note').textContent='Protected QA: membership status only. No saved work, inference, payments, or production access.';
+      try {
+        const status=await client.request({action:'status'});
+        if(status.environment!=='development'||status.canExecute!==false)throw Error('authentication_invalid');
+        $('access-status').textContent='QA membership confirmed. Execution remains disabled.';
+      } catch(error) {
+        $('access-status').textContent='QA membership was not confirmed. Execution remains disabled.';
+      }
+      canExecute=false;controls();return;
+    }
     // Independent read failures must not erase a legitimate direct link to a
     // saved plan. Each request still passes authenticated, tenant-bound API checks.
     try {
