@@ -13,7 +13,7 @@ function token(overrides={}) {
 }
 function restore(){for(const k of Object.keys(process.env))if(!(k in original))delete process.env[k];Object.assign(process.env,original);}
 beforeEach(()=>{
- restore(); Object.assign(process.env,{AD_ASTRA_QA_WORKSPACE_STATUS_ONLY:'true',VERCEL_ENV:'preview',VERCEL_TARGET_ENV:'staging',VERCEL_URL:host,AD_ASTRA_SUBSCRIPTION_ENVIRONMENT:'development',AD_ASTRA_ACCESS_MODE:'authenticated',VERCEL_ORG_ID:'team_IfWG0oxCyAGP7Cg86T6aWFqX',VERCEL_PROJECT_ID:'prj_FX8QO3TIqUNAfFR4enz0bALmjeg1',AD_ASTRA_STAGING_AUTH_ORIGIN:'https://'+host,AD_ASTRA_STAGING_AUTH_ISSUER:issuer,AD_ASTRA_STAGING_WORKSPACE_PROJECT_REF:ref,AD_ASTRA_STAGING_WORKSPACE_BRIDGE_SECRET:'synthetic-qa-only-never-real-secret-length',AD_ASTRA_CUSTOMER_WORKSPACE_SECRET:'different-synthetic-production-secret'});
+ restore(); delete process.env.AD_ASTRA_STAGING_AUTH_ORIGIN; Object.assign(process.env,{AD_ASTRA_QA_WORKSPACE_STATUS_ONLY:'true',VERCEL:'1',VERCEL_ENV:'preview',VERCEL_TARGET_ENV:'isolated-qa',VERCEL_URL:host,AD_ASTRA_SUBSCRIPTION_ENVIRONMENT:'development',AD_ASTRA_ACCESS_MODE:'authenticated',VERCEL_ORG_ID:'team_IfWG0oxCyAGP7Cg86T6aWFqX',VERCEL_PROJECT_ID:'prj_FX8QO3TIqUNAfFR4enz0bALmjeg1',AD_ASTRA_STAGING_AUTH_ISSUER:issuer,AD_ASTRA_STAGING_WORKSPACE_PROJECT_REF:ref,AD_ASTRA_STAGING_WORKSPACE_BRIDGE_SECRET:'synthetic-qa-only-never-real-secret-length',AD_ASTRA_CUSTOMER_WORKSPACE_SECRET:'different-synthetic-production-secret'});
  for(const f of [...gates.FLAGS,'AD_ASTRA_CUSTOMER_RUNTIME_ENABLED'])process.env[f]='false';
  calls=[];runtimeStatus=200;canExecute=false;bodyEnvironment='development';
  global.fetch=async(url,opts)=>{
@@ -39,8 +39,8 @@ test('only exact staged customer status crosses the dedicated development bridge
  assert.deepEqual(JSON.parse(call.opts.body),{protocol:bridge.PROTOCOL,action:'status'});assert.ok(!JSON.stringify(result.body).includes('privateExtra'));assert.equal(result.headers['cache-control'],'no-store');
 });
 test('missing QA config and environment or authority mismatches fail closed before egress',async()=>{
- for(const [key,value] of [['AD_ASTRA_QA_WORKSPACE_STATUS_ONLY',undefined],['VERCEL_TARGET_ENV','preview'],['VERCEL_ENV','production'],['VERCEL_ORG_ID','wrong'],['VERCEL_PROJECT_ID','wrong'],['AD_ASTRA_SUBSCRIPTION_ENVIRONMENT','production'],['AD_ASTRA_STAGING_AUTH_ORIGIN','https://other.vercel.app'],['AD_ASTRA_STAGING_AUTH_ISSUER','https://clerk.adastra.global'],['AD_ASTRA_STAGING_WORKSPACE_PROJECT_REF','wewznejqpnsmiwkbozgw'],['AD_ASTRA_STAGING_WORKSPACE_PROJECT_REF','weloxwusdqegxtltjphf'],['AD_ASTRA_STAGING_WORKSPACE_PROJECT_REF','swnrptgxtejdlkfpsmtg'],['AD_ASTRA_STAGING_WORKSPACE_BRIDGE_SECRET',process.env.AD_ASTRA_CUSTOMER_WORKSPACE_SECRET]]){
- const old=process.env[key];if(value===undefined)delete process.env[key];else process.env[key]=value;calls=[];assert.equal((await req()).statusCode,503,key);assert.equal(calls.length,0,key);process.env[key]=old;
+ for(const [key,value] of [['AD_ASTRA_QA_WORKSPACE_STATUS_ONLY',undefined],['VERCEL_TARGET_ENV','preview'],['VERCEL_TARGET_ENV','staging'],['VERCEL','0'],['VERCEL_URL','ados.invalid'],['VERCEL_URL','https://synthetic-qa.vercel.app'],['VERCEL_ENV','production'],['VERCEL_ORG_ID','wrong'],['VERCEL_PROJECT_ID','wrong'],['AD_ASTRA_SUBSCRIPTION_ENVIRONMENT','production'],['AD_ASTRA_STAGING_AUTH_ORIGIN','https://other.vercel.app'],['AD_ASTRA_STAGING_AUTH_ISSUER','https://clerk.adastra.global'],['AD_ASTRA_STAGING_WORKSPACE_PROJECT_REF','wewznejqpnsmiwkbozgw'],['AD_ASTRA_STAGING_WORKSPACE_PROJECT_REF','weloxwusdqegxtltjphf'],['AD_ASTRA_STAGING_WORKSPACE_PROJECT_REF','swnrptgxtejdlkfpsmtg'],['AD_ASTRA_STAGING_WORKSPACE_BRIDGE_SECRET',process.env.AD_ASTRA_CUSTOMER_WORKSPACE_SECRET]]){
+ const old=process.env[key];if(value===undefined)delete process.env[key];else process.env[key]=value;calls=[];const outcome=(await req()).statusCode;if(key==='VERCEL_URL')assert.ok([403,503].includes(outcome),key);else assert.equal(outcome,503,key);assert.equal(calls.length,0,key);if(old===undefined)delete process.env[key];else process.env[key]=old;
  }
 });
 test('each live flag is incompatible with the QA status lane',async()=>{
@@ -65,4 +65,18 @@ test('every nonstatus action, model execution, subscription call and direct brid
 });
 test('contradictory upstream execution or wrong environment is rejected rather than hidden as acceptance',async()=>{
  canExecute=true;assert.equal((await req()).statusCode,503);canExecute=false;bodyEnvironment='production';assert.equal((await req()).statusCode,503);
+});
+
+test('each immutable deployment derives its own origin; signed cross-deployment tokens fail',async()=>{
+ const a=host,b='synthetic-qa-b.vercel.app';
+ assert.equal(qa.configuration().party,'https://'+a);
+ const ta=token({azp:'https://'+a}),tb=token({azp:'https://'+b});
+ assert.equal((await req(workspace,{action:'status'},{authorization:'Bearer '+ta})).statusCode,200);
+ calls=[];assert.equal((await req(workspace,{action:'status'},{authorization:'Bearer '+tb})).statusCode,401);assert.equal(downstream().length,0);
+ process.env.VERCEL_URL=b;
+ assert.equal(qa.configuration().party,'https://'+b);
+ const onB=(t)=>req(workspace,{action:'status'},{host:b,origin:'https://'+b,authorization:'Bearer '+t});
+ calls=[];assert.equal((await onB(ta)).statusCode,401);assert.equal(downstream().length,0);
+ assert.equal((await onB(tb)).statusCode,200);
+ calls=[];assert.equal((await req(workspace,{action:'status'},{host:a,origin:'https://'+a,'x-forwarded-host':b,authorization:'Bearer '+tb})).statusCode,403);assert.equal(downstream().length,0);
 });
