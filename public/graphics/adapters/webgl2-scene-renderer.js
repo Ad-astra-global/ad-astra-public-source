@@ -48,9 +48,25 @@ function shader(gl, type, source) {
   return item;
 }
 
-export function createWebGL2SceneRenderer({canvas, scene, budget, onFallback = () => {}} = {}) {
+// Conservative isolated-QA render-buffer limits, not device acceptance.
+// One fullscreen pass, no textures; hardware limits further reduce these caps.
+export function computeRenderSize({width,height,dpr=1,budget,maxViewport}={}) {
+  if(!budget||!Number.isFinite(budget.maxDpr)||budget.maxDpr<=0)throw Error('graphics-budget-invalid');
+  const sane=v=>Number.isFinite(v)&&v>0?v:1;
+  const cssW=Math.min(sane(width),1e9),cssH=Math.min(sane(height),1e9),ratio=Math.min(sane(dpr),budget.maxDpr,4);
+  const maxPixels=budget.minFps<=30?2073600:budget.minFps<=45?4147200:8294400;
+  const limitW=Math.max(1,Math.floor(Math.min(8192,sane(maxViewport?.[0]??8192)))),limitH=Math.max(1,Math.floor(Math.min(8192,sane(maxViewport?.[1]??8192))));
+  const w=cssW*ratio,h=cssH*ratio;
+  const scale=Math.min(1,limitW/w,limitH/h,Math.sqrt(maxPixels/w/h));
+  const pixelWidth=Math.min(limitW,Math.max(1,Math.floor(w*scale)));
+  const pixelHeight=Math.min(limitH,Math.max(1,Math.floor(h*scale)));
+  // Extremely narrow aspect ratios can round one axis upward to one pixel.
+  return {width:Math.max(1,Math.min(pixelWidth,Math.floor(maxPixels/pixelHeight))),height:pixelHeight,maxPixels};
+}
+
+export function createWebGL2SceneRenderer({canvas, scene, budget, powerPreference='low-power', onFallback = () => {}} = {}) {
   if (!canvas || !scene || !budget || !Object.hasOwn(MOTIFS,scene.composition?.motif)) throw new Error('graphics-renderer-input-required');
-  const gl = canvas.getContext?.('webgl2', {alpha: true, antialias: false, powerPreference: 'low-power'});
+  const gl = canvas.getContext?.('webgl2', {alpha: true, antialias: false, powerPreference: powerPreference==='high-performance'?'high-performance':'low-power'});
   if (!gl) {
     onFallback('WEBGL2_UNAVAILABLE');
     return {renderer: 'static', start() {}, stop() {}, dispose() {}};
@@ -84,12 +100,12 @@ export function createWebGL2SceneRenderer({canvas, scene, budget, onFallback = (
   const rgb = SYSTEM_COLORS[scene.system] || SYSTEM_COLORS['neural-field'];
   let raf = 0;
   let running = false;
-  let started = 0; let disposed=false;
+  let started = 0; let disposed=false; let nextFrame=0; const frameInterval=1000/(budget.minFps<=30?30:60);
+  const limits=gl.getParameter?.(gl.MAX_VIEWPORT_DIMS);
 
   function resize() {
     const rect = canvas.getBoundingClientRect?.() || {width: canvas.clientWidth || 1, height: canvas.clientHeight || 1};
-    const dpr = Math.min(globalThis.devicePixelRatio || 1, budget.maxDpr);
-    const width=Math.max(1,Math.round(rect.width*dpr)),height=Math.max(1,Math.round(rect.height*dpr));
+    const {width,height}=computeRenderSize({width:rect.width,height:rect.height,dpr:globalThis.devicePixelRatio||1,budget,maxViewport:limits});
     if(canvas.width!==width||canvas.height!==height){canvas.width=width;canvas.height=height;}
     gl.viewport(0, 0, canvas.width, canvas.height);
   }
@@ -108,13 +124,13 @@ export function createWebGL2SceneRenderer({canvas, scene, budget, onFallback = (
   }
   function frame(now) {
     if (!running) return;
-    draw(now);
+    if(!nextFrame||now+1>=nextFrame){draw(now);nextFrame=nextFrame?Math.max(nextFrame+frameInterval,now):now+frameInterval;}
     raf = requestAnimationFrame(frame);
   }
   return {
     renderer: 'webgl2',
     profileBudget: budget,
-    start() { if (!disposed&&!running) { running = true; started = performance.now(); raf = requestAnimationFrame(frame); } },
+    start() { if (!disposed&&!running) { running = true; started = performance.now(); nextFrame=0; raf = requestAnimationFrame(frame); } },
     stop() { running = false; if (raf) cancelAnimationFrame(raf); raf = 0; },
     dispose() { if(disposed)return;disposed=true;running = false; if (raf) cancelAnimationFrame(raf); gl.deleteBuffer(buffer); gl.deleteProgram(program); gl.deleteShader(vertex); gl.deleteShader(fragment); }
   };
