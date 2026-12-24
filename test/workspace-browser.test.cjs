@@ -188,3 +188,21 @@ test('missing or failed sign-in SDK gives accurate guidance and keeps private wo
   assert.equal(new URL(page.node('sign-in-link').href,page.location.href).searchParams.get('return'),'/workspace/?product=learn');
  }
 });
+
+test('verified QA status-only handshake never requests saved work, generation or billing',async()=>{
+ const p=await browser({verifySession:async()=>({qaStatusOnly:true}),search:'?session=11111111-1111-4111-8111-111111111111',intercept:async(body)=>{
+  assert.equal(body.action,'status');
+  return Response.json({protocol,environment:'development',market:'US-CA',canExecute:false,releaseId:null});
+ }});
+ assert.equal(p.node('workspace-layout').hidden,true);assert.equal(p.node('run').disabled,true);
+ assert.match(p.node('access-status').textContent,/membership confirmed/);
+ assert.deepEqual(p.state.calls.map(c=>c.body.action),['status']);
+ assert.equal(p.node('sign-out').hidden,false);
+ await p.node('workspace-form').emit('submit');await p.node('refresh-history').emit('click');assert.equal(p.state.calls.length,1);
+ const signout=p.node('sign-out').emit('click');await settle();p.finishSignOut();await signout;assert.equal(p.node('workspace').hidden,true);
+});
+test('QA membership denial remains status-only and does not imply admission',async()=>{
+ const p=await browser({verifySession:async()=>({qaStatusOnly:true}),intercept:async()=>Response.json({error:'customer_access_required'},{status:403})});
+ assert.match(p.node('access-status').textContent,/not confirmed/);assert.equal(p.node('workspace-layout').hidden,true);
+ assert.deepEqual(p.state.calls.map(c=>c.body.action),['status']);assert.equal(p.node('run').disabled,true);
+});
