@@ -17,5 +17,8 @@ window.adAstraVerifySession = async function(clerk) {
   const token = await clerk.session.getToken();
   if(!token)throw new Error('authentication_required');
   const response = await fetch('/api/session',{method:'POST',credentials:'same-origin',cache:'no-store',signal:AbortSignal.timeout(6000),headers:{Authorization:'Bearer '+token,'X-Ad-Astra-Request':'public-v1'}});
-  if(!response.ok || (await response.json()).authenticated!==true)throw new Error('authentication_invalid');
+  if(!response.ok)throw new Error('authentication_invalid');
+  const data=await response.json();
+  if(data.authenticated!==true)throw new Error('authentication_invalid');
+  return {qaStatusOnly:data.qaStatusOnly===true};
 };
