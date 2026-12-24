@@ -37,7 +37,7 @@ test('public activation and WebGPU remain disabled', () => {
 });
 
 test('acceptance receipts require exact source, artifact, device and metric evidence', () => {
-  const receipt = {adapterId: 'design-b-webgl2', systemId: 'cosmic-atlas', profile: 'balanced', sourceSha: 'sha', artifactDigest: 'sha256', device: {gpu: 'test'}, metrics: {fps: 60}, fallback: 'none'};
+  const receipt = {adapterId: 'design-b-webgl2', systemId: 'cosmic-atlas', profile: 'balanced', sourceSha: 'a'.repeat(40), artifactDigest: 'sha256:'+'b'.repeat(64), environment:'isolated-qa', device: {gpu: 'fixture GPU', browser:'fixture browser', os:'fixture OS'}, metrics: {fps:60,drawCalls:1,textureMB:0,particles:0,dpr:1}, fallback: 'none'};
   assert.equal(validateAdapterReceipt(receipt), true);
   assert.throws(() => validateAdapterReceipt({...receipt, artifactDigest: ''}), /artifactDigest-required/);
 });
