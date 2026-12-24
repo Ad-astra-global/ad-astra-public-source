@@ -1,33 +1,30 @@
 {
   "version": 1,
-  "canonical": "https://adastra.global/",
-  "releaseScope": "public-marketing-site-only",
+  "canonical": "https://www.adastra.global/",
   "publicLaunchEnabled": false,
   "visualArchitecture": {
     "sceneOrder": [
       "arrival",
       "vision",
-      "intelligence",
-      "products",
-      "future",
-      "global",
-      "beyond"
+      "approach",
+      "experiences",
+      "horizon",
+      "company",
+      "signature"
     ],
     "palette": {
-      "navy": "#05070a",
-      "cyan": "#b6deed",
+      "navy": "#07111c",
+      "cyan": "#9bdfe3",
       "violet": "#9a7cff",
-      "gold": "#d5ba91"
+      "gold": "#e9c990"
     },
-    "storyCollection": "/assets/story/manifest.json",
     "threeD": {
-      "privatePreviewOnly": false,
-      "customerExecution": false,
+      "privatePreviewOnly": true,
       "fallback": "static-neural-sphere-with-alt-text",
       "reducedMotion": true
     },
     "neuralArt": {
-      "publicModelGeneratedAssets": true,
+      "publicModelGeneratedAssets": false,
       "publicStaticAssets": true,
       "textEmbeddedInImages": false,
       "publicPreview": "research-direction-only",
@@ -47,40 +44,19 @@
       {
         "id": "agi",
         "status": "research-direction",
-        "developmentStage": "engineering-development",
-        "productWorkstreams": [
-          "specialist-intelligence",
-          "developer-platform",
-          "autonomous-workflows"
-        ],
         "liveTelemetry": false
       },
       {
         "id": "asi",
         "status": "hypothetical-horizon",
-        "developmentStage": "engineering-research",
-        "productWorkstreams": [
-          "specialist-intelligence",
-          "developer-platform",
-          "autonomous-workflows"
-        ],
         "liveTelemetry": false
       }
     ],
     "motionPreview": {
       "hero": true,
-      "type": "self-hosted-threejs-cinematic-hero-and-user-controlled-silent-study",
       "filmStudy": true,
-      "audio": false,
       "publicPremierePlayback": false,
-      "reducedMotionFallback": "static-equivalent",
-      "scene": "public/neural/cinematic-scene.js",
-      "entryPoint": "public/neural/cinematic-home.js",
-      "stillFallback": "/assets/neural-master/delivery/neural-core-3840.avif",
-      "study": {
-        "provenance": "config/company-motion-study.json",
-        "role": "twelve-second-concept-study-not-final-company-film"
-      }
+      "reducedMotionFallback": "poster-frame"
     },
     "videoBlueprint": {
       "title": "The Architecture of Alignment",
@@ -94,15 +70,50 @@
       ],
       "claimBoundary": "conceptual-research-framing"
     },
-    "signatureAsset": "/assets/neural-master/delivery/neural-core-3840.avif"
+    "productsSolutions": {
+      "route": "/products/",
+      "contract": "ad-astra/products-solutions-scene/v1",
+      "atlas": "ad-astra/products-solutions-atlas/v1",
+      "status": "universal-stage-preview",
+      "directions": [
+        "beyond-physics",
+        "astra-lumen",
+        "neural-visual-experience",
+        "governed-workflows"
+      ],
+      "activation": "explicit",
+      "staticFallback": true,
+      "tenantDataInPublicScene": false
+    },
+    "universalStage": {
+      "route": "/products/",
+      "domains": [
+        "space-earth",
+        "arts-culture",
+        "medical-health",
+        "science",
+        "engineering",
+        "geotechnology",
+        "education",
+        "law-civic",
+        "economics",
+        "environment",
+        "technology",
+        "accessibility"
+      ],
+      "interaction": "explicit-tab-selection",
+      "renderer": "static-css-or-scene-adapter",
+      "fallback": "accessible-text-and-static-orbit",
+      "liveTelemetry": false
+    }
   },
   "seo": {
-    "indexingPolicy": "noindex-until-page-evidence-approved",
-    "homepageRobots": "noindex,follow",
-    "routeEvidenceFile": "route-release-evidence.json",
     "indexableRoutes": [],
     "nonHomeRoutes": "noindex,follow",
-    "sitemap": "approved-pages-only"
+    "sitemap": "approved-routes-only",
+    "indexingPolicy": "noindex-until-page-evidence-approved",
+    "homepageRobots": "noindex,follow",
+    "routeEvidenceFile": "route-release-evidence.json"
   },
   "growthAutomation": {
     "mode": "private-scheduled-read-only-audit",
@@ -113,10 +124,62 @@
   },
   "contentSurfaces": {
     "company": "public-versioned",
-    "productsAndServices": "public-market-direction",
+    "productsAndServices": "governed-graphics-preview",
     "customerPortal": "authenticated-preview",
     "neuralArtwork": "public-static-preview-private-generation",
     "video": "public-motion-study-premiere-gated"
   },
-  "websiteProject": "projects/website-customer-experience/project.json"
+  "revenueProducts": {
+    "contract": "ad-astra/global-revenue-catalog/v1",
+    "route": "/products/revenue-catalog.json",
+    "directions": [
+      "beyond-physics",
+      "astra-lumen",
+      "neural-visual-experience",
+      "governed-workflows"
+    ],
+    "solutionFamilies": [
+      "personal-intelligence",
+      "team-knowledge",
+      "enterprise-governance",
+      "federal-readiness"
+    ],
+    "commercialActivation": "qualification-gated",
+    "checkoutEnabled": false,
+    "paymentCollectionEnabled": false,
+    "productionAccepted": false,
+    "canonicalPublicModelName": "Astra Polaris",
+    "plans": [
+      "free",
+      "pro",
+      "api",
+      "enterprise"
+    ],
+    "workspaceBindings": [
+      {
+        "productId": "astra-lumen",
+        "runtimeProductId": "learn",
+        "route": "/workspace/?product=learn",
+        "status": "preview-bound"
+      },
+      {
+        "productId": "beyond-physics",
+        "runtimeProductId": null,
+        "route": "/products/",
+        "status": "catalog-only"
+      },
+      {
+        "productId": "neural-visual-experience",
+        "runtimeProductId": null,
+        "route": "/products/",
+        "status": "catalog-only"
+      },
+      {
+        "productId": "governed-workflows",
+        "runtimeProductId": null,
+        "route": "/services/",
+        "status": "catalog-only"
+      }
+    ]
+  }
 }

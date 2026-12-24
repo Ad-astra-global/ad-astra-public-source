@@ -3,6 +3,3 @@
 node_modules/
 *.log
 test-output.txt
-LStra/evidence/
-.next/
-*.tsbuildinfo

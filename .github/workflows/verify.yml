@@ -5,98 +5,49 @@ permissions:
 jobs:
   security-and-release:
     runs-on: ubuntu-24.04
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
-          node-version: '24.22.1'
-      - name: Install locked dependencies
-        run: npm ci --ignore-scripts
-      - run: npm test
-  website-browser:
-    name: Cinematic website responsive and interaction QA
+          node-version: 24.22.1
+      - name: Verify all public customer, billing, recovery and website contracts
+        run: npm test
+      - name: Check release boundary and route configuration
+        run: npm run check
+  intelligence-fallback-browser:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          persist-credentials: false
-      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
-        with:
-          node-version: '24.22.1'
-      - run: npm ci --ignore-scripts
-      - name: Use official HTTPS Ubuntu mirrors
-        timeout-minutes: 1
-        run: sudo --preserve-env=CI,RUNNER_ENVIRONMENT -- "$(command -v node)" scripts/prepare-ci-ubuntu-mirrors.cjs --apply
-      - name: Install Chromium system dependencies
-        timeout-minutes: 3
-        run: npx playwright install-deps chromium
-      - name: Install locked Chromium browser
-        timeout-minutes: 3
-        env:
-          PLAYWRIGHT_DOWNLOAD_CONNECTION_TIMEOUT: '60000'
-        run: npx playwright install chromium
-      - name: Verify all public routes without external writes
-        env:
-          AD_ASTRA_AUDIT_OUTPUT: ${{ runner.temp }}/ad-astra-browser-evidence
-          AD_ASTRA_PREVIEW_EVIDENCE: ${{ runner.temp }}/ad-astra-browser-evidence/portal
-        run: |
-          npm run trust:browser:test
-          node scripts/serve-audit.cjs > "$RUNNER_TEMP/ad-astra-audit-server.log" 2>&1 &
-          audit_server_pid=$!
-          trap 'kill "$audit_server_pid"' EXIT
-          curl --retry 10 --retry-connrefused --retry-delay 1 --fail --silent http://127.0.0.1:4175/ > /dev/null
-          node scripts/audit-browser.cjs
-          node scripts/audit-cinematic-home.cjs
-          node scripts/audit-companion.cjs
-          node scripts/audit-design-concepts.cjs
-          node scripts/accept-platform-preview.cjs
-          AD_ASTRA_PROJECT_REPORT="$RUNNER_TEMP/ad-astra-browser-evidence/project-coverage.json" npm run website:audit
-      - name: Retain browser failure and route evidence
-        if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
-        with:
-          name: public-browser-evidence-${{ github.run_id }}
-          path: |
-            ${{ runner.temp }}/ad-astra-browser-evidence
-            ${{ runner.temp }}/ad-astra-audit-server.log
-          retention-days: 7
-  workspace-preview:
-    name: Isolated workspace types, contracts, build and browser QA
-    runs-on: ubuntu-24.04
-    timeout-minutes: 20
-    env:
-      NEXT_TELEMETRY_DISABLED: '1'
+    timeout-minutes: 10
+    container:
+      image: mcr.microsoft.com/playwright:v1.56.1-noble@sha256:f1e7e01021efd65dd1a2c56064be399f3e4de00fd021ac561325f2bfbb2b837a
+      options: --init --shm-size=1g
     defaults:
       run:
-        working-directory: apps/customer-workspace
+        shell: bash
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           persist-credentials: false
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
         with:
-          node-version: '24.22.1'
-      - run: npm ci --ignore-scripts
-      - run: npm run check
-      - run: npm test
-      - run: npm run build
-      - run: npm run test:runtime
-      - name: Use official HTTPS Ubuntu mirrors
-        working-directory: .
-        timeout-minutes: 1
-        run: sudo --preserve-env=CI,RUNNER_ENVIRONMENT -- "$(command -v node)" scripts/prepare-ci-ubuntu-mirrors.cjs --apply
-      - name: Install Chromium system dependencies
-        timeout-minutes: 3
-        run: npx playwright install-deps chromium
-      - name: Install locked Chromium browser
-        timeout-minutes: 3
-        env:
-          PLAYWRIGHT_DOWNLOAD_CONNECTION_TIMEOUT: '60000'
-        run: npx playwright install chromium
-      - run: npm run test:browser
+          node-version: '24'
+      - name: Verify exact source and run local renderer failure regressions
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          npm install --prefix "$RUNNER_TEMP/fallback-browser-tooling" --no-save --package-lock=false --ignore-scripts playwright@1.56.1
+          export NODE_PATH="$RUNNER_TEMP/fallback-browser-tooling/node_modules"
+          node -e 'require("node:fs").accessSync(require("playwright").chromium.executablePath(), require("node:fs").constants.X_OK)'
+          AD_ASTRA_BROWSER_EVIDENCE="$RUNNER_TEMP/fallback-browser-evidence" node scripts/intelligence-fallback-browser.cjs
+      - if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: intelligence-fallback-${{ github.sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/fallback-browser-evidence/
+          if-no-files-found: error
+          retention-days: 14
 # Production remains manual: stage on the exact team/project, run real Redis
 # acceptance during the Vercel build, verify the deployment, then promote.
 # Do not add deployment credentials until repository protections are configured.

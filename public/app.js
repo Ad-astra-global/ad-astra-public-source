@@ -4,11 +4,11 @@
 const modes = {
   ask: {number:'01 / ASK', title:['Find the question','behind the question.'], description:'Move from a broad idea to a focused inquiry. Explore assumptions, connect context and identify what is worth investigating next.', example:'“What would change if energy were abundant?”', image:'adobe-curiosity.jpg', alt:'A hand sketches connected ideas in a notebook beside a luminous conceptual interface'},
   research: {number:'02 / RESEARCH', title:['See the evidence.','Connect the ideas.'], description:'Bring different perspectives into view. Our research direction emphasizes sources, uncertainty and connections across disciplines.', example:'“How do energy, water and agriculture shape one another?”', image:'runway-curiosity-notes.jpg', alt:'Handwritten research notes in an open notebook outdoors'},
-  create: {number:'03 / CREATE', title:['Give a bold idea','a clearer shape.'], description:'Explore alternative approaches, develop a concept and find new ways to express it. Human intention guides the creative process.', example:'“Imagine a learning environment built around curiosity.”', image:'ad-astra-product-ecosystem-v1.png', alt:'A connected product ecosystem of luminous intelligence nodes'},
+  create: {number:'03 / CREATE', title:['Give a bold idea','a clearer shape.'], description:'Explore alternative approaches, develop a concept and find new ways to express it. Human intention guides the creative process.', example:'“Imagine a learning environment built around curiosity.”', image:'astra-lumen-neural-profile.png', alt:'A luminous neural profile with connected cyan and violet pathways'},
   learn: {number:'04 / LEARN', title:['Understand more.','Keep going further.'], description:'Approach a complex subject through questions, explanations and connections. Build understanding at a pace that supports deeper thought.', example:'“Explain orbital mechanics through everyday experiences.”', image:'astra-lumen-neural-brain.png', alt:'A translucent neural brain with cyan synapses and gold orbital paths'},
-  explore: {number:'05 / EXPLORE', title:['Look beyond','the familiar.'], description:'Follow an idea across science, technology and human experience. Discover new perspectives and questions worth pursuing.', example:'“What could living beyond Earth teach us about life here?”', image:'ad-astra-hero-cinematic-4mp.png', alt:'A human profile held within a luminous cyan and violet neural constellation'}
+  explore: {number:'05 / EXPLORE', title:['Look beyond','the familiar.'], description:'Follow an idea across science, technology and human experience. Discover new perspectives and questions worth pursuing.', example:'“What could living beyond Earth teach us about life here?”', image:'astra-lumen-neural-horizon.png', alt:'A neural intelligence lattice rising over an illuminated Earth horizon'}
 };
-const tabs = [...document.querySelectorAll('#possibilities [role="tab"][data-mode]')];
+const tabs = [...document.querySelectorAll('[role="tab"][data-mode]')];
 const experienceImage = document.getElementById('experience-image');
 function selectMode(tab) {
   const mode = modes[tab?.dataset.mode];
@@ -91,15 +91,17 @@ routeHash(location.hash);
 const motionButton = document.querySelector('.motion');
 const motionVideos = [...document.querySelectorAll('.motion-video')];
 const filmDialog = document.getElementById('film-dialog');
-const filmVideo = document.getElementById('company-film');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
-let motionPaused = reducedMotion.matches || Boolean(navigator.connection?.saveData);
+// Keep the authored poster frame until a visitor explicitly enables motion.
+let motionPaused = true;
+const motionSubscribers = new Set();
 const visibleVideos = new Set();
 function syncMotion() {
   document.body.classList.toggle('paused', motionPaused);
   motionButton.setAttribute('aria-pressed', String(motionPaused));
-  motionButton.innerHTML = motionPaused ? 'Play motion <span aria-hidden="true">▶</span>' : 'Pause motion <span aria-hidden="true">Ⅱ</span>';
-  const permitted = !motionPaused && !document.hidden && !(filmDialog && filmDialog.open);
+  motionButton.disabled = reducedMotion.matches;
+  motionButton.innerHTML = reducedMotion.matches ? 'Reduced motion enabled' : motionPaused ? 'Play motion <span aria-hidden="true">▶</span>' : 'Pause motion <span aria-hidden="true">Ⅱ</span>';
+  const permitted = !motionPaused && !reducedMotion.matches && !document.hidden && !(filmDialog && filmDialog.open);
   document.body.classList.toggle('motion-suspended', !permitted);
   motionVideos.forEach(video => {
     if (!permitted || !visibleVideos.has(video) || video.dataset.failed === 'true') {video.pause(); return;}
@@ -111,6 +113,7 @@ function syncMotion() {
       if (error.name === 'NotAllowedError') {motionPaused = true; syncMotion();}
     });
   });
+  motionSubscribers.forEach(subscriber => subscriber());
 }
 motionVideos.forEach(video => {
   video.muted = true;
@@ -125,11 +128,12 @@ if ('IntersectionObserver' in window) {
   motionVideos.forEach(video => observer.observe(video));
 } else {motionVideos.forEach(video => visibleVideos.add(video));}
 motionButton.addEventListener('click', () => {
+  if (reducedMotion.matches) return;
   motionPaused = !motionPaused;
   if (!motionPaused) motionVideos.forEach(video => {if (video.ended && !video.loop) video.currentTime = 0;});
   syncMotion();
 });
-reducedMotion.addEventListener('change', event => {motionPaused = event.matches; syncMotion();});
+reducedMotion.addEventListener('change', () => {motionPaused = true; syncMotion();});
 document.addEventListener('visibilitychange', syncMotion);
 syncMotion();
 
@@ -147,9 +151,10 @@ approachSteps.forEach(step => step.addEventListener('toggle', () => {
 }));
 highlightStep('question');
 
-// The public neural artwork responds locally to visitor motion. No sensor data leaves the page.
+// Pointer depth shares the visitor's motion preference; no device sensors are used.
 const neuralVisual = document.querySelector('.neural-brain-visual');
 if (neuralVisual) {
+  const finePointer = matchMedia('(pointer: fine)');
   const setNeuralMotion = (x, y) => {
     const tiltX = Math.max(-9, Math.min(9, x * 9));
     const tiltY = Math.max(-7, Math.min(7, y * 7));
@@ -158,13 +163,12 @@ if (neuralVisual) {
     neuralVisual.dataset.sensor = 'active';
   };
   neuralVisual.addEventListener('pointermove', event => {
+    if (motionPaused || reducedMotion.matches || !finePointer.matches) return;
     const rect = neuralVisual.getBoundingClientRect();
     setNeuralMotion((event.clientX - rect.left) / rect.width * 2 - 1, (event.clientY - rect.top) / rect.height * 2 - 1);
   }, {passive:true});
   neuralVisual.addEventListener('pointerleave', () => setNeuralMotion(0, 0));
-  if ('DeviceOrientationEvent' in window && !reducedMotion.matches) {
-    window.addEventListener('deviceorientation', event => setNeuralMotion((event.gamma || 0) / 30, (event.beta || 0) / 45), {passive:true});
-  }
+  motionSubscribers.add(() => {if (motionPaused || reducedMotion.matches) setNeuralMotion(0, 0);});
 }
 
 const sceneNames = {arrival:'ARRIVAL', vision:'THE VISION', approach:'OUR APPROACH', experiences:'FIVE WAYS FORWARD', horizon:'NEW HORIZON', company:'THE COMPANY', signature:'STAY CURIOUS'};
@@ -188,7 +192,7 @@ updateReading();
 
 document.getElementById('save-launch').addEventListener('click', async () => {
   const result = document.getElementById('save-result');
-  const url = 'https://adastra.global/';
+  const url = 'https://www.adastra.global/';
   try {
     if (navigator.share) {await navigator.share({title:'Ad Astra', text:'A new horizon for human curiosity. Ad Astra is coming soon.', url}); result.textContent = '';}
     else if (navigator.clipboard) {await navigator.clipboard.writeText(url); result.textContent = 'Launch-page link copied. Share it with a curious mind.';}
@@ -209,23 +213,76 @@ document.getElementById('save-launch').addEventListener('click', async () => {
   const activityLabel = document.getElementById('intelligence-activity');
   const input = document.getElementById('intelligence-input');
   const form = document.getElementById('intelligence-prompt');
-  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const labels = {
     1: ['NARROW AI / BOUNDED SIGNAL FLOW', 'A clean, predictable field for focused tasks.'],
-    2: ['AGI / ENGINEERING DEVELOPMENT', 'A research visualization for connected reasoning.'],
-    3: ['ASI / ENGINEERING RESEARCH', 'A conceptual visualization for advanced intelligence research.']
+    2: ['AGI / CROSS-DOMAIN TOPOLOGY', 'A research-direction field for connected reasoning.'],
+    3: ['ASI / HYPOTHETICAL HORIZON', 'A denser visual horizon for multi-threaded possibility.']
   };
-  let tier = 1, activity = 0, targetActivity = 0, visible = true, frame = 0, started = performance.now();
-  const gl = canvas.getContext('webgl', { alpha: true, antialias: false, powerPreference: 'low-power' });
-  // Even without WebGL, never allow a local demo form to navigate or submit.
-  form?.addEventListener('submit', event => event.preventDefault());
-  if (!gl) {
+  let tier = 1, activity = 0, targetActivity = 0;
+  let requestVisual = () => {};
+  let fallbackReason = '';
+  const readout = label.parentElement || label;
+  readout.id = readout.id || 'intelligence-readout';
+  readout.setAttribute('role', 'tabpanel');
+  readout.tabIndex = 0;
+  function showActivity(message) {
+    activityLabel.textContent = fallbackReason
+      ? `STATIC FALLBACK / ${fallbackReason} / NO RIPPLE RENDERED / NO PROMPT IS SENT`
+      : message;
+  }
+  function staticFallback(reason) {
+    fallbackReason = reason;
     canvas.hidden = true;
-    activityLabel.textContent = 'STATIC FALLBACK / WEBGL UNAVAILABLE';
+    showActivity();
     document.getElementById('voice-command')?.setAttribute('disabled', '');
-    document.getElementById('voice-help').textContent = 'The interactive visual demo is unavailable. Explore the static artwork and product directions instead.';
-    if (input) input.disabled = true;
-    form?.querySelector('button')?.setAttribute('disabled', '');
+    const voiceHelp = document.getElementById('voice-help');
+    if (voiceHelp) voiceHelp.textContent = 'Voice controls are unavailable in static fallback. The text controls above stay local.';
+  }
+  function setTier(next) {
+    if (!labels[next]) return;
+    tier = next;
+    section.dataset.tier = String(tier);
+    tabs.forEach((tab, index) => {
+      const active = Number(tab.dataset.tier) === tier;
+      tab.id = tab.id || `intelligence-tab-${index + 1}`;
+      tab.classList.toggle('active', active);
+      tab.setAttribute('aria-selected', String(active));
+      tab.setAttribute('aria-controls', readout.id);
+      tab.tabIndex = active ? 0 : -1;
+      if (active) readout.setAttribute('aria-labelledby', tab.id);
+    });
+    const current = labels[tier]; label.textContent = current[0]; value.textContent = current[1];
+    targetActivity = Math.max(targetActivity, tier * .45);
+    activity = targetActivity;
+    requestVisual();
+  }
+  // Controls work independently of the optional WebGL enhancement.
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => setTier(Number(tab.dataset.tier)));
+    tab.addEventListener('keydown', event => {
+      const next = {ArrowRight:(index + 1) % tabs.length, ArrowLeft:(index + tabs.length - 1) % tabs.length, Home:0, End:tabs.length - 1}[event.key];
+      if (next === undefined) return;
+      event.preventDefault(); setTier(Number(tabs[next].dataset.tier)); tabs[next].focus();
+    });
+  });
+  input?.addEventListener('input', () => {
+    targetActivity = Math.min(3, .35 + input.value.length / 45);
+    activity = targetActivity;
+    showActivity('LOCAL SIMULATION / RIPPLE INTENSITY ' + Math.round(targetActivity * 33) + '%');
+    requestVisual();
+  });
+  form?.addEventListener('submit', event => {
+    event.preventDefault();
+    if (fallbackReason) { showActivity(); return; }
+    targetActivity = 3; activity = 3;
+    showActivity(motionPaused || reducedMotion.matches ? 'LOCAL SIMULATION / STATIC RIPPLE COMPOSITION' : 'LOCAL SIMULATION / RIPPLE REGISTERED');
+    requestVisual();
+    setTimeout(() => showActivity('LOCAL SIMULATION / NO PROMPT IS SENT'), 1400);
+  });
+  setTier(1);
+  const gl = canvas.getContext('webgl', { alpha: true, antialias: false, powerPreference: 'low-power' });
+  if (!gl) {
+    staticFallback('WEBGL UNAVAILABLE');
     return;
   }
   const vertexSource = [
@@ -252,9 +309,9 @@ document.getElementById('save-launch').addEventListener('click', async () => {
   }
   const vertex = shader(gl.VERTEX_SHADER, vertexSource), fragment = shader(gl.FRAGMENT_SHADER, fragmentSource);
   const program = gl.createProgram();
-  if (!vertex || !fragment || !program) { canvas.hidden = true; activityLabel.textContent = 'STATIC FALLBACK / SHADER UNAVAILABLE'; return; }
+  if (!vertex || !fragment || !program) { staticFallback('SHADER UNAVAILABLE'); return; }
   gl.attachShader(program, vertex); gl.attachShader(program, fragment); gl.linkProgram(program);
-  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) { canvas.hidden = true; activityLabel.textContent = 'STATIC FALLBACK / SHADER UNAVAILABLE'; return; }
+  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) { staticFallback('SHADER UNAVAILABLE'); return; }
   gl.useProgram(program);
   const buffer = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
   gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1,1,-1,-1,1,-1,1,1,-1,1,1]), gl.STATIC_DRAW);
@@ -321,33 +378,33 @@ document.getElementById('save-launch').addEventListener('click', async () => {
     const width = Math.max(1, Math.floor(rect.width * ratio)), height = Math.max(1, Math.floor(rect.height * ratio));
     if (canvas.width !== width || canvas.height !== height) { canvas.width = width; canvas.height = height; gl.viewport(0, 0, width, height); }
   }
-  let audioContext = null, audioAnalyser = null, audioStream = null, audioData = null, amplitude = 0, audioGeneration = 0;
+  let visible = false, frame = 0, elapsed = 0, lastFrame = null, contextLost = false;
+  const canAnimate = () => !motionPaused && !reducedMotion.matches && !document.hidden && visible && !(filmDialog && filmDialog.open);
+  let audioContext = null, audioAnalyser = null, audioStream = null, audioData = null, amplitude = 0;
   async function startAudioMeter() {
-    if (audioAnalyser || !navigator.mediaDevices?.getUserMedia) return false;
-    const generation = ++audioGeneration;
+    if (audioAnalyser || !navigator.mediaDevices?.getUserMedia || reducedMotion.matches) return false;
     try {
-      const stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }, video: false });
-      if (generation !== audioGeneration || document.hidden) { stream.getTracks().forEach(track => track.stop()); return false; }
-      audioStream = stream;
+      audioStream = await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true, noiseSuppression:true, autoGainControl:true}, video:false});
       audioContext = new (window.AudioContext || window.webkitAudioContext)();
       audioAnalyser = audioContext.createAnalyser(); audioAnalyser.fftSize = 512; audioAnalyser.smoothingTimeConstant = .78;
       audioData = new Uint8Array(audioAnalyser.fftSize);
       audioContext.createMediaStreamSource(audioStream).connect(audioAnalyser);
       return true;
-    } catch { stopAudioMeter(); return false; }
+    } catch {
+      audioStream?.getTracks().forEach(track => track.stop()); audioStream = null;
+      return false;
+    }
   }
   function stopAudioMeter() {
-    audioGeneration++;
     audioStream?.getTracks().forEach(track => track.stop()); audioStream = null;
     audioAnalyser?.disconnect(); audioAnalyser = null; audioData = null;
-    audioContext?.close()?.catch(() => {}); audioContext = null; amplitude = 0;
+    audioContext?.close(); audioContext = null; amplitude = 0;
   }
   function sampleAudio() {
-    if (!audioAnalyser || !audioData || reducedMotion.matches) { amplitude *= .9; return amplitude; }
+    if (!audioAnalyser || !audioData || reducedMotion.matches) {amplitude *= .9; return amplitude;}
     audioAnalyser.getByteTimeDomainData(audioData);
-    let sum = 0; for (const value of audioData) { const normalized = (value - 128) / 128; sum += normalized * normalized; }
-    const rms = Math.sqrt(sum / audioData.length);
-    amplitude += (Math.min(1, rms * 4.6) - amplitude) * .18;
+    let sum = 0; for (const value of audioData) {const normalized = (value - 128) / 128; sum += normalized * normalized;}
+    amplitude += (Math.min(1, Math.sqrt(sum / audioData.length) * 4.6) - amplitude) * .18;
     return amplitude;
   }
   function voiceStateCode() {
@@ -355,20 +412,27 @@ document.getElementById('save-launch').addEventListener('click', async () => {
     return state === 'thinking' ? 1 : state === 'speaking' ? 2 : 0;
   }
   function render(now) {
-    frame = requestAnimationFrame(render);
-    if (!visible || document.hidden) return;
+    frame = 0;
+    if (!visible || document.hidden || contextLost) {lastFrame = null; return;}
+    const playing = canAnimate();
+    if (playing && lastFrame !== null) elapsed += Math.min(.1, Math.max(0, (now - lastFrame) / 1000));
+    lastFrame = playing ? now : null;
     resize();
-    targetActivity *= 0.96; activity += (targetActivity - activity) * 0.12;
+    if (playing) {targetActivity *= 0.96; activity += (targetActivity - activity) * 0.12;}
+    gl.useProgram(program);
+    gl.bindBuffer(gl.ARRAY_BUFFER, buffer);
+    gl.enableVertexAttribArray(position); gl.vertexAttribPointer(position, 2, gl.FLOAT, false, 0, 0);
+    // Replace the background each frame; additive blending is only for points.
+    gl.disable(gl.BLEND);
     gl.uniform2f(uniforms.resolution, canvas.width, canvas.height);
-    // Keep the procedural field genuinely still for reduced-motion users;
-    // disabling CSS animations alone does not stop shader time from advancing.
-    gl.uniform1f(uniforms.time, reducedMotion.matches ? 0 : (now - started) / 1000);
+    gl.uniform1f(uniforms.time, elapsed);
     gl.uniform1f(uniforms.tier, tier);
     gl.uniform1f(uniforms.activity, activity);
     gl.uniform1f(uniforms.amplitude, sampleAudio());
     gl.uniform1f(uniforms.state, voiceStateCode());
     gl.drawArrays(gl.TRIANGLES, 0, 6);
     if (pointProgram && pointBuffer && pointUniforms) {
+      gl.enable(gl.BLEND);
       gl.useProgram(pointProgram);
       gl.bindBuffer(gl.ARRAY_BUFFER, pointBuffer);
       const stride = 5 * 4;
@@ -378,7 +442,7 @@ document.getElementById('save-launch').addEventListener('click', async () => {
       gl.enableVertexAttribArray(position3d); gl.vertexAttribPointer(position3d, 3, gl.FLOAT, false, stride, 0);
       gl.enableVertexAttribArray(arm3d); gl.vertexAttribPointer(arm3d, 1, gl.FLOAT, false, stride, 3 * 4);
       gl.enableVertexAttribArray(size3d); gl.vertexAttribPointer(size3d, 1, gl.FLOAT, false, stride, 4 * 4);
-      gl.uniform1f(pointUniforms.time, reducedMotion.matches ? 0 : (now - started) / 1000);
+      gl.uniform1f(pointUniforms.time, elapsed);
       gl.uniform1f(pointUniforms.tier, tier);
       gl.uniform1f(pointUniforms.amplitude, amplitude);
       gl.uniform1f(pointUniforms.state, voiceStateCode());
@@ -386,24 +450,11 @@ document.getElementById('save-launch').addEventListener('click', async () => {
       gl.drawArrays(gl.POINTS, 0, pointCount);
       gl.useProgram(program);
     }
+    if (playing) frame = requestAnimationFrame(render);
   }
-  function setTier(next) {
-    tier = next;
-    section.dataset.tier = String(tier);
-    tabs.forEach(tab => { const active = Number(tab.dataset.tier) === tier; tab.classList.toggle('active', active); tab.setAttribute('aria-selected', String(active)); tab.tabIndex = active ? 0 : -1; });
-    const current = labels[tier]; label.textContent = current[0]; value.textContent = current[1];
-    targetActivity = Math.max(targetActivity, tier * .45);
-  }
-  tabs.forEach((tab, index) => {
-    tab.addEventListener('click', () => setTier(Number(tab.dataset.tier)));
-    tab.addEventListener('keydown', event => {
-      const next = {ArrowRight:(index+1)%tabs.length, ArrowLeft:(index+tabs.length-1)%tabs.length, Home:0, End:tabs.length-1}[event.key];
-      if (next === undefined) return;
-      event.preventDefault(); setTier(Number(tabs[next].dataset.tier)); tabs[next].focus();
-    });
-  });
-  input?.addEventListener('input', () => { targetActivity = Math.min(3, .35 + input.value.length / 45); activityLabel.textContent = 'LOCAL SIMULATION / RIPPLE INTENSITY ' + Math.round(targetActivity * 33) + '%'; });
-  form?.addEventListener('submit', event => { event.preventDefault(); targetActivity = 3; activityLabel.textContent = 'LOCAL SIMULATION / RIPPLE REGISTERED'; setTimeout(() => { activityLabel.textContent = 'LOCAL SIMULATION / NO PROMPT IS SENT'; }, 1400); });
+  requestVisual = () => {
+    if (!frame && visible && !document.hidden && !contextLost) render(performance.now());
+  };
   const voiceButton = document.getElementById('voice-command');
   const voiceState = document.getElementById('voice-state');
   const voiceHelp = document.getElementById('voice-help');
@@ -414,21 +465,15 @@ document.getElementById('save-launch').addEventListener('click', async () => {
     thinking: {label: 'VOICE CONCIERGE / THINKING', intensity: 1.8, message: 'LOCAL VISUAL / PROCESSING STATE'},
     speaking: {label: 'VOICE CONCIERGE / SPEAKING', intensity: 2.6, message: 'LOCAL VISUAL / OUTPUT STATE'}
   };
-  let recognition = null, voiceTimer = 0, voiceStarting = false, voiceActivation = 0;
-  function stopVoice() {
-    voiceActivation++; voiceStarting = false; clearTimeout(voiceTimer);
-    try { recognition?.abort(); } catch {}
-    stopAudioMeter(); voiceButton?.setAttribute('aria-pressed', 'false'); voiceButton?.setAttribute('aria-busy', 'false');
-    setVoiceState('idle');
-  }
+  let recognition = null, voiceTimer = 0;
   function setVoiceState(next, transcript = '') {
     const state = voiceStates[next] || voiceStates.idle;
     section.dataset.voiceState = next;
-    voiceState.textContent = state.label;
+    if (voiceState) voiceState.textContent = state.label;
     activityLabel.textContent = transcript ? `${state.message} / “${transcript.slice(0, 54)}”` : state.message;
     targetActivity = Math.max(targetActivity, state.intensity);
-    clearTimeout(voiceTimer);
-    if (next !== 'idle') { voiceTimer = setTimeout(() => setVoiceState('idle'), 3600); }
+    requestVisual();
+    if (next !== 'idle') {clearTimeout(voiceTimer); voiceTimer = setTimeout(() => setVoiceState('idle'), 3600);}
   }
   function classifyVoice(text) {
     const valueText = String(text || '').toLowerCase();
@@ -437,39 +482,57 @@ document.getElementById('save-launch').addEventListener('click', async () => {
     if (/\b(speak|answer|respond|output)\b/.test(valueText)) return 'speaking';
     return 'thinking';
   }
-  if (!SpeechRecognition) {
+  if (!SpeechRecognition || !voiceButton) {
     voiceButton?.setAttribute('disabled', '');
-    voiceHelp.textContent = 'Voice commands are unavailable in this browser. Use the local visual prompt above.';
+    if (voiceHelp) voiceHelp.textContent = 'Voice commands are unavailable in this browser. Use the local visual prompt above.';
   } else {
     recognition = new SpeechRecognition();
     recognition.continuous = false; recognition.interimResults = true; recognition.lang = 'en-US';
-    recognition.onstart = () => { voiceButton.setAttribute('aria-pressed', 'true'); setVoiceState('listening'); };
+    recognition.onstart = () => {voiceButton.setAttribute('aria-pressed', 'true'); setVoiceState('listening');};
     recognition.onresult = event => {
       const transcript = Array.from(event.results).map(result => result[0]?.transcript || '').join(' ').trim();
-      const state = classifyVoice(transcript);
-      if (state === 'idle') stopVoice(); else setVoiceState(state, transcript);
+      setVoiceState(classifyVoice(transcript), transcript);
     };
-    recognition.onerror = () => { voiceButton.setAttribute('aria-pressed', 'false'); setVoiceState('idle'); stopAudioMeter(); voiceHelp.textContent = 'Speech recognition was unavailable. Use the visual prompt above.'; };
-    recognition.onend = () => { voiceButton.setAttribute('aria-pressed', 'false'); stopAudioMeter(); };
-    voiceButton?.addEventListener('click', async () => {
-      if (voiceStarting) { stopVoice(); return; }
-      if (voiceButton.getAttribute('aria-pressed') === 'true') { stopVoice(); return; }
-      voiceStarting = true; const activation = ++voiceActivation; voiceButton.setAttribute('aria-busy', 'true');
+    recognition.onerror = () => {voiceButton.setAttribute('aria-pressed', 'false'); setVoiceState('idle'); if (voiceHelp) voiceHelp.textContent = 'No audio left this browser. Try the local visual prompt above.';};
+    recognition.onend = () => {voiceButton.setAttribute('aria-pressed', 'false'); stopAudioMeter();};
+    voiceButton.addEventListener('click', async () => {
+      if (voiceButton.getAttribute('aria-pressed') === 'true') {recognition.stop(); setVoiceState('idle'); return;}
       const audioReady = await startAudioMeter();
-      if (activation !== voiceActivation || document.hidden) { stopAudioMeter(); return; }
-      voiceStarting = false; voiceButton.setAttribute('aria-busy', 'false');
-      if (!audioReady) { voiceHelp.textContent = 'Microphone access was not granted. Use the local visual prompt instead.'; setVoiceState('idle'); return; }
-      voiceHelp.textContent = audioReady ? 'LOCAL AUDIO REACTIVITY / amplitude drives the neural field in this browser.' : 'Microphone access was unavailable. Voice intent can still use the browser speech interface.';
-      try { recognition.start(); } catch { stopAudioMeter(); setVoiceState('idle'); }
+      if (voiceHelp) voiceHelp.textContent = audioReady ? 'LOCAL AUDIO REACTIVITY / amplitude drives the neural field in this browser.' : 'Microphone access was unavailable. Voice intent can still use the browser speech interface.';
+      try {recognition.start();} catch {stopAudioMeter(); setVoiceState('idle');}
     });
   }
-  document.addEventListener('visibilitychange', () => { if (document.hidden) stopVoice(); });
-  window.addEventListener('pagehide', stopVoice);
-  canvas.addEventListener('webglcontextlost', event => {
-    event.preventDefault(); stopVoice(); cancelAnimationFrame(frame); canvas.hidden = true;
-    voiceButton?.setAttribute('disabled', ''); activityLabel.textContent = 'STATIC FALLBACK / WEBGL CONTEXT LOST';
+  function syncRenderer() {
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0; lastFrame = null;
+    requestVisual();
+  }
+  motionSubscribers.add(syncRenderer);
+  window.addEventListener('resize', requestVisual, {passive:true});
+  canvas.addEventListener('webglcontextlost', () => {
+    contextLost = true; canvas.hidden = true;
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0; lastFrame = null;
+    activityLabel.textContent = 'STATIC FALLBACK / GRAPHICS CONTEXT UNAVAILABLE';
   });
-  if ('IntersectionObserver' in window) new IntersectionObserver(entries => { visible = entries.some(entry => entry.isIntersecting); }, { threshold: .01 }).observe(section);
-  if (reducedMotion.matches) { targetActivity = .2; }
-  resize(); render(performance.now());
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      visible = entries.some(entry => entry.isIntersecting);
+      syncRenderer();
+    }, {threshold:.01});
+    observer.observe(section);
+  } else {
+    const updateVisibility = () => {
+      const bounds = section.getBoundingClientRect();
+      const next = bounds.bottom > 0 && bounds.top < innerHeight;
+      if (next !== visible) {visible = next; syncRenderer();}
+    };
+    window.addEventListener('scroll', updateVisibility, {passive:true});
+    window.addEventListener('resize', updateVisibility, {passive:true});
+    updateVisibility();
+  }
+  window.addEventListener('pagehide', () => {
+    if (frame) cancelAnimationFrame(frame);
+    frame = 0; lastFrame = null;
+  });
 })();

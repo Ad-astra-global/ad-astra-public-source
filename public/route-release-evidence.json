@@ -1,7 +1,9 @@
 {
-  "schema": "ad-astra-public-route-release-evidence/v1",
+  "schema": "ad-astra-route-release-evidence/v1",
+  "generatedAt": "2026-11-11T00:00:00Z",
   "releaseScope": "public-marketing-site-only",
   "customerProductLaunchEnabled": false,
+  "approvedRoutes": [],
   "requiredRouteGates": [
     "contentAndClaims",
     "brandAndRights",
@@ -11,648 +13,1391 @@
     "independentReview",
     "humanReleaseAuthorization"
   ],
-  "approvedRoutes": [],
-  "routes": [
-    {
-      "path": "/",
-      "decision": "pending",
-      "gates": {
-        "contentAndClaims": {
-          "status": "missing",
-          "evidenceRef": null
-        },
-        "brandAndRights": {
-          "status": "missing",
-          "evidenceRef": null
-        },
-        "seoTechnicalQa": {
-          "status": "missing",
-          "evidenceRef": null
-        },
-        "accessibilityResponsiveQa": {
-          "status": "missing",
-          "evidenceRef": null
-        },
-        "privacyAndAnalyticsQa": {
-          "status": "missing",
-          "evidenceRef": null
-        },
-        "independentReview": {
-          "status": "missing",
-          "evidenceRef": null
-        },
-        "humanReleaseAuthorization": {
-          "status": "missing",
-          "evidenceRef": null
-        }
-      }
-    },
-    {
-      "path": "/about/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/account/billing/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/agent/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/company/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/film/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/intelligence/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/knowledge/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/agriculture-food/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/business-professional-services/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/california/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/consumer-personal-ai/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/creative-industries-media/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/digital-commerce/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/education-learning/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/finance-economics/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/government-public-services/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/healthcare-wellness/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/legal-compliance/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/logistics-supply-chain/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/manufacturing-energy/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/positioning/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/positioning/microgrids/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/real-estate-construction/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/science-research/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/markets/travel-hospitality/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/personal-universe/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/platform-preview/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/platform/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/pricing/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/privacy/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/products/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/products/autonomous-workflows/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/products/business-commerce/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/products/core-intelligence/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/products/creative-studio/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/products/developer-platform/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/products/specialist-intelligence/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/security/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/services/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/sign-in/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/start/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/status/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/support/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    },
-    {
-      "path": "/terms/",
-      "decision": "pending",
-      "missingGates": [
-        "contentAndClaims",
-        "brandAndRights",
-        "seoTechnicalQa",
-        "accessibilityResponsiveQa",
-        "privacyAndAnalyticsQa",
-        "independentReview",
-        "humanReleaseAuthorization"
-      ]
-    }
-  ],
+  "availabilityClaims": {
+    "globalAvailability": false,
+    "approvedRegions": []
+  },
   "searchProperties": {
     "googleSearchConsole": {
+      "property": "sc-domain:adastra.global",
       "status": "not-verified",
       "evidenceRef": null
     },
     "bingWebmaster": {
+      "property": "https://adastra.global/",
       "status": "not-verified",
       "evidenceRef": null
     }
   },
-  "capabilityBoundary": {
-    "engineExecution": false,
-    "customerProductAccess": false,
-    "crmWrites": false,
-    "billing": false,
-    "outboundMessaging": false,
-    "paidAdvertising": false
-  },
-  "availabilityClaims": {
-    "globalAvailability": false,
-    "approvedRegions": []
-  }
+  "routes": [
+    {
+      "path": "/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/about/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/accessibility/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Protected review source candidate only. Route content, accessibility, rights, privacy, independent review and executive admission not accepted."
+    },
+    {
+      "path": "/account/billing/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Existing source route was missing from the evidence register. No approval is inferred; retain current public/customer boundary.",
+      "surface": "authenticated-preview"
+    },
+    {
+      "path": "/agent/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/company/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/contact/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Protected review source candidate only. Route content, accessibility, rights, privacy, independent review and executive admission not accepted."
+    },
+    {
+      "path": "/film/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/knowledge/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/life/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Existing source route was missing from the evidence register. No approval is inferred; retain current public/customer boundary.",
+      "surface": "public-preview"
+    },
+    {
+      "path": "/markets/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/agriculture-food/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/business-professional-services/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/california/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/consumer-personal-ai/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/creative-industries-media/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/digital-commerce/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/education-learning/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/finance-economics/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/government-public-services/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/healthcare-wellness/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/legal-compliance/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/logistics-supply-chain/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/manufacturing-energy/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/positioning/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/positioning/microgrids/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/real-estate-construction/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/science-research/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/markets/travel-hospitality/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/platform-preview/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/platform/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/pricing/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/privacy/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Protected review source candidate only. Route content, accessibility, rights, privacy, independent review and executive admission not accepted."
+    },
+    {
+      "path": "/products/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Existing source route was missing from the evidence register. No approval is inferred; retain current public/customer boundary.",
+      "surface": "public-preview"
+    },
+    {
+      "path": "/services/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/sign-in/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "No independent route approval and human release authorization are bound to this source commit."
+    },
+    {
+      "path": "/status/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Protected review source candidate only. Route content, accessibility, rights, privacy, independent review and executive admission not accepted."
+    },
+    {
+      "path": "/terms/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Protected review source candidate only. Route content, accessibility, rights, privacy, independent review and executive admission not accepted."
+    },
+    {
+      "path": "/workspace/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Existing source route was missing from the evidence register. No approval is inferred; retain current public/customer boundary.",
+      "surface": "authenticated-preview"
+    }
+  ]
 }

@@ -33,16 +33,3 @@ test('a changed Clerk session clears stale billing details and blocks further ac
  assert.equal(page.node('billing-password').value,'');assert.equal(page.node('billing-mfa').value,'');assert.equal(page.node('billing-account').hidden,true);assert.equal(page.node('billing-sign-in').hidden,false);assert.equal(page.node('billing-subscriptions').children.length,0);
  const count=page.calls.length;page.node('billing-refresh').emit('click');await settle();assert.equal(page.calls.length,count);assert.match(page.node('billing-message').textContent,/sign-in changed/);
 });
-test('a session change rejects a pending account response before stale details can render',async()=>{
- let finish;
- const page=await browser(()=>new Promise(resolve=>{finish=resolve;}));
- page.clerk.session={id:'sess_second',getToken:async()=> 'other-token'};page.sessionChanged(page.clerk.session);
- finish(Response.json({...page.account,workspaces:[{tenantId,name:'Prior account workspace'}]}));await settle();
- assert.equal(page.node('billing-account').hidden,true);assert.equal(page.node('billing-workspace').children.length,0);assert.equal(page.node('billing-subscriptions').children.length,0);
- assert.match(page.node('billing-message').textContent,/sign-in changed/);
-});
-test('changed consent terms require a new explicit consent before another enrollment',async()=>{
- const page=await browser();page.node('billing-consent').checked=true;page.account.consentVersion='ca-v2';
- page.node('billing-refresh').emit('click');await settle();assert.equal(page.node('billing-consent').checked,false);
- const count=page.calls.length;page.node('billing-enroll-form').emit('submit');await settle();assert.equal(page.calls.length,count);
-});

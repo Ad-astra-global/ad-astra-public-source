@@ -1,12 +1,13 @@
 'use strict';
+const {requestHost,isSiteHost}=require('../lib/public-origin');
 const {authenticateRequest}=require('../lib/auth');
 const subscriptions=require('../lib/subscriptions');
 module.exports=async function handler(req,res){
  for(const [key,value]of Object.entries({'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff','X-Robots-Tag':'noindex, nofollow','Referrer-Policy':'no-referrer'}))res.setHeader(key,value);
  const reply=(status,body)=>{res.statusCode=status;if(status===429)res.setHeader('Retry-After','60');res.end(JSON.stringify(body));};
  if(req.method!=='POST'){res.setHeader('Allow','POST');return reply(405,{error:'method_not_allowed'});}
- const host=String(req.headers?.host||'').toLowerCase();
- if(!['adastra.global',process.env.VERCEL_URL].includes(host)||req.headers?.origin!==`https://${host}`||req.headers?.['sec-fetch-site']==='cross-site'||req.headers?.['x-ad-astra-request']!=='public-v1')return reply(403,{error:'same_origin_required'});
+ const host=requestHost(req);
+ if(!isSiteHost(host)||req.headers?.origin!==`https://${host}`||req.headers?.['sec-fetch-site']==='cross-site'||req.headers?.['x-ad-astra-request']!=='public-v1')return reply(403,{error:'same_origin_required'});
  if(String(req.headers?.['content-type']||'').split(';')[0].trim().toLowerCase()!=='application/json')return reply(415,{error:'json_required'});
  const auth=await authenticateRequest(req);if(!auth.ok)return reply(auth.status,{error:auth.error});
  try{
@@ -23,5 +24,5 @@ module.exports=async function handler(req,res){
   if(body.action==='enroll'&&(typeof key!=='string'||!/^[A-Za-z0-9:_-]{8,128}$/.test(key)))return reply(400,{error:'idempotency_key_required'});
   const result=await subscriptions.call(body.action,input,req.headers.authorization.slice(7),body.action==='enroll'?key:undefined);
   return reply(result.status,result.body);
- }catch(error){return reply(503,{error:error.message==='subscription_release_not_ready'?'subscription_release_not_ready':'subscription_unavailable'});}
+ }catch{return reply(503,{error:'subscription_unavailable'});}
 };

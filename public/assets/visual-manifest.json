@@ -1,101 +1,31 @@
 {
   "version": 1,
-  "purpose": "Ad Astra visual resource archive and active project selection; archived candidates are not current homepage instructions",
-  "productArchitectureManifest": "/assets/products/manifest.json",
+  "purpose": "Public visual inventory for the Ad Astra homepage and Astra Lumen experience",
   "publicSafe": true,
-  "storyCollectionManifest": "/assets/story/manifest.json",
-  "currentStoryDirection": "Human vision, AI, products, AGI engineering research, global positioning, space and ASI research horizon. All conceptual; human visual and rights review pending.",
-  "promotionPolicy": "Candidate assets require human visual review and release-gate approval before public promotion.",
   "assets": [
-    {
-      "id": "ad-astra-hero-cinematic-4mp",
-      "path": "/assets/ad-astra-hero-cinematic-4mp.png",
-      "role": "homepage hero candidate",
-      "kind": "image",
-      "dimensions": "2688x1536",
-      "visualDirection": "high-resolution cinematic AI-realistic blended artwork",
-      "provenance": "Adobe Firefly generation, 2026-11-10",
-      "reviewStatus": "candidate",
-      "alt": "A human profile held within a luminous cyan and violet neural constellation",
-      "lifecycle": "archived-primary-candidate"
-    },
-    {
-      "id": "ad-astra-hero-cinematic-v1",
-      "path": "/assets/ad-astra-hero-cinematic-v1.png",
-      "role": "homepage hero fallback candidate",
-      "kind": "image",
-      "dimensions": "1672x941",
-      "visualDirection": "cinematic AI-realistic blended artwork",
-      "provenance": "Ad Astra visual generation, 2026-11-10",
-      "reviewStatus": "candidate",
-      "alt": "A human profile held within a luminous cyan and violet neural constellation",
-      "lifecycle": "archived-primary-candidate"
-    },
-    {
-      "id": "ad-astra-product-ecosystem-v1",
-      "path": "/assets/ad-astra-product-ecosystem-v1.png",
-      "role": "product constellation artwork",
-      "kind": "image",
-      "dimensions": "1448x1086",
-      "visualDirection": "cinematic AI-realistic blended artwork",
-      "provenance": "Ad Astra visual generation, 2026-11-10",
-      "reviewStatus": "candidate",
-      "alt": "A connected product ecosystem of luminous intelligence nodes"
-    },
-    {
-      "id": "ad-astra-voice-motion-v1",
-      "path": "/assets/ad-astra-voice-motion-v1.png",
-      "role": "voice and motion study artwork",
-      "kind": "image",
-      "dimensions": "1672x941",
-      "visualDirection": "cinematic AI-realistic blended artwork",
-      "provenance": "Ad Astra visual generation, 2026-11-10",
-      "reviewStatus": "candidate",
-      "alt": "A voice waveform flowing into a connected neural field"
-    },
-    {
-      "id": "ad-astra-runway-orbital-motion",
-      "path": "/assets/ad-astra-runway-orbital-motion.mp4",
-      "role": "homepage motion fallback",
-      "kind": "video",
-      "provenance": "Existing first-party motion study",
-      "reviewStatus": "development-preview"
-    },
-    {
-      "id": "ad-astra-horizon-motion",
-      "path": "/assets/ad-astra-horizon-motion.mp4",
-      "role": "product ecosystem motion fallback",
-      "kind": "video",
-      "provenance": "Existing first-party motion study",
-      "reviewStatus": "production-preview"
-    },
     {
       "id": "astra-polaris-platform-mockup",
       "path": "/assets/astra-polaris-platform-mockup.png",
       "role": "public customer platform mockup",
-      "alt": "Futuristic Ad Astra customer platform concept with a glowing neural brain, global network arcs and modular workspace panels",
-      "lifecycle": "archived-primary-candidate"
+      "alt": "Futuristic Ad Astra customer platform concept with a glowing neural brain, global network arcs and modular workspace panels"
     },
     {
       "id": "astra-lumen-neural-concierge",
       "path": "/assets/astra-lumen-neural-concierge.png",
       "role": "public neural concierge artwork",
-      "alt": "Cinematic side profile of a luminous neural figure with cyan rim light, violet pathways, and a warm gold brain core",
-      "lifecycle": "archived-primary-candidate"
+      "alt": "Cinematic side profile of a luminous neural figure with cyan rim light, violet pathways, and a warm gold brain core"
     },
     {
       "id": "astra-lumen-neural-brain",
       "path": "/assets/astra-lumen-neural-brain.png",
       "role": "hero neural artwork",
-      "alt": "Luminous blue and violet neural brain with connected signal nodes",
-      "lifecycle": "archived-primary-candidate"
+      "alt": "Luminous blue and violet neural brain with connected signal nodes"
     },
     {
       "id": "astra-lumen-neural-profile",
       "path": "/assets/astra-lumen-neural-profile.png",
       "role": "neural profile artwork",
-      "alt": "Side profile of a luminous neural figure with a glowing connected brain",
-      "lifecycle": "archived-primary-candidate"
+      "alt": "Side profile of a luminous neural figure with a glowing connected brain"
     },
     {
       "id": "astra-lumen-neural-horizon",
@@ -140,13 +70,10 @@
       "alt": "Softly lit horizon suggesting a new direction"
     },
     {
-      "id": "ad-astra-orbital-mark",
-      "path": "/assets/brand/ad-astra-mark.svg",
-      "role": "first-party orbital brand symbol paired with the semantic wordmark",
-      "alt": "",
-      "kind": "vector",
-      "bytes": 604,
-      "sha256": "041f448e91faa5ee2097c5fb301b53aedec92f4199fadd403903440f876b383c"
+      "id": "ad-astra-logo-transparent",
+      "path": "/assets/ad-astra-logo-transparent.png",
+      "role": "brand mark",
+      "alt": "Ad Astra orbital logo"
     },
     {
       "id": "astra-lumen-neural-profile-canvas",
@@ -159,44 +86,9 @@
       "path": "/assets/astra-lumen-neural-profile-canvas-mobile.png",
       "role": "mobile neural canvas artwork",
       "alt": "Mobile composition of a cyan neural profile with a violet connected brain"
-    },
-    {
-      "id": "ad-astra-neural-spiral",
-      "path": "/assets/neural-master/delivery/neural-core-3840.avif",
-      "role": "Signature neural spiral; homepage and workspace identity",
-      "kind": "image",
-      "provenanceManifest": "/assets/neural-master/delivery/manifest.json",
-      "origin": {
-        "kind": "first-party-code",
-        "resourceId": "native-neural-cgi",
-        "version": "7154081165187348da70616ae400ca463a3858fd7fbdcd883a1beaa84827d3b7"
-      },
-      "reviewStatus": "candidate",
-      "alt": "An original CGI glass neural sculpture with a champagne spiral above a planetary horizon."
-    },
-    {
-      "id": "ad-astra-company-motion-study",
-      "path": "/assets/brand/ad-astra-neural-study.mp4",
-      "kind": "video",
-      "role": "Twelve-second silent CGI concept study; separate from the unfinished final company film",
-      "bytes": 1538447,
-      "sha256": "c0492b2a735fdd31c32752cee9bbdc62b5fc40feab66f043045ae1be164233af",
-      "width": 960,
-      "height": 540,
-      "seconds": 12,
-      "audio": false,
-      "poster": "/assets/brand/ad-astra-neural-study.jpg",
-      "captions": "/assets/brand/ad-astra-neural-study.vtt",
-      "provenanceManifest": "config/company-motion-study.json",
-      "reviewStatus": "candidate"
     }
   ],
   "withheld": [
     "Internal neural-sphere screenshots remain private-only and are not published."
-  ],
-  "activeSelection": {
-    "authority": "projects/website-customer-experience/asset-selections.json",
-    "signatureAsset": "/assets/neural-master/delivery/neural-core-3840.avif",
-    "review": "pending-consolidated-visual-review"
-  }
+  ]
 }
