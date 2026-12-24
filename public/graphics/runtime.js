@@ -8,6 +8,10 @@ const LIMITS = Object.freeze({
   balanced: {maxDpr: 2, postprocessing: true},
   cinematic: {maxDpr: 2, postprocessing: true}
 });
+const ADAPTER_PROFILES = Object.freeze({
+  'design-b': Object.freeze(['mobile', 'balanced']),
+  gtx: Object.freeze(['balanced', 'cinematic'])
+});
 
 export function chooseBrowserGraphicsProfile({webgl2 = false, webgpu = false, reducedMotion = false, saveData = false, mobile = false, highPerformance = false, explicit3DConsent = false} = {}) {
   if (!explicit3DConsent) return {renderer: 'static', profile: 'static', reason: 'consent-required', budget: LIMITS.static};
@@ -26,6 +30,10 @@ export function createGraphicsRuntime({canvas, systemId, experience = 'design-b'
   if (selection.renderer === 'static') {
     onFallback?.(selection.reason);
     return {selection, renderer: 'static', start() {}, stop() {}, dispose() {}};
+  }
+  if (!ADAPTER_PROFILES[experience]?.includes(selection.profile)) {
+    onFallback?.('ADAPTER_PROFILE_UNBOUND');
+    return {selection: {...selection, renderer: 'static', reason: 'adapter-profile-unbound'}, renderer: 'static', start() {}, stop() {}, dispose() {}};
   }
   const create = experience === 'design-b' ? createDesignBAdapter : createGtxAdapter;
   const renderer = create({canvas, systemId, budget: selection.budget, environment, onFallback});
