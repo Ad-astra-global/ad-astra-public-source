@@ -1,0 +1,322 @@
+{
+  "schema": "ad-astra/final-visual-route-alignment/v1",
+  "baselineLibraryId": "libfile_d7ba30bfe31c8191b32574bdf8d1a8b7",
+  "canonicalSourceHead": "137618e93e3b25dbc22dfa5c8444eae8d2402567",
+  "routes": [
+    {
+      "canonicalRoute": "/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/about/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/about/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/accessibility/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/accessibility/",
+      "role": "trust-and-operational",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/account/billing/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/account/billing/",
+      "role": "protected-customer-runtime",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/agent/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/agent/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/company/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/company/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/contact/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/contact/",
+      "role": "trust-and-operational",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/film/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/film/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/knowledge/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/knowledge/",
+      "role": "protected-customer-runtime",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/life/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/life/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/agriculture-food/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/agriculture-food/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/business-professional-services/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/business-professional-services/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/california/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/california/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/consumer-personal-ai/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/consumer-personal-ai/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/creative-industries-media/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/creative-industries-media/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/digital-commerce/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/digital-commerce/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/education-learning/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/education-learning/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/finance-economics/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/finance-economics/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/government-public-services/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/government-public-services/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/healthcare-wellness/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/healthcare-wellness/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/legal-compliance/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/legal-compliance/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/logistics-supply-chain/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/logistics-supply-chain/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/manufacturing-energy/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/manufacturing-energy/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/positioning/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/positioning/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/positioning/microgrids/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/positioning/microgrids/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/real-estate-construction/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/real-estate-construction/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/science-research/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/science-research/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/markets/travel-hospitality/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/markets/travel-hospitality/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/platform/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/platform/",
+      "role": "protected-customer-runtime",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/platform-preview/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/platform-preview/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/pricing/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/pricing/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/privacy/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/privacy/",
+      "role": "trust-and-operational",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/products/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/products/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/services/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/services/",
+      "role": "public-marketing",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/sign-in/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/sign-in/",
+      "role": "protected-customer-runtime",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/status/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/status/",
+      "role": "trust-and-operational",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/terms/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/terms/",
+      "role": "trust-and-operational",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    },
+    {
+      "canonicalRoute": "/workspace/",
+      "isolatedVisualCandidateRoute": "/_visual-qa/workspace/",
+      "role": "protected-customer-runtime",
+      "canonicalDecision": "held",
+      "productionRouteReplacement": false,
+      "acceptance": "design and local QA only; canonical runtime preserved"
+    }
+  ],
+  "publicActivation": false,
+  "checkout": false,
+  "productionPromotion": false
+}

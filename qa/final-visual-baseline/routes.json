@@ -1,0 +1,274 @@
+[
+  {
+    "path": "/",
+    "title": "Ad Astra Global",
+    "scene": "cosmic-atlas",
+    "state": "private visual baseline"
+  },
+  {
+    "path": "about/",
+    "title": "About Ad Astra",
+    "scene": "neural-field",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "accessibility/",
+    "title": "Accessibility",
+    "scene": "knowledge-graph",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "account/billing/",
+    "title": "Account and billing",
+    "scene": "data-landscape",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "agent/",
+    "title": "Astra Polaris / Lumen",
+    "scene": "neural-field",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "company/",
+    "title": "A company with a purpose",
+    "scene": "neural-field",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "contact/",
+    "title": "Human support",
+    "scene": "knowledge-graph",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "film/",
+    "title": "Earth to the stars \u00b7 media",
+    "scene": "cosmic-atlas",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "knowledge/",
+    "title": "Knowledge workspace",
+    "scene": "knowledge-graph",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "life/",
+    "title": "Astra Life",
+    "scene": "temporal-flow",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/agriculture-food/",
+    "title": "Agriculture Food",
+    "scene": "scientific-field",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/business-professional-services/",
+    "title": "Business Professional Services",
+    "scene": "industrial-twin",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/california/",
+    "title": "California",
+    "scene": "cosmic-atlas",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/consumer-personal-ai/",
+    "title": "Consumer Personal Ai",
+    "scene": "neural-field",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/creative-industries-media/",
+    "title": "Creative Industries Media",
+    "scene": "neural-field",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/digital-commerce/",
+    "title": "Digital Commerce",
+    "scene": "data-landscape",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/education-learning/",
+    "title": "Education Learning",
+    "scene": "knowledge-graph",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/finance-economics/",
+    "title": "Finance Economics",
+    "scene": "data-landscape",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/government-public-services/",
+    "title": "Government Public Services",
+    "scene": "industrial-twin",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/healthcare-wellness/",
+    "title": "Healthcare Wellness",
+    "scene": "scientific-field",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/",
+    "title": "Global market directions",
+    "scene": "cosmic-atlas",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/legal-compliance/",
+    "title": "Legal Compliance",
+    "scene": "knowledge-graph",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/logistics-supply-chain/",
+    "title": "Logistics Supply Chain",
+    "scene": "industrial-twin",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/manufacturing-energy/",
+    "title": "Manufacturing Energy",
+    "scene": "industrial-twin",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/positioning/",
+    "title": "Positioning",
+    "scene": "industrial-twin",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/positioning/microgrids/",
+    "title": "Microgrids",
+    "scene": "industrial-twin",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/real-estate-construction/",
+    "title": "Real Estate Construction",
+    "scene": "industrial-twin",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/science-research/",
+    "title": "Science Research",
+    "scene": "scientific-field",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "markets/travel-hospitality/",
+    "title": "Travel Hospitality",
+    "scene": "cosmic-atlas",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "platform/",
+    "title": "The intelligence platform",
+    "scene": "industrial-twin",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "platform-preview/",
+    "title": "Platform design preview",
+    "scene": "industrial-twin",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "pricing/",
+    "title": "Plans and pricing",
+    "scene": "data-landscape",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "privacy/",
+    "title": "Privacy and customer control",
+    "scene": "knowledge-graph",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "products/",
+    "title": "Products & solutions",
+    "scene": "knowledge-graph",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "services/",
+    "title": "Solutions for human progress",
+    "scene": "industrial-twin",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "sign-in/",
+    "title": "Secure customer access",
+    "scene": "temporal-flow",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "status/",
+    "title": "Capability status",
+    "scene": "data-landscape",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "terms/",
+    "title": "Terms and limitations",
+    "scene": "knowledge-graph",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  },
+  {
+    "path": "workspace/",
+    "title": "Your Ad Astra workspace",
+    "scene": "temporal-flow",
+    "state": "planned / private visual baseline",
+    "source": "canonical route roster; previous private editorial semantic copy (not visual design)"
+  }
+]

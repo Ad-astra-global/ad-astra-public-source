@@ -1,0 +1,8 @@
+{
+  "status": "LOCAL_ARTIFACT_VERIFIED",
+  "files": 151,
+  "candidateDigest": "2010955483c5c620c24b0a0e0ba897293a98543c6fec29d75db63ef16729ea63",
+  "productionAccepted": false,
+  "hostedWorker": false,
+  "negativeTests": 3
+}
