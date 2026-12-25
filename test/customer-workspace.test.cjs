@@ -18,6 +18,9 @@ function saved(productId='day',status='completed') {
 }
 let calls=[];
 beforeEach(()=>{
+ // Production-shaped fixtures must not inherit a real isolated-QA build classification.
+ for(const key of Object.keys(process.env))if(key==='VERCEL_TARGET_ENV'||key==='AD_ASTRA_QA_WORKSPACE_STATUS_ONLY'||key.startsWith('AD_ASTRA_STAGING_'))delete process.env[key];
+ 
  process.env.AD_ASTRA_SUBSCRIPTION_ENVIRONMENT='production';process.env.AD_ASTRA_CUSTOMER_WORKSPACE_SECRET='synthetic-bridge-secret-only-00000000';calls=[];
  global.fetch=async(url,options)=>{calls.push({url,options});return Response.json(saved(JSON.parse(options.body).productId || 'day'));};
 });

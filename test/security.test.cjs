@@ -29,6 +29,8 @@ const actions=()=>calls.filter(call=>call.url.endsWith('/astra-customer-workspac
 beforeEach(()=>{
  for(const key of Object.keys(process.env))if(!(key in originalEnv))delete process.env[key];
  Object.assign(process.env,originalEnv,{AD_ASTRA_ACCESS_MODE:'authenticated',AD_ASTRA_AUTH_ISSUER:'https://clerk.adastra.global',AD_ASTRA_AUTH_JWKS_URL:'https://clerk.adastra.global/.well-known/jwks.json',AD_ASTRA_AUTH_AUDIENCE:'ad-astra-workspace',AD_ASTRA_DAILY_BUDGET_MICRO_USD:'10000000',KV_REST_API_URL:'https://redis.invalid',KV_REST_API_TOKEN:'synthetic-test-only',VERCEL_ENV:'production',AD_ASTRA_SUBSCRIPTION_ENVIRONMENT:'production',AD_ASTRA_CUSTOMER_RUNTIME_ENABLED:'true',AD_ASTRA_CUSTOMER_WORKSPACE_SECRET:'synthetic-test-only-bridge-secret-000000'});
+ // Production-shaped fixture must not inherit real isolated-QA build classification.
+ for(const key of Object.keys(process.env))if(key==='VERCEL_TARGET_ENV'||key==='AD_ASTRA_QA_WORKSPACE_STATUS_ONLY'||key.startsWith('AD_ASTRA_STAGING_'))delete process.env[key];
  for(const flag of gates.FLAGS)process.env[flag]='true';
  delete process.env.OPENAI_API_KEY;delete process.env.OPENAI_MODEL;
  calls=[];redisResult=[1,11,3600];runtimeStatus=200;access=true;recoveryStatus=404;
