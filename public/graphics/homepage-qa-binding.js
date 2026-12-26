@@ -20,7 +20,7 @@ export async function mountGraphicsReview(host=globalThis){
  scene.addEventListener('change',()=>{staticView();describe();});experience.addEventListener('change',()=>staticView());$('stop').addEventListener('click',()=>staticView());
  $('start').addEventListener('click',event=>{
   staticView();if(!isGraphicsReviewLocation(host.location))return;
-  const old=$('canvas'),canvas=old.cloneNode();old.replaceWith(canvas);let fallback=null;
+  const old=$('canvas'),canvas=d.createElement('canvas');canvas.id=old.id;canvas.setAttribute('aria-hidden','true');old.replaceWith(canvas);let fallback=null;
   active=createGraphicsRuntime({canvas,systemId:scene.value,experience:experience.value,environment:'isolated-qa',consent:true,event,host,mobile:isMobileGraphicsViewport(host.innerWidth),highPerformance:experience.value==='gtx',onFallback:reason=>{fallback=reason;visual.dataset.renderer='static';state.textContent='Static fallback: '+reason;}});
   if(active.renderer==='webgl2'){visual.dataset.renderer='webgl2';state.textContent='Conceptual WebGL2 preview — '+active.selection.profile;active.start();}
   else {visual.dataset.renderer='static';state.textContent='Static fallback: '+(fallback||active.selection.reason);}

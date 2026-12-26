@@ -1,0 +1,27 @@
+/* Earth-to-Stars institutional shell, shared with canonical protected and trust surfaces.
+   Visual styling only: no identity, consent, entitlement, API, visibility, or motion changes.
+   Do not load private artwork or unapproved fonts; preserve existing authenticated controls. */
+:root{--astra-black:#060709;--astra-panel:#11121a;--astra-white:#f5fbff;--astra-muted:#aab7c4;--astra-mint:#55f3c8;--astra-violet:#ab80ff;--astra-line:#313f48;--astra-focus:#55f3c8}
+body:not(.aa-review){--bg:var(--astra-black);--ink:var(--astra-black);--ink-soft:var(--astra-panel);--text:var(--astra-white);--mist:var(--astra-white);--muted:var(--astra-muted);--line:var(--astra-line);--accent:var(--astra-mint);--cyan:var(--astra-mint);--gold:#e8c798;background:radial-gradient(ellipse at 84% 0,#172c2b 0%,transparent 42rem),var(--astra-black);color:var(--astra-white);font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+body:not(.aa-review) header,body:not(.aa-review) footer{background:#090b0f;border-color:var(--astra-line)}
+body:not(.aa-review) .brand{color:var(--astra-white);letter-spacing:.13em}
+body:not(.aa-review) .brand span{color:var(--astra-muted)}
+body:not(.aa-review) .eyebrow{color:var(--astra-mint);font-family:ui-monospace,monospace;letter-spacing:.11em}
+body:not(.aa-review) h1{font-weight:700;letter-spacing:-.045em;line-height:1.08;overflow-wrap:anywhere}
+body:not(.aa-review) h1 span,body:not(.aa-review) .market-hero h1 em{color:var(--astra-mint)}
+body:not(.aa-review) .billing-card,body:not(.aa-review) .market-card,body:not(.aa-review) .workspace-layout .work{border-color:var(--astra-line)}
+body:not(.aa-review) .notice,body:not(.aa-review) .release-notice,body:not(.aa-review) .message{border-color:#55f3c8;background:#142622;color:#defff6}
+body:not(.aa-review) .button:not(.alt):not(:disabled),body:not(.aa-review) .button.primary:not(:disabled){background:var(--astra-mint);border-color:var(--astra-mint);color:#041410}
+body:not(.aa-review) .button.alt:not(:disabled){background:var(--astra-panel);border-color:#63817b;color:var(--astra-mint)}
+body:not(.aa-review) a:focus-visible,body:not(.aa-review) button:focus-visible,body:not(.aa-review) input:focus-visible,body:not(.aa-review) textarea:focus-visible,body:not(.aa-review) select:focus-visible{outline:3px solid var(--astra-focus);outline-offset:4px}
+.aa-review{--astra-trust-link:#0b6558;--astra-trust-focus:#0b6558}
+.aa-review .review-header,.aa-review .review-footer{background:var(--astra-black);color:var(--astra-white);border-bottom:1px solid var(--astra-line)}
+.aa-review .review-brand{color:var(--astra-white);letter-spacing:.13em}
+.aa-review .review-brand span{color:var(--astra-muted)}
+.aa-review .review-kicker{font-family:ui-monospace,monospace;color:var(--astra-trust-link)}
+.aa-review .review-main h1{font-weight:720;letter-spacing:-.04em;overflow-wrap:anywhere}
+.aa-review .review-main a{color:var(--astra-trust-link)}
+.aa-review .review-main button:not(:disabled){background:#0b6558;border-color:#0b6558;color:#fff}
+.aa-review .review-main a:focus-visible,.aa-review .review-main button:focus-visible{outline:3px solid var(--astra-trust-focus);outline-offset:4px}
+.aa-review .review-header a:focus-visible,.aa-review .review-footer a:focus-visible{outline:3px solid var(--astra-focus);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
