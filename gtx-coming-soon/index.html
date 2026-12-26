@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#030509">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="Ad Astra Global GTX — coming soon.">
+  <title>Ad Astra Global — GTX</title>
+  <style>
+    :root { color-scheme: dark; --white:#f4f7ff; --muted:#8d9bb5; --cyan:#7ee7f5; --blue:#7e9bff; --line:rgba(185,215,255,.2); }
+    * { box-sizing:border-box; }
+    html,body { margin:0; min-width:320px; min-height:100%; background:#030509; color:var(--white); font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    body { overflow-x:hidden; }
+    a { color:inherit; text-decoration:none; }
+    button { font:inherit; color:inherit; }
+    :focus-visible { outline:2px solid var(--cyan); outline-offset:4px; }
+    .stage { position:relative; min-height:100svh; overflow:hidden; isolation:isolate; background:#030509; }
+    #gtx { position:absolute; inset:0; width:100%; height:100%; display:block; z-index:-2; }
+    .fallback { position:absolute; inset:0; z-index:-3; background:radial-gradient(ellipse at 56% 45%,rgba(73,138,201,.26),transparent 24%),radial-gradient(ellipse at 67% 67%,rgba(126,155,255,.13),transparent 27%),linear-gradient(135deg,#060a13,#020307 70%); }
+    .vignette { position:absolute; inset:0; pointer-events:none; z-index:-1; background:radial-gradient(ellipse at center,transparent 24%,rgba(1,2,5,.18) 56%,rgba(1,2,5,.82) 100%),linear-gradient(180deg,rgba(1,2,5,.54),transparent 28%,transparent 67%,rgba(1,2,5,.8)); }
+    .topbar { position:relative; z-index:2; display:flex; justify-content:space-between; align-items:center; width:min(1240px,calc(100% - 64px)); margin:auto; padding:30px 0; }
+    .brand { display:flex; align-items:center; gap:12px; font-weight:700; font-size:12px; letter-spacing:.19em; text-transform:uppercase; }
+    .brand-mark { position:relative; width:30px; height:30px; display:grid; place-items:center; }
+    .brand-mark::before,.brand-mark::after { content:""; position:absolute; border:1px solid var(--cyan); border-radius:50%; transform:rotate(-34deg); }
+    .brand-mark::before { width:29px; height:11px; }
+    .brand-mark::after { width:11px; height:29px; border-color:var(--blue); }
+    .brand-mark i { width:5px; height:5px; border-radius:50%; background:var(--cyan); box-shadow:0 0 15px var(--cyan); }
+    .nav { display:flex; align-items:center; gap:24px; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+    .nav a:hover { color:var(--white); }
+    .state { display:inline-flex; align-items:center; gap:8px; color:var(--white); }
+    .state::before { content:""; width:6px; height:6px; border-radius:50%; background:#edc873; box-shadow:0 0 12px #edc873; }
+    .content { width:min(1240px,calc(100% - 64px)); min-height:calc(100svh - 92px); margin:auto; padding:5vh 0 36px; display:flex; flex-direction:column; justify-content:space-between; }
+    .eyebrow { margin:0 0 25px; color:var(--cyan); font-size:11px; font-weight:700; letter-spacing:.23em; text-transform:uppercase; }
+    .eyebrow span { color:var(--muted); }
+    h1 { max-width:810px; margin:0; font-size:clamp(4rem,10vw,9.2rem); font-weight:500; line-height:.84; letter-spacing:-.085em; text-transform:uppercase; }
+    h1 em { color:#9aa9ff; font-style:normal; }
+    .lead { max-width:460px; margin:31px 0 0; color:#c3cce0; font-size:clamp(1rem,1.6vw,1.17rem); line-height:1.6; }
+    .actions { display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-top:29px; }
+    .button { display:inline-flex; min-height:46px; align-items:center; justify-content:center; padding:0 18px; border:1px solid rgba(244,247,255,.7); border-radius:2px; background:rgba(3,5,9,.24); font-size:11px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; transition:background .2s ease,color .2s ease,border-color .2s ease; }
+    .button:hover { background:var(--white); color:#030509; border-color:var(--white); }
+    .button.secondary { border-color:var(--line); color:var(--muted); }
+    .button.secondary:hover { color:var(--white); background:rgba(126,155,255,.1); border-color:var(--blue); }
+    .bottom { display:grid; grid-template-columns:1.3fr .7fr; gap:32px; align-items:end; }
+    .proof { max-width:610px; color:var(--muted); font-size:13px; line-height:1.65; }
+    .proof strong { display:block; margin-bottom:6px; color:var(--white); font-size:12px; letter-spacing:.14em; text-transform:uppercase; }
+    .telemetry { justify-self:end; width:min(100%,330px); padding:17px 18px; border:1px solid var(--line); background:rgba(5,9,17,.48); backdrop-filter:blur(14px); }
+    .telemetry-head { display:flex; justify-content:space-between; color:var(--muted); font-size:10px; letter-spacing:.16em; text-transform:uppercase; }
+    .telemetry-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; margin-top:15px; }
+    .telemetry-grid b { display:block; font-size:17px; font-weight:500; letter-spacing:-.04em; }
+    .telemetry-grid span { display:block; margin-top:3px; color:var(--muted); font-size:9px; letter-spacing:.12em; text-transform:uppercase; }
+    .footer { display:flex; justify-content:space-between; gap:20px; width:min(1240px,calc(100% - 64px)); margin:auto; padding:21px 0; border-top:1px solid rgba(185,215,255,.12); color:var(--muted); font-size:10px; letter-spacing:.14em; text-transform:uppercase; }
+    .footer-links { display:flex; gap:20px; }
+    .footer a:hover { color:var(--white); }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    @media (max-width:720px) {
+      .topbar,.content,.footer { width:calc(100% - 36px); }
+      .topbar { padding:20px 0; }
+      .brand { font-size:10px; letter-spacing:.14em; }
+      .nav a { display:none; }
+      .content { min-height:calc(100svh - 73px); padding:7vh 0 27px; }
+      h1 { font-size:clamp(3.65rem,17vw,6.2rem); }
+      .lead { margin-top:25px; font-size:1rem; }
+      .bottom { display:block; }
+      .telemetry { width:100%; margin-top:27px; }
+      .footer { padding:17px 0; }
+      .footer-links { gap:12px; }
+      .footer-links a:first-child { display:none; }
+    }
+    @media (prefers-reduced-motion:reduce) { .motion-note { display:inline; } }
+  </style>
+</head>
+<body>
+  <div class="stage" id="top">
+    <div class="fallback" aria-hidden="true"></div>
+    <canvas id="gtx" aria-hidden="true"></canvas>
+    <div class="vignette" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="Ad Astra Global home"><span class="brand-mark" aria-hidden="true"><i></i></span><span>Ad Astra Global</span></a>
+      <nav class="nav" aria-label="Primary navigation"><a href="#spec">GTX system</a><a href="mailto:contact@adastra.global">Contact</a><span class="state">Coming soon</span></nav>
+    </header>
+    <main class="content">
+      <section aria-labelledby="title">
+        <p class="eyebrow">GTX <span>/ Graphics intelligence experience</span></p>
+        <h1 id="title">A new<br>visual <em>engine.</em></h1>
+        <p class="lead">Ad Astra Global GTX is being prepared as a governed graphics system for the next generation of human and machine experiences.</p>
+        <div class="actions"><a class="button" href="#spec">Enter the system</a><a class="button secondary" href="mailto:contact@adastra.global">Contact the team</a></div>
+      </section>
+      <section class="bottom" id="spec" aria-label="GTX status">
+        <p class="proof"><strong>Coming soon / GTX preview</strong>This is a visual preview. No production inference, customer account, checkout, or live service is represented here. Final capabilities will be published only after verified acceptance.</p>
+        <aside class="telemetry" aria-label="Graphics preview status"><div class="telemetry-head"><span>System status</span><span>QA preview</span></div><div class="telemetry-grid"><div><b id="fps">—</b><span>render fps</span></div><div><b id="mode">WebGL2</b><span>graphics path</span></div><div><b id="quality">AUTO</b><span>quality mode</span></div></div></aside>
+      </section>
+    </main>
+    <footer class="footer"><span>© 2026 Ad Astra Global</span><div class="footer-links"><a href="#spec">System status</a><a href="mailto:contact@adastra.global">Contact</a><a href="#top">Back to top</a></div></footer>
+    <p class="sr-only" id="fallback-note">The animated GTX visual is decorative. The coming-soon status and page content remain available without graphics acceleration.</p>
+  </div>
+  <script>
+    (() => {
+      const canvas = document.getElementById('gtx');
+      const fpsNode = document.getElementById('fps');
+      const qualityNode = document.getElementById('quality');
+      const modeNode = document.getElementById('mode');
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const saveData = navigator.connection && navigator.connection.saveData;
+      const gl = canvas.getContext('webgl2', { antialias:false, alpha:false, powerPreference:'high-performance' });
+      if (!gl) { modeNode.textContent = 'FALLBACK'; document.getElementById('fallback-note').removeAttribute('aria-hidden'); return; }
+      const vertex = `#version 300 es\n in vec2 p; out vec2 uv; void main(){ uv=p*.5+.5; gl_Position=vec4(p,0.,1.); }`;
+      const fragment = `#version 300 es\n precision highp float; in vec2 uv; out vec4 outColor; uniform vec2 resolution; uniform float time;\n float hash21(vec2 p){ p=fract(p*vec2(123.34,456.21)); p+=dot(p,p+45.32); return fract(p.x*p.y); }\n float noise(vec2 p){ vec2 i=floor(p),f=fract(p); f=f*f*(3.-2.*f); return mix(mix(hash21(i),hash21(i+vec2(1,0)),f.x),mix(hash21(i+vec2(0,1)),hash21(i+vec2(1,1)),f.x),f.y); }\n void main(){ vec2 p=(gl_FragCoord.xy-.5*resolution)/resolution.y; float t=time; vec3 col=vec3(.012,.018,.035);\n   float horizon=exp(-abs(p.y+.18)*10.); float grid=0.; vec2 g=p; g.y += .18; g.x *= 1.35; float z=1./max(.08,g.y+.34); vec2 gp=vec2(g.x*z,z); grid += smoothstep(.94,1.,sin(gp.x*12.)); grid += smoothstep(.94,1.,sin(gp.y*2.8));\n   float lines=exp(-abs(p.y+.14)*3.)*grid*.055; col += vec3(.18,.48,.62)*(horizon*.13+lines);\n   vec2 q=p; q.x += .13*sin(t*.11); q.y += .07*cos(t*.14); float r=length(q-vec2(.28,-.05)); float sphere=exp(-r*r*5.5); float bands=sin(18.*atan(q.y+.05,q.x-.28)+r*34.-t*.35); col += sphere*vec3(.06,.14,.23)*(1.0+.35*bands);\n   float net=noise(p*3.2+vec2(t*.025,-t*.018)); float signal=smoothstep(.76,.98,net)*exp(-length(p-vec2(-.18,.12))*1.3); col += signal*vec3(.12,.38,.53);\n   float scan=exp(-pow((p.y-sin(t*.18)*.18)*22.,2.)); col += scan*vec3(.08,.22,.29);\n   float stars=smoothstep(.997,.999,hash21(floor((p+vec2(2.))*resolution/4.))); col += stars*vec3(.25,.45,.7);\n   float fade=1.-smoothstep(.55,1.15,length(p*vec2(.75,1.))); col*=.45+.55*fade; outColor=vec4(col,1.); }`;
+      function shader(type, source) { const s=gl.createShader(type); gl.shaderSource(s,source); gl.compileShader(s); return s; }
+      const program=gl.createProgram(), vs=shader(gl.VERTEX_SHADER,vertex), fs=shader(gl.FRAGMENT_SHADER,fragment); gl.attachShader(program,vs); gl.attachShader(program,fs); gl.linkProgram(program);
+      if (!gl.getProgramParameter(program,gl.LINK_STATUS)) { modeNode.textContent='FALLBACK'; return; }
+      const buffer=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,buffer); gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+      const loc=gl.getAttribLocation(program,'p'); gl.useProgram(program); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
+      const timeLoc=gl.getUniformLocation(program,'time'), resLoc=gl.getUniformLocation(program,'resolution'); let start=performance.now(), last=start, frames=0, paused=reduce||saveData;
+      const maxDpr=(innerWidth<700||saveData)?1:Math.min(devicePixelRatio||1,2); qualityNode.textContent=paused?'STATIC':maxDpr>1?'HIGH':'AUTO';
+      function resize(){ const w=Math.round(innerWidth*maxDpr),h=Math.round(innerHeight*maxDpr); if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h);} }
+      function draw(now){ resize(); const t=paused?0:(now-start)/1000; gl.uniform1f(timeLoc,t); gl.uniform2f(resLoc,canvas.width,canvas.height); gl.drawArrays(gl.TRIANGLES,0,3); frames++; if(now-last>900){fpsNode.textContent=String(Math.round(frames*1000/(now-last))); frames=0;last=now;} if(!paused) requestAnimationFrame(draw); else { fpsNode.textContent='STATIC'; } }
+      addEventListener('resize',resize,{passive:true}); draw(performance.now());
+    })();
+  </script>
+</body>
+</html>
