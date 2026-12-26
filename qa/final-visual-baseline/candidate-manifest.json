@@ -1,0 +1,775 @@
+{
+  "schema": "ad-astra/private-graphics-candidate/v1",
+  "classification": "FINAL PRIVATE CREATIVE BASELINE / QA ONLY",
+  "sourceReference": "Ad-astra-global/ad-astra-public-source recovered #98 head 137618e93e3b25dbc22dfa5c8444eae8d2402567 (canonical roster/core/interfaces; new visual baseline)",
+  "baselinePrivatePackage": "libfile_0820f29111b48191a8067ad1f41ad486",
+  "coreContractSha256": "702a4483c1efb6da4ea72df906730f2a77db745f48ca489fccd3662d2cf99822",
+  "retainedExactBrowserFiles": {
+    "scene-atlas.js": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad",
+    "profile-budgets.js": "5b2881dd68e0f474590277cbc081a7f1476c443598f0c288822d2bf8931f3f23",
+    "runtime.js": "0a350bf371837e1a2fd90d0d8c2c7a3add161e13101416d44eee68748461903d",
+    "adapters/design-b-webgl2.js": "853dde64d665c1c3c9c4a068f0725f2f6894f779058469374807a405c25fae84",
+    "adapters/gtx-webgl2.js": "55baecdfc4cebfe4dca305e426af08328fa3cdd6ee3a1c16075c20df89a63ac4"
+  },
+  "productionAccepted": false,
+  "customerActivation": false,
+  "workerHostedBinding": null,
+  "noExternalWrites": true,
+  "files": [
+    {
+      "path": "about/index.html",
+      "sha256": "156239451e933ce52bfdb80e0968cf8c23fd3a58a5ac93c1ecdd58ab8d4776ac",
+      "bytes": 2582
+    },
+    {
+      "path": "accessibility/index.html",
+      "sha256": "452c72d8f5204eda95c522e68a71d83d2499bfb3dad19987d07b642e3e7fab3f",
+      "bytes": 2697
+    },
+    {
+      "path": "account/billing/index.html",
+      "sha256": "d355a2cf420d49903ee00743269e623b0b3e3b9d68a12bd0641b7a7f8bd5f2e2",
+      "bytes": 2847
+    },
+    {
+      "path": "agent/index.html",
+      "sha256": "6360d3407cb48e715c60a14bad0ac8c1bfddd8d9fb3f0f77b1e2d02e07d2f839",
+      "bytes": 2666
+    },
+    {
+      "path": "assets/beyond-spectrum.webp",
+      "sha256": "17599c753573aeddc6f032d8a829a847a3e6c34047a09f3e7db0dda2012ef52a",
+      "bytes": 243148
+    },
+    {
+      "path": "assets/cards/aegis-cyber.svg",
+      "sha256": "03c69a4b61b57bb1a2bc9b52bca3b81323cb47d27c3180b7bf8d697697fd0e45",
+      "bytes": 1565
+    },
+    {
+      "path": "assets/cards/altair-engineering.svg",
+      "sha256": "63afcf5bccfe4f59e699b68fbfcdf1b56d3a8499ee6f1cd7f2d594d90007013a",
+      "bytes": 1761
+    },
+    {
+      "path": "assets/cards/altair-signal.svg",
+      "sha256": "3bc77f19f809b06c109e03b0ab5c84fb06b4ed14b40f2dca6adfadfbe6c46b09",
+      "bytes": 1541
+    },
+    {
+      "path": "assets/cards/andromeda-global.svg",
+      "sha256": "72c6732187000f701720971167693143a6cef1a5200d14d07a68caac895a7113",
+      "bytes": 1927
+    },
+    {
+      "path": "assets/cards/andromeda-science.svg",
+      "sha256": "0c61ba7163543be262c09e128592ec3f5aeda8cd0d9f24e4a364f18f4ea91f0a",
+      "bytes": 1736
+    },
+    {
+      "path": "assets/cards/aquarius-water.svg",
+      "sha256": "f2d2da76d52dea36c12d71180a515d78e795d053126db566534fb4bd0c86f85a",
+      "bytes": 1884
+    },
+    {
+      "path": "assets/cards/arcturus-weather.svg",
+      "sha256": "97ef0f96135685d3e40bad42c208b7218369459c4b7d1e17ee6b6b89d4b802a3",
+      "bytes": 1802
+    },
+    {
+      "path": "assets/cards/astra-accessibility.svg",
+      "sha256": "afd5bc87086645b1656660fc675a0afd60fb51186dd68a2ca8c83e0fc7a4cd83",
+      "bytes": 1548
+    },
+    {
+      "path": "assets/cards/astra-agents.svg",
+      "sha256": "8ea60a194e5b8a4b45c83ddcee4ba7687771e01c76b70f859b061081ebc91523",
+      "bytes": 1627
+    },
+    {
+      "path": "assets/cards/astra-anatomy.svg",
+      "sha256": "8ab31e801843b5e1d1da455cbd3bbe65a5d46bae492132b61125b600c4f26423",
+      "bytes": 1637
+    },
+    {
+      "path": "assets/cards/astra-arts.svg",
+      "sha256": "facc38ecd2d2fbed43cf3c72fa75f82728ee662df18778fbea9f95d34f0ed252",
+      "bytes": 1600
+    },
+    {
+      "path": "assets/cards/astra-assistant.svg",
+      "sha256": "fba3e5699c4c8c9b2c4f4fe26afd31bd05d329cbea2348c1303b67279c127a1e",
+      "bytes": 1838
+    },
+    {
+      "path": "assets/cards/astra-business.svg",
+      "sha256": "b913dcb0f181d17a4164cae1aa9c645dce4852be7cefccd945ce359eb56be51a",
+      "bytes": 1667
+    },
+    {
+      "path": "assets/cards/astra-career.svg",
+      "sha256": "5a07fe5b7552eff8c46cc484d612724ae5431c44956257346e17ca364353e7e1",
+      "bytes": 1541
+    },
+    {
+      "path": "assets/cards/astra-civic.svg",
+      "sha256": "d4f9ed8e9cc1d15ed22a8308c5ffe89a854a6b6b643811467122aed8acf1c6cf",
+      "bytes": 1699
+    },
+    {
+      "path": "assets/cards/astra-commerce.svg",
+      "sha256": "ac87dadfb157c82cb4284329ea0cc352f07f118d348ccac6c702fe7e8b6e6be7",
+      "bytes": 1752
+    },
+    {
+      "path": "assets/cards/astra-customer-support.svg",
+      "sha256": "2871594605c306508e0d7e6c15283d99c72572d7ee88f16a7afbdfa30a8067ea",
+      "bytes": 1611
+    },
+    {
+      "path": "assets/cards/astra-data-intelligence.svg",
+      "sha256": "18759cdeb387e9d06bf1028c4008ccf9f922976c1b75f298d5b99ea968e21797",
+      "bytes": 1795
+    },
+    {
+      "path": "assets/cards/astra-developer-platform.svg",
+      "sha256": "84d4208385589b6ea8f31de88b979e2377e2062565b28fb7892c81e51e9785b9",
+      "bytes": 1671
+    },
+    {
+      "path": "assets/cards/astra-documents.svg",
+      "sha256": "5547a5168c6c5784ae0e50ea1959084c99f2038ed40941604d55043eb5e8b628",
+      "bytes": 1681
+    },
+    {
+      "path": "assets/cards/astra-earth.svg",
+      "sha256": "cad16828a7cb5839cd2700c432241381eef2f73112bf109acf5bdcb6e7ed1886",
+      "bytes": 1765
+    },
+    {
+      "path": "assets/cards/astra-economics.svg",
+      "sha256": "b81b3f265b33dd7570d6c556ca40e0098b9ffc95b191916a97c950deeb6792a6",
+      "bytes": 1799
+    },
+    {
+      "path": "assets/cards/astra-engineering.svg",
+      "sha256": "fb8c115a69d993b6923f432f9eebb76f391c4d54a559530103588aab92eb25a7",
+      "bytes": 1615
+    },
+    {
+      "path": "assets/cards/astra-environment.svg",
+      "sha256": "4c6303b6136a0270e58bd2f2bb87081fd37db7e5ec8c521e45e28fff8feef10c",
+      "bytes": 1778
+    },
+    {
+      "path": "assets/cards/astra-finance.svg",
+      "sha256": "399d9e1104dd6dd3bb9a307896c3d2d60707490b83805d80d42de3ec24b5a5d0",
+      "bytes": 1799
+    },
+    {
+      "path": "assets/cards/astra-food-knowledge.svg",
+      "sha256": "8c51c32c674090e80e24dc9ea2c780f7a49373017dc5cf46438e9f99de2c5d4a",
+      "bytes": 1765
+    },
+    {
+      "path": "assets/cards/astra-geotech.svg",
+      "sha256": "caacf91b7f5006aae44e64446b7ec301e89981b87f3b44d9249fde56db8f63be",
+      "bytes": 1753
+    },
+    {
+      "path": "assets/cards/astra-health-and-wellness.svg",
+      "sha256": "20708fec89af35a45910acad375ec9b03dc69e79322c4f3dd83dae343b0fa90d",
+      "bytes": 1502
+    },
+    {
+      "path": "assets/cards/astra-health-knowledge.svg",
+      "sha256": "28c4b8fe6bbb98163f244bf862aeacd8cdf622d7b8146918cbf77bc50761fcc0",
+      "bytes": 1839
+    },
+    {
+      "path": "assets/cards/astra-image-studio.svg",
+      "sha256": "6792f4c9b854f6e29020cc40ac5cebb399db71d956855a3533360b63c4b8d830",
+      "bytes": 1556
+    },
+    {
+      "path": "assets/cards/astra-learn.svg",
+      "sha256": "8aa1c75e3d9d079d6c3d9f53b51824dbdf21740296ed2f2df283b92ff2e8c71c",
+      "bytes": 1929
+    },
+    {
+      "path": "assets/cards/astra-legal-and-civic.svg",
+      "sha256": "6e1cb4ac29469a9233822e39affd4002050b3c17611c0ced8482566847b12495",
+      "bytes": 1699
+    },
+    {
+      "path": "assets/cards/astra-life.svg",
+      "sha256": "3b4a186a4575c4b70671ae1312a5df36ba7e3b25d64ce933264ad0ff891c3f72",
+      "bytes": 1609
+    },
+    {
+      "path": "assets/cards/astra-marketing.svg",
+      "sha256": "6a2a89068a627972cfa09827676815652e2a171f97775efdd14934048ca15918",
+      "bytes": 1796
+    },
+    {
+      "path": "assets/cards/astra-research.svg",
+      "sha256": "6b5fbe61065d8795e4cbe176d80efa8d7f236c23229dd98c79b6f44d9fb75d4b",
+      "bytes": 1681
+    },
+    {
+      "path": "assets/cards/astra-science-and-space.svg",
+      "sha256": "3b13c47c799f9f24b3544705fa56a84b0a3f52435d6dbfa5174a38b951eecc7e",
+      "bytes": 1731
+    },
+    {
+      "path": "assets/cards/astra-security.svg",
+      "sha256": "33dc695894635148a2724390e1ee4507de08472b60d42fd129b58611c3d51eb1",
+      "bytes": 1491
+    },
+    {
+      "path": "assets/cards/astra-social.svg",
+      "sha256": "7b151c521f259cb1396e442fa6ada224ae1b05f3ea7d2cdcd457d58e332621ac",
+      "bytes": 1649
+    },
+    {
+      "path": "assets/cards/astra-space.svg",
+      "sha256": "c62caa8d413d527eace31f49a467def82d6d2a6af63d0f118b8211932ca7b26a",
+      "bytes": 1874
+    },
+    {
+      "path": "assets/cards/astra-translate.svg",
+      "sha256": "680e112623fda15084838e07408251558c70a6b1d04bfe6669955ad1e1538af9",
+      "bytes": 1769
+    },
+    {
+      "path": "assets/cards/astra-video-studio.svg",
+      "sha256": "8584c1fc8353b96b03cf79622b311dbee713b5cb5150d2adc310aa3c14c6491d",
+      "bytes": 1576
+    },
+    {
+      "path": "assets/cards/astra-voice.svg",
+      "sha256": "23e3a021f58e4a81f35e0f63de12560df5419d73e4bbe5499383d8841f67ef67",
+      "bytes": 1566
+    },
+    {
+      "path": "assets/cards/astra-web-studio.svg",
+      "sha256": "075d8f4e39a31a2dca9ebce42da6e7c80fdafe3078764b35d53ac5a104a70042",
+      "bytes": 1578
+    },
+    {
+      "path": "assets/cards/astra-write.svg",
+      "sha256": "7e4bad3f15980087b2516bf4e9f060989e32185c0bc781248b86fab314245175",
+      "bytes": 1502
+    },
+    {
+      "path": "assets/cards/atlas-finance.svg",
+      "sha256": "b607c159dda3b1b9e880b5a467102e00bdffc2067930f2495b2061643b400210",
+      "bytes": 1797
+    },
+    {
+      "path": "assets/cards/capella-hospitality.svg",
+      "sha256": "9d221f47d7fe4f06f141792df4811aab02b5958edbbd9b908a55a1c4d83b6157",
+      "bytes": 1626
+    },
+    {
+      "path": "assets/cards/cygnus-industrial.svg",
+      "sha256": "ea6163d7d1642649317264e1723a5b97cf9cad40804c4588b7b1973b20aaf848",
+      "bytes": 1435
+    },
+    {
+      "path": "assets/cards/demeter-agriculture.svg",
+      "sha256": "89d80832dce6520e24751d98c536a64404692af3dafcf3a265bcb68dcdd53e6c",
+      "bytes": 1616
+    },
+    {
+      "path": "assets/cards/deneb-epc.svg",
+      "sha256": "733bf67b01053bf751d95160fdb4b9c40d950d7b170eba9c7b47d930f158acef",
+      "bytes": 1777
+    },
+    {
+      "path": "assets/cards/electra-electrical.svg",
+      "sha256": "d4574f9e3af3bcee71cb240ea9ee5c645a4a65de7938652f6490944976f457e5",
+      "bytes": 1507
+    },
+    {
+      "path": "assets/cards/habitat-property.svg",
+      "sha256": "57b802a751705ccddc5cd2efdfc44d52b9b3f3685860aaf44f54d09fdea04ed3",
+      "bytes": 1705
+    },
+    {
+      "path": "assets/cards/helios-energy.svg",
+      "sha256": "04148d44741406f9c513da63be07ccc20954372ac30ee8e4c37da7e224af0b96",
+      "bytes": 1680
+    },
+    {
+      "path": "assets/cards/helios-grid.svg",
+      "sha256": "a2c939c40d2ff14b4c64b98a83d509b57d4ca80de55c84734f07f92e67b71df9",
+      "bytes": 1507
+    },
+    {
+      "path": "assets/cards/lex-compliance.svg",
+      "sha256": "38819e359ac9d1fb268ab98fda61e63bd20b2af47ec3c5a28809075a3751ac8a",
+      "bytes": 1581
+    },
+    {
+      "path": "assets/cards/lyra-education.svg",
+      "sha256": "890e1de1d35abc40ad2055f8626641a9e9339ce7d23d41262b1dd15e1c7d689a",
+      "bytes": 1770
+    },
+    {
+      "path": "assets/cards/mercator-commerce.svg",
+      "sha256": "b51d24ba3d0ff5f6d21ddf1ad8597c27af86acb85b7913b2695d7268119347e4",
+      "bytes": 1758
+    },
+    {
+      "path": "assets/cards/meridian-travel.svg",
+      "sha256": "b0742db6f30a97c14fa2ec9728686e7c711fea7bfbee5ba8037aef6b5188d9c3",
+      "bytes": 1590
+    },
+    {
+      "path": "assets/cards/nova-media.svg",
+      "sha256": "e825f8ae69b525787a030cb5565df253a633f9ffbea5c11c7f8761c2e83e9837",
+      "bytes": 1573
+    },
+    {
+      "path": "assets/cards/orion-defense.svg",
+      "sha256": "a75af2beab21d63016335b3cffdb9691fbc7b7b0380d497419985f961f92adb9",
+      "bytes": 1637
+    },
+    {
+      "path": "assets/cards/orion-enterprise.svg",
+      "sha256": "5075d3f9ea32bba6e17c6e8825f3c32215cdb4188f2cdbc25fee6b3fea83ef50",
+      "bytes": 1595
+    },
+    {
+      "path": "assets/cards/procyon-programs.svg",
+      "sha256": "e2770797ebc46ffe101b993b0c62cdb54db8100110a9a05b65278f26a20a3623",
+      "bytes": 1627
+    },
+    {
+      "path": "assets/cards/pulsar-access.svg",
+      "sha256": "f8d01336a6fdd1b5545a439ad1f1a6342175dc4bc144b9deaa07f1152ee7da95",
+      "bytes": 1550
+    },
+    {
+      "path": "assets/cards/rigel-mechanical.svg",
+      "sha256": "80827f3ceaecf1395da70898f56e6a172ac7c33b462c25d4960255ae155a6bad",
+      "bytes": 1689
+    },
+    {
+      "path": "assets/cards/sentinel-civic.svg",
+      "sha256": "10044c0e9f419f6a605aeabe32cf5ecfbc46cf92a1fdb9c070128d2b93239072",
+      "bytes": 1627
+    },
+    {
+      "path": "assets/cards/sirius-public.svg",
+      "sha256": "d6e1ef54c374f4626d0819890cb437cf9b6fb7de95b7b4012861579f87da2566",
+      "bytes": 1649
+    },
+    {
+      "path": "assets/cards/spica-medical.svg",
+      "sha256": "919815d4cfdd82d44e0051823d4ffa53c5387130f6a680fdef4bf59a5fadee46",
+      "bytes": 1840
+    },
+    {
+      "path": "assets/cards/terra-nova-civil.svg",
+      "sha256": "f7cae73ca37837b12879251c5b2be05f6c7be99695653e41e6f8f2c0032f700c",
+      "bytes": 1705
+    },
+    {
+      "path": "assets/cards/vega-systems.svg",
+      "sha256": "9ff24d34200ea73d76027d3c673265dc270ba9558ca8c6e1486eddf6822624a0",
+      "bytes": 1651
+    },
+    {
+      "path": "assets/cards/vela-logistics.svg",
+      "sha256": "5e40547083e5a3a195483bf5b8c3cb98a6be5bd45c8d70721b2b2b981862992b",
+      "bytes": 1737
+    },
+    {
+      "path": "assets/cinematic/cosmic-atlas.webp",
+      "sha256": "01bd911e169861914036550fc91a0b7d8a1344eca7cb1b8a4e9fa1918ae771f6",
+      "bytes": 83124
+    },
+    {
+      "path": "assets/cinematic/data-landscape.webp",
+      "sha256": "b1e7bfc3d9c3ee64fa03c035a55dfd0634e569cbafb55d1be2828fe2772f12c5",
+      "bytes": 77060
+    },
+    {
+      "path": "assets/cinematic/industrial-twin.webp",
+      "sha256": "21808ab0e5e52f4d99632f3d182fff9ad33442dba05a016fe9583f1bfc219d09",
+      "bytes": 118072
+    },
+    {
+      "path": "assets/cinematic/knowledge-graph.webp",
+      "sha256": "3fe6aeb610730fe1be18f85f5ccba190bb625143553a976da9f0fb12d982a4da",
+      "bytes": 73524
+    },
+    {
+      "path": "assets/cinematic/neural-field.webp",
+      "sha256": "e261bf851025a5b0c6901a884258655aac484ad0d83b0a6be440f87cc31ad8fc",
+      "bytes": 80104
+    },
+    {
+      "path": "assets/cinematic/scientific-field.webp",
+      "sha256": "138242bbca4e942ef6db9e7fa90d86ef227786a4bc525a9540b2dfec43caaee1",
+      "bytes": 86272
+    },
+    {
+      "path": "assets/cinematic/temporal-flow.webp",
+      "sha256": "f8a0ecd5ff4d12698dc4ab3b8b3f94b50b6e3a5b2c3f2f25a3216bc289110294",
+      "bytes": 90850
+    },
+    {
+      "path": "assets/civilization-spectrum.webp",
+      "sha256": "c318572e59a2eb390e3465ebfb2e07338f00022067ee5edb74aaa6d44f4dac9d",
+      "bytes": 296518
+    },
+    {
+      "path": "assets/earth-spectrum.webp",
+      "sha256": "afa65950203059b40478df48ca348f5a6d766fdcfbabe0351827824351dc2649",
+      "bytes": 166086
+    },
+    {
+      "path": "assets/human-spectrum.webp",
+      "sha256": "5480013757eca57b9f833d0155dec770b91030b2221c7d65e1904999872dee41",
+      "bytes": 108068
+    },
+    {
+      "path": "assets/journey.mp4",
+      "sha256": "f59142149839c1ba8574c3201a3987483211c0cbc10481eb24461533ef96427e",
+      "bytes": 1236644
+    },
+    {
+      "path": "assets/journey.vtt",
+      "sha256": "54093168038ddd90580471484cab1db193516b041817ea3072eedefdfd889deb",
+      "bytes": 1060
+    },
+    {
+      "path": "assets/previews/cosmic-atlas.webp",
+      "sha256": "3b166b84b3f17779514a935204f7d4ef45f6190598df617721d3277c1f245673",
+      "bytes": 9404
+    },
+    {
+      "path": "assets/previews/data-landscape.webp",
+      "sha256": "bc7665598f18f89c32fd92e5d0803d384221e7303e13d618cbb67852cd00a639",
+      "bytes": 8802
+    },
+    {
+      "path": "assets/previews/industrial-twin.webp",
+      "sha256": "031d880836011c598f0c1f95496b8b348bbc2af2a4ac020b576b0e0ca08df92a",
+      "bytes": 14248
+    },
+    {
+      "path": "assets/previews/knowledge-graph.webp",
+      "sha256": "818c6eedeb94d3fc7b3574e8e561fa3770ebfe10884c170768d0c6e403e8e791",
+      "bytes": 4790
+    },
+    {
+      "path": "assets/previews/neural-field.webp",
+      "sha256": "2889b21ae1d96eb2c3e28a629c72344fde5013348eae62dd211f891c85e056fd",
+      "bytes": 8584
+    },
+    {
+      "path": "assets/previews/scientific-field.webp",
+      "sha256": "77c4c2a7c2bb7801ad7817a9914bdeddbe7a3598305d8a98ed19dd52192cc170",
+      "bytes": 6940
+    },
+    {
+      "path": "assets/previews/temporal-flow.webp",
+      "sha256": "7d157ab41959a8e215d374a5175c42141b9b0be4b1ad97c477f58c86933f34b4",
+      "bytes": 7202
+    },
+    {
+      "path": "assets/stars-spectrum.webp",
+      "sha256": "16a39ad005b944548d869ae6d9b01fdf4729b2508e55ba4dab21f877bf0d9a6e",
+      "bytes": 145756
+    },
+    {
+      "path": "baseline.css",
+      "sha256": "61a7efc3398e764a91ffdc69cb420506a7000f28370a7bde6173cee54ee46f45",
+      "bytes": 6155
+    },
+    {
+      "path": "company/index.html",
+      "sha256": "d09cd67dbdd58ce9de32e236051528118c5d01f32d2c0c3d0623cd70358b57ca",
+      "bytes": 2713
+    },
+    {
+      "path": "contact/index.html",
+      "sha256": "ea1a337d2ac587f54b8a3d15effeb94a84a48ca0107513bbbf90be4c5ef71a9a",
+      "bytes": 2645
+    },
+    {
+      "path": "film/index.html",
+      "sha256": "df8c8d7af31ada6ca5181b0d93e34271386c165a0655295cbc24c2f256f336b0",
+      "bytes": 3005
+    },
+    {
+      "path": "fonts/BarlowCondensed_400Regular.ttf",
+      "sha256": "dd8271eb0ced7add028539113155a99000c1e62dee2dc48a1b2765c00f4862ab",
+      "bytes": 97132
+    },
+    {
+      "path": "fonts/BarlowCondensed_700Bold.ttf",
+      "sha256": "53550669f93c07de6221e051905462f862066459eb50148268b5628104a58a30",
+      "bytes": 104316
+    },
+    {
+      "path": "fonts/DMMono_400Regular.ttf",
+      "sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+      "bytes": 48852
+    },
+    {
+      "path": "fonts/SpaceGrotesk_400Regular.ttf",
+      "sha256": "637578d47b0e70e02b3eb5056847dd9add17bd683234d28f5d11a6cf66ff2725",
+      "bytes": 86588
+    },
+    {
+      "path": "fonts/SpaceGrotesk_700Bold.ttf",
+      "sha256": "8fb63865c6afd083723dc1775548306b7751f20397bebcb79646032c598c81b9",
+      "bytes": 86516
+    },
+    {
+      "path": "fonts/barlow-condensed-OFL.txt",
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "bytes": 4377
+    },
+    {
+      "path": "fonts/dm-mono-OFL.txt",
+      "sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+      "bytes": 4484
+    },
+    {
+      "path": "fonts/space-grotesk-OFL.txt",
+      "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72",
+      "bytes": 4495
+    },
+    {
+      "path": "graphics/adapters/design-b-webgl2.js",
+      "sha256": "853dde64d665c1c3c9c4a068f0725f2f6894f779058469374807a405c25fae84",
+      "bytes": 558
+    },
+    {
+      "path": "graphics/adapters/gtx-webgl2.js",
+      "sha256": "55baecdfc4cebfe4dca305e426af08328fa3cdd6ee3a1c16075c20df89a63ac4",
+      "bytes": 557
+    },
+    {
+      "path": "graphics/adapters/webgl2-scene-renderer.js",
+      "sha256": "c58b22598b5975790e6ab105c65c0267b1945e20a141c58eba48cdb9ee8d0be9",
+      "bytes": 4766
+    },
+    {
+      "path": "graphics/journey-runtime.js",
+      "sha256": "d0e6411ed9f81a1226a5761727fdc42eb0464ce18fe40fc47d2b3fcb0c3d265b",
+      "bytes": 3341
+    },
+    {
+      "path": "graphics/profile-budgets.js",
+      "sha256": "5b2881dd68e0f474590277cbc081a7f1476c443598f0c288822d2bf8931f3f23",
+      "bytes": 874
+    },
+    {
+      "path": "graphics/realism-geometry.js",
+      "sha256": "d6e2dce08320aa9c7bc7b0aee8155f5ad3675a702f2c99740fe070898ab633da",
+      "bytes": 6259
+    },
+    {
+      "path": "graphics/realism-shaders.js",
+      "sha256": "791d5f5cd15e14708ce32dbeb1d11e50395dfdfc3f856650f3377aec19df8fb7",
+      "bytes": 8073
+    },
+    {
+      "path": "graphics/runtime.js",
+      "sha256": "0a350bf371837e1a2fd90d0d8c2c7a3add161e13101416d44eee68748461903d",
+      "bytes": 4056
+    },
+    {
+      "path": "graphics/scene-atlas.js",
+      "sha256": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad",
+      "bytes": 16816
+    },
+    {
+      "path": "graphics/spectrum-geometry.js",
+      "sha256": "6ec25803b7b12b053717dd5b451826ddd4bc38ab6a610aaac5cd950feec017be",
+      "bytes": 3721
+    },
+    {
+      "path": "graphics/webgpu-lab.js",
+      "sha256": "c2c29dac64df1fc0d357cc592d4a7b3d397d5e2dd484fc139daad0b45377a69c",
+      "bytes": 5437
+    },
+    {
+      "path": "index.html",
+      "sha256": "85c73548b657ba78f1e850031776c5d44c8464135303f991eaf59410509fb692",
+      "bytes": 77019
+    },
+    {
+      "path": "integrated.css",
+      "sha256": "c8f1e5e2f1a242f78bab7bff22570ecbd86042b9ee72ad4976efc6109d7e4546",
+      "bytes": 6134
+    },
+    {
+      "path": "knowledge/index.html",
+      "sha256": "2fcdc9f594eaca6e82369ff046c3e858fac291295068eb38bb6f6fb8b4153f72",
+      "bytes": 2592
+    },
+    {
+      "path": "life/index.html",
+      "sha256": "72e6fc5afb23113556ed1639bc32e9e94c6d1f9fd1d9e53cd78b539df6943d9f",
+      "bytes": 2994
+    },
+    {
+      "path": "markets/agriculture-food/index.html",
+      "sha256": "6d917884d39dc74836cebf2be505afc86e70f33c01527c763f93f1532fe695eb",
+      "bytes": 3020
+    },
+    {
+      "path": "markets/business-professional-services/index.html",
+      "sha256": "e0c77f1602bb71570f8aa2f317cb30aeecd09c59a7e19c5f0c2b0ad8cad95647",
+      "bytes": 3035
+    },
+    {
+      "path": "markets/california/index.html",
+      "sha256": "f6b5c405693a40404b40d1c25289ab617393f2adeb0b53259f1d00e497380dc9",
+      "bytes": 2998
+    },
+    {
+      "path": "markets/consumer-personal-ai/index.html",
+      "sha256": "3ad1e55cea4cec73f36bd574a14fdb7f87d781ce3d5013ac437968890d759a85",
+      "bytes": 2974
+    },
+    {
+      "path": "markets/creative-industries-media/index.html",
+      "sha256": "e64fe3f28397a03cd4e3440f44abbe45c9a855a7f67809c96e710cd081090cde",
+      "bytes": 3024
+    },
+    {
+      "path": "markets/digital-commerce/index.html",
+      "sha256": "5d634743f3264bc3e531255f46cf3bcc2f3ef424f6b953bfa8ffec0d18b88a54",
+      "bytes": 3024
+    },
+    {
+      "path": "markets/education-learning/index.html",
+      "sha256": "fb6be424acda01613ff5342f284b0f552761d677fb0e33b2031f6445bc80291d",
+      "bytes": 2985
+    },
+    {
+      "path": "markets/finance-economics/index.html",
+      "sha256": "ebd44aeec821479b6aaf0d2530c712a7e9ec119f9e6bd846f0ab1103659ba0d5",
+      "bytes": 3026
+    },
+    {
+      "path": "markets/government-public-services/index.html",
+      "sha256": "f4672caf45be09767fa5c4e4af7d0b03fd0405555d7fe8177229e01d68a5edcd",
+      "bytes": 3051
+    },
+    {
+      "path": "markets/healthcare-wellness/index.html",
+      "sha256": "27c0a1a7999a9141655f3f3af438a33add49fa3299ca3e5c2feace349206a0ab",
+      "bytes": 3094
+    },
+    {
+      "path": "markets/index.html",
+      "sha256": "b909c47ff458618b36ca1de30632881a4572e0b61e6c19dc571d62cc7e3ffc3b",
+      "bytes": 3952
+    },
+    {
+      "path": "markets/legal-compliance/index.html",
+      "sha256": "9c7f46a131dd654bfdef5d89b71d9990cbb41936a5e87390d03cef6e99c8c00a",
+      "bytes": 3021
+    },
+    {
+      "path": "markets/logistics-supply-chain/index.html",
+      "sha256": "a2482fcb258f8a45d3fc660cb4eaebaa75557ae563d6916a7ebb73bd84778b54",
+      "bytes": 3005
+    },
+    {
+      "path": "markets/manufacturing-energy/index.html",
+      "sha256": "1521bb9c2ab1ffe26e90ae4320a9a22b1723e4c22cc97685bcbf3fcd25ed25cb",
+      "bytes": 3057
+    },
+    {
+      "path": "markets/positioning/index.html",
+      "sha256": "245962e466f510fee5b92cce6db9ecd75cf1af2ef1521d95d9f0666f21f6e9e7",
+      "bytes": 3049
+    },
+    {
+      "path": "markets/positioning/microgrids/index.html",
+      "sha256": "800eb71a127af9eabf71ce563c9acb4a4c0c5f82a58eac82b31a0ad31562eb7f",
+      "bytes": 3088
+    },
+    {
+      "path": "markets/real-estate-construction/index.html",
+      "sha256": "e45eeb9597cafe0ee8da67ff3cd3b875f6ff0923150643ad8bf615dee4c5518c",
+      "bytes": 3041
+    },
+    {
+      "path": "markets/science-research/index.html",
+      "sha256": "de53ad523d27d484db24371df40d9406691b1f145cf610db3fa6475bb944a292",
+      "bytes": 2998
+    },
+    {
+      "path": "markets/travel-hospitality/index.html",
+      "sha256": "7add0ce75671aed81cfe09c9b57216a2c0345f7cd6735d284d6db9f4de05e50e",
+      "bytes": 3002
+    },
+    {
+      "path": "platform/index.html",
+      "sha256": "c01df268eb4b07151ed4eb23e3fc04fa6cd99e53badce0720a84fefb0a440cba",
+      "bytes": 4248
+    },
+    {
+      "path": "platform-preview/index.html",
+      "sha256": "d9a0eeb08891f7d6f03bb1d9284640109031ff205268a0734c9d6ff4b8d478db",
+      "bytes": 2651
+    },
+    {
+      "path": "pricing/index.html",
+      "sha256": "cc1164ea9e610ef35dc217a8e7afb03206ac20dd4cc0cf81af260820c33a7956",
+      "bytes": 2974
+    },
+    {
+      "path": "privacy/index.html",
+      "sha256": "157f13a3ec86272f077252f5d6dad192430c77814bb1819006b8e50a516dc4c5",
+      "bytes": 2725
+    },
+    {
+      "path": "products/index.html",
+      "sha256": "f07a31a07d5cdda4f45ff4a48e3a5c58983d86bf63f52ba038331d6fa3b0b098",
+      "bytes": 19059
+    },
+    {
+      "path": "services/index.html",
+      "sha256": "6047be24885d50562abe3640d06613cfa376ab6b5bee81874559ec6ea0761890",
+      "bytes": 2619
+    },
+    {
+      "path": "sign-in/index.html",
+      "sha256": "1cd84e22f17fd6ab4e54361bcde02cebf56948c007bb3b608ebe4698ce1395e0",
+      "bytes": 2843
+    },
+    {
+      "path": "spectrum.css",
+      "sha256": "5f20e7acfd527d90264449d8cea3ca35a32ca752eecf166035d1adeebb43749f",
+      "bytes": 11989
+    },
+    {
+      "path": "status/index.html",
+      "sha256": "0f91670aecbc3c5672d29371a0ad9b176e15abd4159f4b5209c9347dd315451d",
+      "bytes": 2701
+    },
+    {
+      "path": "terms/index.html",
+      "sha256": "e2ca33152216a82c9abf0d22858384dff161b7494a09fc9d4d23b0b0a4e82a31",
+      "bytes": 2706
+    },
+    {
+      "path": "workspace/index.html",
+      "sha256": "c9e960f219769d70f1244323e27d71785dd2ef374d20229233e45abfde9d5c93",
+      "bytes": 3018
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "userReference": {
+    "sha256": "9b6da45fd57b2bbd62fba72e9af56bb7add6a1280840fb87205fdf4521b1eedc",
+    "role": "user-supplied prior schematic reference, not copied as final creative"
+  },
+  "cinematicSystems": [
+    {
+      "system": "neural-field",
+      "sourceSha256": "64f4bb01eab251c2cc1f2fb2fe23007b5d3ab02fa52b5bf47c5ecb2259a9e4b3",
+      "delivery": "assets/cinematic/neural-field.webp",
+      "deliverySha256": "e261bf851025a5b0c6901a884258655aac484ad0d83b0a6be440f87cc31ad8fc"
+    },
+    {
+      "system": "cosmic-atlas",
+      "sourceSha256": "b99411aef6885fe8934acca5d84056e47e2293b882b7fae431385da7c566cbba",
+      "delivery": "assets/cinematic/cosmic-atlas.webp",
+      "deliverySha256": "01bd911e169861914036550fc91a0b7d8a1344eca7cb1b8a4e9fa1918ae771f6"
+    },
+    {
+      "system": "scientific-field",
+      "sourceSha256": "f3629153fd814084a125a5c3e2d44f4fdb24891b9f4b1405820217642c817750",
+      "delivery": "assets/cinematic/scientific-field.webp",
+      "deliverySha256": "138242bbca4e942ef6db9e7fa90d86ef227786a4bc525a9540b2dfec43caaee1"
+    },
+    {
+      "system": "industrial-twin",
+      "sourceSha256": "e66b92cf7e18b8ca3eb8b2fd71c4f3fda1433bc6065b1a9adbb02c48fdecf7b2",
+      "delivery": "assets/cinematic/industrial-twin.webp",
+      "deliverySha256": "21808ab0e5e52f4d99632f3d182fff9ad33442dba05a016fe9583f1bfc219d09"
+    },
+    {
+      "system": "knowledge-graph",
+      "sourceSha256": "441aaad62e224e0251be1ebd75511b2dc751f0b02203e8249a51768a2dd0eb62",
+      "delivery": "assets/cinematic/knowledge-graph.webp",
+      "deliverySha256": "3fe6aeb610730fe1be18f85f5ccba190bb625143553a976da9f0fb12d982a4da"
+    },
+    {
+      "system": "temporal-flow",
+      "sourceSha256": "f0431b34a08c1d79c0ad950f41e8770e27126abc9139d8d47f975cb9363b4422",
+      "delivery": "assets/cinematic/temporal-flow.webp",
+      "deliverySha256": "f8a0ecd5ff4d12698dc4ab3b8b3f94b50b6e3a5b2c3f2f25a3216bc289110294"
+    },
+    {
+      "system": "data-landscape",
+      "sourceSha256": "6c5430c8e8bb4ccdb5a39f17bc2469711ebb9b926e503518fbe2859fd87ac906",
+      "delivery": "assets/cinematic/data-landscape.webp",
+      "deliverySha256": "b1e7bfc3d9c3ee64fa03c035a55dfd0634e569cbafb55d1be2828fe2772f12c5"
+    }
+  ],
+  "chapterArt": [
+    {
+      "chapter": "earth",
+      "sourceSha256": "dcd548c26f6aa1eda5ba248c4e9025160e2600fa51014316cee4e544da2af393",
+      "delivery": "assets/earth-spectrum.webp",
+      "deliverySha256": "afa65950203059b40478df48ca348f5a6d766fdcfbabe0351827824351dc2649"
+    },
+    {
+      "chapter": "human",
+      "sourceSha256": "6d0078a93adeafa593b6ea430e70f4cbd5b5ca9fcacebdf1b757a2b767557f3b",
+      "delivery": "assets/human-spectrum.webp",
+      "deliverySha256": "5480013757eca57b9f833d0155dec770b91030b2221c7d65e1904999872dee41"
+    },
+    {
+      "chapter": "civilization",
+      "sourceSha256": "addbafb1d00b6697741f3b1c5f07a427414303756366190e0d501b80a2e35495",
+      "delivery": "assets/civilization-spectrum.webp",
+      "deliverySha256": "c318572e59a2eb390e3465ebfb2e07338f00022067ee5edb74aaa6d44f4dac9d"
+    },
+    {
+      "chapter": "beyond",
+      "sourceSha256": "bc54c8db65b66a51229288d514be2a22eb3544ce7f9d217aa4a094dcb58365d9",
+      "delivery": "assets/beyond-spectrum.webp",
+      "deliverySha256": "17599c753573aeddc6f032d8a829a847a3e6c34047a09f3e7db0dda2012ef52a"
+    },
+    {
+      "chapter": "stars",
+      "sourceSha256": "937fab6aa582d5db0ae22b5d5bf2c7d63d574970de63c25c5e8308e80a612771",
+      "delivery": "assets/stars-spectrum.webp",
+      "deliverySha256": "16a39ad005b944548d869ae6d9b01fdf4729b2508e55ba4dab21f877bf0d9a6e"
+    }
+  ],
+  "film": {
+    "sha256": "f59142149839c1ba8574c3201a3987483211c0cbc10481eb24461533ef96427e",
+    "durationSeconds": 18,
+    "sound": "original nonmusical atmospheric sweep, revised duration"
+  },
+  "source": "new original AI-created concept artwork generated for Ad Astra (not actual photographs, telemetry, or real-time render). Rights and originality are subject to independent clearance. No external artwork fetched."
+}

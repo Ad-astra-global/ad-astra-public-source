@@ -1,0 +1,308 @@
+{
+  "scope": "Private local conceptual QA. Not hardware/hosted/production acceptance.",
+  "viewports": [
+    {
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "products": 37,
+      "solutions": 32,
+      "distinctChapterImages": 5,
+      "cardOpens": true,
+      "keyboardSkip": true,
+      "noOverflow": true,
+      "reducedMotionDenied": true
+    },
+    {
+      "device": "tablet",
+      "width": 768,
+      "height": 1024,
+      "products": 37,
+      "solutions": 32,
+      "distinctChapterImages": 5,
+      "cardOpens": true,
+      "keyboardSkip": true,
+      "noOverflow": true,
+      "reducedMotionDenied": true
+    },
+    {
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "products": 37,
+      "solutions": 32,
+      "distinctChapterImages": 5,
+      "cardOpens": true,
+      "keyboardSkip": true,
+      "noOverflow": true,
+      "reducedMotionDenied": true
+    },
+    {
+      "device": "small-mobile",
+      "width": 320,
+      "height": 740,
+      "products": 37,
+      "solutions": 32,
+      "distinctChapterImages": 5,
+      "cardOpens": true,
+      "keyboardSkip": true,
+      "noOverflow": true,
+      "reducedMotionDenied": true
+    }
+  ],
+  "webgl": [
+    {
+      "backend": "design-b",
+      "system": "neural-field",
+      "firstFrame": "drawn",
+      "triangles": 23000,
+      "material": "physically-inspired",
+      "frames": 23,
+      "pixels": 385926,
+      "nonBackgroundPixels": 40200,
+      "screenshotHash": "bc47ec7ca71f21125b3c318cc7959f57e39f9831c25d7a2fbeef4b3a8f0b2b0e",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "design-b",
+      "system": "cosmic-atlas",
+      "firstFrame": "drawn",
+      "triangles": 8032,
+      "material": "physically-inspired",
+      "frames": 25,
+      "pixels": 385926,
+      "nonBackgroundPixels": 82174,
+      "screenshotHash": "5c847425e5ab032d16ad691b93621aef7f7bd079bcdb93608c64f8bc5c47a192",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "design-b",
+      "system": "scientific-field",
+      "firstFrame": "drawn",
+      "triangles": 6304,
+      "material": "physically-inspired",
+      "frames": 32,
+      "pixels": 385926,
+      "nonBackgroundPixels": 135836,
+      "screenshotHash": "61d894e62a90923c8aec422349befc43f4231bf6eb22de679033e1582e468b0f",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "design-b",
+      "system": "industrial-twin",
+      "firstFrame": "drawn",
+      "triangles": 3140,
+      "material": "physically-inspired",
+      "frames": 43,
+      "pixels": 385926,
+      "nonBackgroundPixels": 133511,
+      "screenshotHash": "12ba1253aecf99eb92b163a1da335709d5abf39079f5c4e3800ba2be92b6dc83",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "design-b",
+      "system": "knowledge-graph",
+      "firstFrame": "drawn",
+      "triangles": 11680,
+      "material": "physically-inspired",
+      "frames": 27,
+      "pixels": 385926,
+      "nonBackgroundPixels": 93814,
+      "screenshotHash": "adf7e012973531cb184fbb8f073649b50f1a61a5c8860b9e65a8ec636c77274b",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "design-b",
+      "system": "temporal-flow",
+      "firstFrame": "drawn",
+      "triangles": 6396,
+      "material": "physically-inspired",
+      "frames": 26,
+      "pixels": 385926,
+      "nonBackgroundPixels": 108623,
+      "screenshotHash": "f6ac0c6452dc13d37aa68c3f1998a57134dc10dfe574fec0925291ae6798664c",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "design-b",
+      "system": "data-landscape",
+      "firstFrame": "drawn",
+      "triangles": 3072,
+      "material": "physically-inspired",
+      "frames": 57,
+      "pixels": 385926,
+      "nonBackgroundPixels": 126792,
+      "screenshotHash": "b93da0f403cd543c890918a633b4846c95ee2c2399a30d226363d478efb1f3c5",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "gtx",
+      "system": "neural-field",
+      "firstFrame": "drawn",
+      "triangles": 23000,
+      "material": "physically-inspired",
+      "frames": 23,
+      "pixels": 385926,
+      "nonBackgroundPixels": 40932,
+      "screenshotHash": "c85721e72bd88aa2e0ec9a17d07b8a2d1038a4791137aecbffa51abb7919f53c",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "gtx",
+      "system": "cosmic-atlas",
+      "firstFrame": "drawn",
+      "triangles": 8032,
+      "material": "physically-inspired",
+      "frames": 26,
+      "pixels": 385926,
+      "nonBackgroundPixels": 82191,
+      "screenshotHash": "f6d965948fe699d4263f93ec47e9e6b188512648d607dc76adcf7431d7419367",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "gtx",
+      "system": "scientific-field",
+      "firstFrame": "drawn",
+      "triangles": 6304,
+      "material": "physically-inspired",
+      "frames": 25,
+      "pixels": 385926,
+      "nonBackgroundPixels": 135871,
+      "screenshotHash": "bd3bb5b9fb31fe0cdca20a3cba8baacce0508e6b81bfdae41450d65a83a8d65b",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "gtx",
+      "system": "industrial-twin",
+      "firstFrame": "drawn",
+      "triangles": 3140,
+      "material": "physically-inspired",
+      "frames": 49,
+      "pixels": 385926,
+      "nonBackgroundPixels": 133482,
+      "screenshotHash": "5786282a46f5cc9dbdf4046fbeabbfd07976db0296da8dcb5b0cfb2d4b482f89",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "gtx",
+      "system": "knowledge-graph",
+      "firstFrame": "drawn",
+      "triangles": 11680,
+      "material": "physically-inspired",
+      "frames": 30,
+      "pixels": 385926,
+      "nonBackgroundPixels": 93866,
+      "screenshotHash": "1e9718e15dc677b277025388bff9aad2bdb684b0c6631fd724780e514b68606c",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "gtx",
+      "system": "temporal-flow",
+      "firstFrame": "drawn",
+      "triangles": 6396,
+      "material": "physically-inspired",
+      "frames": 22,
+      "pixels": 385926,
+      "nonBackgroundPixels": 108614,
+      "screenshotHash": "7a9beb1989ba32bda932cf4496577eff1e36d876f255e8d82de85291c2d621ed",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    },
+    {
+      "backend": "gtx",
+      "system": "data-landscape",
+      "firstFrame": "drawn",
+      "triangles": 3072,
+      "material": "physically-inspired",
+      "frames": 69,
+      "pixels": 385926,
+      "nonBackgroundPixels": 126815,
+      "screenshotHash": "17944b6f57bbcf585754d8fb6a6a9cc6eb97d77de65a97e9c1046c1f8e4d98e1",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "vendor": "Google Inc. (Google)"
+    }
+  ],
+  "webgpu": [
+    {
+      "system": "neural-field",
+      "status": "experimental-command-completed",
+      "triangles": 6138,
+      "material": "physically-inspired",
+      "nonBackgroundPixels": 31474,
+      "screenshotHash": "ac627566dfe192e3ff6b5332e29b3c6d03921eb04f9e56f736001f677d038342"
+    },
+    {
+      "system": "cosmic-atlas",
+      "status": "experimental-command-completed",
+      "triangles": 3336,
+      "material": "physically-inspired",
+      "nonBackgroundPixels": 81686,
+      "screenshotHash": "a1f6aeb4e5f1e4ade1194d3fcbb58dc042a2eb690d2fb4bd7861511397e9f6c5"
+    },
+    {
+      "system": "scientific-field",
+      "status": "experimental-command-completed",
+      "triangles": 2824,
+      "material": "physically-inspired",
+      "nonBackgroundPixels": 135558,
+      "screenshotHash": "fcf24440b17c8a5391646b7ed51dbcb34a7ad3b0ee53eab6903ae7091733d6b9"
+    },
+    {
+      "system": "industrial-twin",
+      "status": "experimental-command-completed",
+      "triangles": 2244,
+      "material": "physically-inspired",
+      "nonBackgroundPixels": 134858,
+      "screenshotHash": "9a1f3aff57cabfe8a282910231dd5d213d5f852bda1eabd1f00c9c8c33303570"
+    },
+    {
+      "system": "knowledge-graph",
+      "status": "experimental-command-completed",
+      "triangles": 7628,
+      "material": "physically-inspired",
+      "nonBackgroundPixels": 91706,
+      "screenshotHash": "b52e7f793886dcc0467e0eba29ed348e60d70da4c420e3c8359486d5a23c8338"
+    },
+    {
+      "system": "temporal-flow",
+      "status": "experimental-command-completed",
+      "triangles": 2886,
+      "material": "physically-inspired",
+      "nonBackgroundPixels": 108749,
+      "screenshotHash": "b00dbda11c4cf51be4bf4fd88d2f7777b07c6d4efd165800f81ac535d0cf896d"
+    },
+    {
+      "system": "data-landscape",
+      "status": "experimental-command-completed",
+      "triangles": 2176,
+      "material": "physically-inspired",
+      "nonBackgroundPixels": 127106,
+      "screenshotHash": "ccb93acbb86945555f3391c002dafeab54c966a19b3838179b219d46088d505a"
+    }
+  ],
+  "denials": [
+    {
+      "contextLoss": "passed"
+    }
+  ],
+  "externalRequests": [],
+  "film": {
+    "duration": 18,
+    "width": 960,
+    "height": 540,
+    "captions": 1
+  },
+  "pageErrors": []
+}

@@ -1,0 +1,11 @@
+{
+  "status": "LOCAL_ARTIFACT_VERIFIED",
+  "files": 151,
+  "candidateDigest": "7b9ec5525d538adece6e5989ade7f27e6b136ced62044b6e25118632853ce74d",
+  "previousCandidateDigest": "9e0e08c05adb44080d8c51bc6b1d385da04b841c5e1d0a68667964c5ac061152",
+  "productionAccepted": false,
+  "hostedWorker": false,
+  "negativeTests": 3,
+  "sourceTests": 151,
+  "frameTimingClassification": "Deterministic fixture only; physical device acceptance not established"
+}

@@ -1,0 +1,2038 @@
+{
+  "checked": 156,
+  "distinctRoutes": 39,
+  "sameOriginLinksChecked": 3632,
+  "outsideRequests": [],
+  "unresolvedLinks": [],
+  "pageErrors": [],
+  "checks": [
+    {
+      "route": "/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 128,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/about/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/accessibility/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/account/billing/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/agent/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/company/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/contact/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/film/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 19,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/knowledge/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/life/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/agriculture-food/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/business-professional-services/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/california/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/consumer-personal-ai/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/creative-industries-media/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/digital-commerce/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/education-learning/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/finance-economics/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/government-public-services/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/healthcare-wellness/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 36,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/legal-compliance/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/logistics-supply-chain/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/manufacturing-energy/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/positioning/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/positioning/microgrids/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/real-estate-construction/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/science-research/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/travel-hospitality/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/platform/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 25,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/platform-preview/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/pricing/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/privacy/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/products/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 87,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/services/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/sign-in/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/status/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/terms/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/workspace/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "HTTP": 200,
+      "links": 19,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 128,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/about/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/accessibility/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/account/billing/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/agent/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/company/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/contact/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/film/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 19,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/knowledge/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/life/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/agriculture-food/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/business-professional-services/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/california/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/consumer-personal-ai/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/creative-industries-media/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/digital-commerce/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/education-learning/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/finance-economics/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/government-public-services/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/healthcare-wellness/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 36,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/legal-compliance/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/logistics-supply-chain/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/manufacturing-energy/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/positioning/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/positioning/microgrids/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/real-estate-construction/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/science-research/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/travel-hospitality/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/platform/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 25,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/platform-preview/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/pricing/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/privacy/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/products/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 87,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/services/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/sign-in/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/status/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/terms/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/workspace/",
+      "viewport": [
+        768,
+        1024
+      ],
+      "HTTP": 200,
+      "links": 19,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 128,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/about/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/accessibility/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/account/billing/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/agent/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/company/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/contact/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/film/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 19,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/knowledge/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/life/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/agriculture-food/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/business-professional-services/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/california/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/consumer-personal-ai/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/creative-industries-media/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/digital-commerce/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/education-learning/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/finance-economics/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/government-public-services/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/healthcare-wellness/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 36,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/legal-compliance/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/logistics-supply-chain/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/manufacturing-energy/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/positioning/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/positioning/microgrids/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/real-estate-construction/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/science-research/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/travel-hospitality/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/platform/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 25,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/platform-preview/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/pricing/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/privacy/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/products/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 87,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/services/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/sign-in/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/status/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/terms/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/workspace/",
+      "viewport": [
+        390,
+        844
+      ],
+      "HTTP": 200,
+      "links": 19,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 128,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/about/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/accessibility/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/account/billing/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/agent/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/company/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/contact/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/film/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 19,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/knowledge/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/life/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/agriculture-food/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/business-professional-services/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/california/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/consumer-personal-ai/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/creative-industries-media/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/digital-commerce/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/education-learning/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/finance-economics/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/government-public-services/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/healthcare-wellness/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 36,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/legal-compliance/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/logistics-supply-chain/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/manufacturing-energy/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/positioning/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/positioning/microgrids/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/real-estate-construction/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/science-research/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/markets/travel-hospitality/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/platform/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 25,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/platform-preview/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/pricing/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/privacy/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/products/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 87,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/services/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/sign-in/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/status/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/terms/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 18,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    },
+    {
+      "route": "/workspace/",
+      "viewport": [
+        320,
+        740
+      ],
+      "HTTP": 200,
+      "links": 19,
+      "noOverflow": true,
+      "imagesDecoded": true,
+      "noForms": true,
+      "noindex": true
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "ad-astra/graphics-evolution-worker-contract/v1",
+  "assignment": "native-production-evolution-worker.graphics-visual-qualification",
+  "owner": "Ad Astra Global",
+  "sourceRepository": "Ad-astra-global/ad-astra-public-source",
+  "sourceCandidateParent": "137618e93e3b25dbc22dfa5c8444eae8d2402567",
+  "visualCandidateDigest": "7b9ec5525d538adece6e5989ade7f27e6b136ced62044b6e25118632853ce74d",
+  "requiredWorkerSource": "Ad-astra-global/ad-astra-internal-source",
+  "workerHostedBinding": null,
+  "schedulerRegistered": false,
+  "signedAdmission": false,
+  "executionEnabled": false,
+  "localReadOnlyQualifier": "node scripts/qualify-final-visual-worker.cjs",
+  "allowedAfterHostedAcceptance": ["asset-provenance-hash-check", "route-visual-regression", "graphics-device-performance-receipt", "propose-corrective-source-draft"],
+  "forbidden": ["automatic-publication", "production-promotion", "customer-data-access", "payment-or-provider-execution", "unapproved-source-write", "unapproved-spending"],
+  "productionAccepted": false
+}

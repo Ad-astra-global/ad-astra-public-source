@@ -1,0 +1,32 @@
+{
+  "schema": "ad-astra/graphics-adapter-bindings/v1",
+  "coreVersion": "0.1.0",
+  "coreSourceSha": "0cdf65fcf58d815438daa5f78b122f76055e6f12",
+  "environment": "isolated-qa",
+  "publicActivation": false,
+  "productionPromotion": false,
+  "rendererPolicy": {
+    "design-b": "webgl2-after-explicit-consent",
+    "gtx": "webgl2-isolated-qa-only",
+    "webgpu": "not-accepted"
+  },
+  "profiles": ["static", "mobile", "balanced", "cinematic"],
+  "systems": [
+    "neural-field",
+    "cosmic-atlas",
+    "scientific-field",
+    "industrial-twin",
+    "knowledge-graph",
+    "temporal-flow",
+    "data-landscape"
+  ],
+  "bindings": [
+    {"systemId": "neural-field", "designB": "design-b-webgl2", "gtx": "gtx-webgl2"},
+    {"systemId": "cosmic-atlas", "designB": "design-b-webgl2", "gtx": "gtx-webgl2"},
+    {"systemId": "scientific-field", "designB": "design-b-webgl2", "gtx": "gtx-webgl2"},
+    {"systemId": "industrial-twin", "designB": "design-b-webgl2", "gtx": "gtx-webgl2"},
+    {"systemId": "knowledge-graph", "designB": "design-b-webgl2", "gtx": "gtx-webgl2"},
+    {"systemId": "temporal-flow", "designB": "design-b-webgl2", "gtx": "gtx-webgl2"},
+    {"systemId": "data-landscape", "designB": "design-b-webgl2", "gtx": "gtx-webgl2"}
+  ]
+}

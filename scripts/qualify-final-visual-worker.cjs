@@ -1,0 +1,10 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const {verifyVisualCandidate}=require('./stage-final-visual-qa.cjs');
+const root=path.resolve(__dirname,'..');
+const c=JSON.parse(fs.readFileSync(path.join(root,'config','final-visual-worker-contract.json')));
+const artifact=verifyVisualCandidate();
+assert.equal(c.owner,'Ad Astra Global');assert.equal(c.sourceRepository,'Ad-astra-global/ad-astra-public-source');assert.equal(c.visualCandidateDigest,artifact.digest);
+for(const key of ['schedulerRegistered','signedAdmission','executionEnabled','productionAccepted'])assert.equal(c[key],false);
+assert.equal(c.workerHostedBinding,null);
+console.log(JSON.stringify({state:'LOCAL_READ_ONLY_VISUAL_QUALIFICATION',assignment:c.assignment,digest:artifact.digest,files:artifact.fileCount,routes:artifact.routeCount,hostedBinding:false,executionEnabled:false,productionAccepted:false}));
