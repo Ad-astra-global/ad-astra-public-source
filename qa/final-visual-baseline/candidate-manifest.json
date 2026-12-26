@@ -7,7 +7,7 @@
   "retainedExactBrowserFiles": {
     "scene-atlas.js": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad",
     "profile-budgets.js": "5b2881dd68e0f474590277cbc081a7f1476c443598f0c288822d2bf8931f3f23",
-    "runtime.js": "1cbbb26cbfd59d0fd596f9056a4059566b29c590c285684ddd9b44b5789eaf3b",
+    "runtime.js": "0a350bf371837e1a2fd90d0d8c2c7a3add161e13101416d44eee68748461903d",
     "adapters/design-b-webgl2.js": "853dde64d665c1c3c9c4a068f0725f2f6894f779058469374807a405c25fae84",
     "adapters/gtx-webgl2.js": "55baecdfc4cebfe4dca305e426af08328fa3cdd6ee3a1c16075c20df89a63ac4"
   },
@@ -563,8 +563,8 @@
     },
     {
       "path": "graphics/journey-runtime.js",
-      "sha256": "dacac8fb21a0c6dd9715dfb3cca0556e7ad880a8182ab4d959ebe28d33720331",
-      "bytes": 3295
+      "sha256": "d0e6411ed9f81a1226a5761727fdc42eb0464ce18fe40fc47d2b3fcb0c3d265b",
+      "bytes": 3341
     },
     {
       "path": "graphics/profile-budgets.js",
@@ -583,8 +583,8 @@
     },
     {
       "path": "graphics/runtime.js",
-      "sha256": "1cbbb26cbfd59d0fd596f9056a4059566b29c590c285684ddd9b44b5789eaf3b",
-      "bytes": 3963
+      "sha256": "0a350bf371837e1a2fd90d0d8c2c7a3add161e13101416d44eee68748461903d",
+      "bytes": 4056
     },
     {
       "path": "graphics/scene-atlas.js",

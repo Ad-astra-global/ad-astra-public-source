@@ -30,3 +30,7 @@ The versioned `config/final-visual-worker-contract.json` assigns the proposed re
 
 ## Separate local cadence correction proposal (December 25, 2026)
 The original digest and acceptance record above remain historical. Proposed private QA WebGL2 cadence-preserving scheduler, no catch-up draws, and a truthful submitted-only marker; graphical scene evidence still requires a non-background screenshot and hardware presented-frame traces. Proposed site digest: 9e0e08c05adb44080d8c51bc6b1d385da04b841c5e1d0a68667964c5ac061152. Local synthetic 149/149 source checks; CRC 99 Hz display blank control 1.199 Hz, so physical performance is unqualified. No repository update, hosted deployment, new worker admission or production acceptance. Experimental WebGPU remains unqualified.
+
+
+### Unified renderer follow-forward (local proposal, no production authorization)
+The protected hosted candidate 9e0e08c05adb44080d8c51bc6b1d385da04b841c5e1d0a68667964c5ac061152 remains preserved. A forward candidate 7b9ec5525d538adece6e5989ade7f27e6b136ced62044b6e25118632853ce74d unifies the canonical QA homepage and Earth-to-Stars mesh renderer, shaders and geometry, and uses the same conservative viewport classifier (mobile through 767 CSS px; invalid width fails closed). Byte-parity and profile witness tests prevent divergence. The existing protected customer/marketing/trust routes, media custody, and all production flags are unchanged. No new hosted or physical acceptance is claimed.

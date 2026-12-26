@@ -2,6 +2,7 @@ import {SYSTEMS, getScene} from './scene-atlas.js';
 import {PROFILES} from './profile-budgets.js';
 import {createDesignBAdapter} from './adapters/design-b-webgl2.js';
 import {createGtxAdapter} from './adapters/gtx-webgl2.js';
+export function isMobileGraphicsViewport(width){return !Number.isFinite(width)||width<=767;}
 const ADAPTER_PROFILES=Object.freeze({'design-b':Object.freeze(['mobile','balanced']),gtx:Object.freeze(['balanced','cinematic'])});
 const staticSelection=reason=>({renderer:'static',profile:'static',reason,budget:PROFILES.static});
 export function chooseBrowserGraphicsProfile({webgl2=false,webgpu=false,reducedMotion=false,saveData=false,mobile=false,highPerformance=false,explicit3DConsent=false,experience='design-b'}={}){

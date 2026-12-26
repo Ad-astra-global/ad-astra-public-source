@@ -1,7 +1,11 @@
 'use strict';
 const {test}=require('node:test'),assert=require('node:assert/strict'),path=require('node:path'),{pathToFileURL}=require('node:url');
 const root=path.resolve(__dirname,'../qa/final-visual-baseline/site/graphics');
+const publicRoot=path.resolve(__dirname,'../public/graphics');
 const load=f=>import(pathToFileURL(path.join(root,f)).href);
+const shared=['scene-atlas.js','profile-budgets.js','runtime.js','adapters/design-b-webgl2.js','adapters/gtx-webgl2.js','adapters/webgl2-scene-renderer.js','realism-geometry.js','realism-shaders.js'];
+test('all eight shared graphics components byte-identical across canonical and Earth-to-Stars QA',()=>{const fs=require('node:fs');for(const f of shared)assert.deepEqual(fs.readFileSync(path.join(publicRoot,f)),fs.readFileSync(path.join(root,f)),f);});
+test('both surfaces apply a conservative shared mobile cutoff and fail closed on missing dimensions',async()=>{for(const surface of [root,publicRoot]){const {isMobileGraphicsViewport:f,chooseBrowserGraphicsProfile:choose}=await import(pathToFileURL(path.join(surface,'runtime.js')).href);for(const v of [undefined,NaN,600,601,767]){assert.equal(f(v),true);assert.equal(choose({mobile:f(v),webgl2:true,explicit3DConsent:true,experience:'gtx'}).renderer,'static');assert.equal(choose({mobile:f(v),webgl2:true,explicit3DConsent:true,experience:'design-b'}).profile,'mobile');}assert.equal(f(768),false);assert.equal(choose({mobile:f(768),webgl2:true,explicit3DConsent:true,experience:'gtx',highPerformance:true}).profile,'cinematic');}});
 async function fixture(hz,profile,gap=0){
  const {createWebGL2SceneRenderer}=await load('adapters/webgl2-scene-renderer.js'),{PROFILES}=await load('profile-budgets.js');
  const old={requestAnimationFrame:global.requestAnimationFrame,cancelAnimationFrame:global.cancelAnimationFrame,devicePixelRatio:global.devicePixelRatio};

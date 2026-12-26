@@ -1,11 +1,11 @@
 {
   "status": "LOCAL_ARTIFACT_VERIFIED",
   "files": 151,
-  "candidateDigest": "9e0e08c05adb44080d8c51bc6b1d385da04b841c5e1d0a68667964c5ac061152",
-  "previousCandidateDigest": "2010955483c5c620c24b0a0e0ba897293a98543c6fec29d75db63ef16729ea63",
+  "candidateDigest": "7b9ec5525d538adece6e5989ade7f27e6b136ced62044b6e25118632853ce74d",
+  "previousCandidateDigest": "9e0e08c05adb44080d8c51bc6b1d385da04b841c5e1d0a68667964c5ac061152",
   "productionAccepted": false,
   "hostedWorker": false,
   "negativeTests": 3,
-  "sourceTests": 149,
-  "frameTimingClassification": "Synthetic draw submissions, not GPU or presented FPS; actual CRC control invalid"
+  "sourceTests": 151,
+  "frameTimingClassification": "Deterministic fixture only; physical device acceptance not established"
 }
