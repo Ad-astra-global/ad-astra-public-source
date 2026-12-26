@@ -49,7 +49,7 @@ try:
   for backend in ('design-b','gtx','webgpu'):
    for system in ids:
     pg.locator('#scene-select').select_option(system);pg.locator('#'+backend).click()
-    expected='submitted-and-completed' if backend=='webgpu' else 'drawn'
+    expected='submitted-and-completed' if backend=='webgpu' else 'submitted'
     wait_until(lambda:pg.locator("#scene-surface canvas").count()==1 and pg.locator("#scene-surface canvas").get_attribute("data-first-frame")==expected)
     c=pg.locator('#scene-surface canvas');raw,n=shot(c);stats=c.evaluate('(x)=>({...x.dataset})');assert stats['scene']==system and stats['material']=='physically-inspired' and int(stats['triangles'])>100
     d={'backend':backend,'system':system,'firstFrame':expected,'triangles':int(stats['triangles']),'nonBackgroundPixels':n,'screenshotHash':raw}
@@ -57,7 +57,7 @@ try:
      d['renderer']=c.evaluate("""c=>{const g=c.getContext('webgl2'),e=g.getExtension('WEBGL_debug_renderer_info');return e?g.getParameter(e.UNMASKED_RENDERER_WEBGL):g.getParameter(g.RENDERER)}""")
     r['webgpu' if backend=='webgpu' else 'webgl'].append(d)
     pg.locator('#graphics-stop').click();assert pg.locator('#scene-surface').get_attribute('data-mode')=='static'
-  pg.locator('#design-b').click();wait_until(lambda:pg.locator("#scene-surface canvas").count()==1 and pg.locator("#scene-surface canvas").get_attribute("data-first-frame")=="drawn")
+  pg.locator('#design-b').click();wait_until(lambda:pg.locator("#scene-surface canvas").count()==1 and pg.locator("#scene-surface canvas").get_attribute("data-first-frame")=="submitted")
   lost=pg.locator('#scene-surface canvas').evaluate("(c)=>{let e=c.getContext('webgl2').getExtension('WEBGL_lose_context');if(!e)return false;e.loseContext();return true;}")
   assert lost;wait_until(lambda:pg.locator("#scene-surface").get_attribute("data-mode")=="static");r['contextLossFallback']=True
   video=pg.locator('video');video.scroll_into_view_if_needed();video.evaluate("v=>{v.preload='metadata';v.load()}");wait_until(lambda:video.evaluate("v=>v.readyState")>=1)

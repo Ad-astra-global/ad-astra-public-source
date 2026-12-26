@@ -558,8 +558,8 @@
     },
     {
       "path": "graphics/adapters/webgl2-scene-renderer.js",
-      "sha256": "eec65c96da29f3bc1272f8a3bdc09f9f273cd64e21e9ea986475c58557a53728",
-      "bytes": 4626
+      "sha256": "c58b22598b5975790e6ab105c65c0267b1945e20a141c58eba48cdb9ee8d0be9",
+      "bytes": 4766
     },
     {
       "path": "graphics/journey-runtime.js",

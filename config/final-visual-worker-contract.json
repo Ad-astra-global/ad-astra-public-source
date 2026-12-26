@@ -4,7 +4,7 @@
   "owner": "Ad Astra Global",
   "sourceRepository": "Ad-astra-global/ad-astra-public-source",
   "sourceCandidateParent": "137618e93e3b25dbc22dfa5c8444eae8d2402567",
-  "visualCandidateDigest": "2010955483c5c620c24b0a0e0ba897293a98543c6fec29d75db63ef16729ea63",
+  "visualCandidateDigest": "9e0e08c05adb44080d8c51bc6b1d385da04b841c5e1d0a68667964c5ac061152",
   "requiredWorkerSource": "Ad-astra-global/ad-astra-internal-source",
   "workerHostedBinding": null,
   "schedulerRegistered": false,
