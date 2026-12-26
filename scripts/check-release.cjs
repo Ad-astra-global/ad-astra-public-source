@@ -16,7 +16,14 @@ const projectId = process.env.VERCEL_PROJECT_ID;
 const organizationId = process.env.VERCEL_ORG_ID;
 const hostedBuild = process.env.VERCEL === '1' || Boolean(process.env.VERCEL_ENV || process.env.VERCEL_DEPLOYMENT_ID);
 if (hostedBuild || projectId !== undefined || organizationId !== undefined) {
-  assert.equal(projectId, deploymentTarget.project, 'Unexpected or missing Ad Astra Vercel project');
+  // The separate QA project can qualify only the exact visual package. The
+  // ordinary public release project stays pinned; no customer runtime binding changes.
+  const visualQa = require('./stage-final-visual-qa.cjs');
+  if (projectId === visualQa.project) {
+    assert.equal(visualQa.authorization(process.env,visualQa.verifyVisualCandidate()),true,'Dedicated visual QA must be explicitly admitted');
+  } else {
+    assert.equal(projectId, deploymentTarget.project, 'Unexpected or missing Ad Astra Vercel project');
+  }
   assert.equal(organizationId, deploymentTarget.organization, 'Unexpected or missing Ad Astra Vercel organization');
 }
 const files=walk(path.join(root,'public'));

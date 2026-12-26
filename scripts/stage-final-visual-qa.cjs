@@ -4,7 +4,7 @@
 // Git revision + candidate digest. This is a fail-closed build guard, not an SSO check.
 const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const repo=path.resolve(__dirname,'..'),source=path.join(repo,'qa','final-visual-baseline'),site=path.join(source,'site'),name='_visual-qa';
-const owner='team_IfWG0oxCyAGP7Cg86T6aWFqX',project='prj_FX8QO3TIqUNAfFR4enz0bALmjeg1';
+const owner='team_IfWG0oxCyAGP7Cg86T6aWFqX',project='prj_sMN1EDQPBMML5SsZdFQRdiBzHU3A';
 const FLAG='AD_ASTRA_FINAL_VISUAL_QA_ENABLED',DIGEST='AD_ASTRA_FINAL_VISUAL_QA_DIGEST',SHA='AD_ASTRA_FINAL_VISUAL_QA_APPROVED_SHA';
 const liveFlags=['AD_ASTRA_ENABLE_LIVE_AI','AD_ASTRA_CUSTOMER_RUNTIME_ENABLED','AD_ASTRA_SPEND_BUDGET_VERIFIED','AD_ASTRA_DURABLE_RATE_LIMIT_VERIFIED','AD_ASTRA_RUNTIME_AUTH_REVIEWED','AD_ASTRA_SECURITY_REVIEW_APPROVED'];
 const sha=(bytes)=>crypto.createHash('sha256').update(bytes).digest('hex');
