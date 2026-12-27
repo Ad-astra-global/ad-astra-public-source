@@ -23,7 +23,18 @@ test('synthetic development key replaces only sign-in and workspace; all other i
  const original=JSON.stringify(config),qa=JSON.stringify(o.vercelConfig);
  assert.ok(original.includes('https://clerk.adastra.global'));assert.ok(!qa.includes('https://clerk.adastra.global'));
  assert.doesNotMatch(qa,/unsafe-eval|\*\.clerk\.accounts\.dev/);
- assert.ok(qa.includes(issuer));assert.equal(o.vercelConfig.outputDirectory,config.outputDirectory);
+ const issuerHost=new URL(issuer).hostname;
+ const collectUrlHosts=(v,acc=[])=>{
+  if(typeof v==='string'){
+   try{acc.push(new URL(v).hostname);}catch{}
+   return acc;
+  }
+  if(Array.isArray(v)){for(const e of v)collectUrlHosts(e,acc);return acc;}
+  if(v&&typeof v==='object'){for(const e of Object.values(v))collectUrlHosts(e,acc);}
+  return acc;
+ };
+ const qaHosts=collectUrlHosts(JSON.parse(qa));
+ assert.ok(qaHosts.includes(issuerHost));assert.equal(o.vercelConfig.outputDirectory,config.outputDirectory);
 });
 for(const [name,b,k] of [
  ['wrong owner',{...bind,teamId:'foreign'},key],['wrong project',{...bind,projectId:'foreign'},key],
