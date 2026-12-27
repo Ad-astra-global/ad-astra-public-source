@@ -68,6 +68,14 @@ test('denies altered CSP or Git build hold',()=>{
  const another=structuredClone(config);const h=another.headers[0].headers.find(x=>x.key==='Content-Security-Policy');h.value=h.value.replace('https://clerk.adastra.global','https://other.example');
  assert.throws(()=>render(bind,key,files,paths,another));
 });
+test('denies production Clerk URLs retained in any other CSP directive',()=>{
+ for(const token of ['https://clerk.adastra.global','https://clerk.adastra.global/v1','https://CLERK.ADASTRA.GLOBAL:443/v1']){
+  const injected=structuredClone(config);
+  const csp=injected.headers[0].headers.find(x=>x.key==='Content-Security-Policy');
+  csp.value=csp.value.replace("style-src 'self'","style-src 'self' "+token);
+  assert.throws(()=>render(bind,key,files,paths,injected),/Production Clerk reference remains in CSP/);
+ }
+});
 test('sign-in return preserves only allowed product or validated session; no tenant authorization',()=>{
  const context={window:{},URL,location:{origin:'https://synthetic-fixture.vercel.app'}};
  vm.runInNewContext(files.get('public/auth-navigation.js'),context);const safe=context.window.adAstraReturnPath;
