@@ -31,16 +31,17 @@ test('synthetic development key replaces only sign-in and workspace; all other i
  };
  const before=cspDirectives(config),after=cspDirectives(o.vercelConfig);
  const productionOrigin='https://clerk.adastra.global';
+ const tokenOrigin=(token)=>{try{return new URL(token).origin;}catch{return null;}};
  const expected=before.map(([name,...tokens])=>{
   if(!['script-src','connect-src','frame-src'].includes(name))return [name,...tokens];
-  assert.equal(tokens.filter(token=>token===productionOrigin).length,1);
-  return [name,...tokens.map(token=>token===productionOrigin?issuer:token)];
+  assert.equal(tokens.filter(token=>tokenOrigin(token)===productionOrigin).length,1);
+  return [name,...tokens.map(token=>tokenOrigin(token)===productionOrigin?issuer:token)];
  });
  assert.deepEqual(after,expected);
  for(const name of ['script-src','connect-src','frame-src']){
   const tokens=after.find(row=>row[0]===name).slice(1);
   assert.equal(tokens.filter(token=>token===issuer).length,1);
-  assert.ok(!tokens.includes(productionOrigin));
+  assert.ok(!tokens.some(token=>tokenOrigin(token)===productionOrigin));
  }
  assert.doesNotMatch(JSON.stringify(o.vercelConfig),/unsafe-eval|\*\.clerk\.accounts\.dev/);
  assert.equal(o.vercelConfig.outputDirectory,config.outputDirectory);
