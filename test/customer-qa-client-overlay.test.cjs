@@ -20,21 +20,30 @@ test('synthetic development key replaces only sign-in and workspace; all other i
  for(const [p,s] of o.files)assert.doesNotMatch(s,/pk_live_|clerk\.adastra\.global/);
  assert.equal(o.files.get('public/index.html'),files.get('public/index.html'));
  assert.equal(o.vercelConfig.git.deploymentEnabled,false);
- const original=JSON.stringify(config),qa=JSON.stringify(o.vercelConfig);
- assert.ok(original.includes('https://clerk.adastra.global'));assert.ok(!qa.includes('https://clerk.adastra.global'));
- assert.doesNotMatch(qa,/unsafe-eval|\*\.clerk\.accounts\.dev/);
- const issuerHost=new URL(issuer).hostname;
- const collectUrlHosts=(v,acc=[])=>{
-  if(typeof v==='string'){
-   try{acc.push(new URL(v).hostname);}catch{}
-   return acc;
-  }
-  if(Array.isArray(v)){for(const e of v)collectUrlHosts(e,acc);return acc;}
-  if(v&&typeof v==='object'){for(const e of Object.values(v))collectUrlHosts(e,acc);}
-  return acc;
+ const cspDirectives=(cfg)=>{
+  const headers=cfg.headers.filter(r=>r.source==='/(.*)').flatMap(r=>r.headers)
+   .filter(h=>h.key.toLowerCase()==='content-security-policy');
+  assert.equal(headers.length,1);
+  const directives=headers[0].value.split(';').map(x=>x.trim()).filter(Boolean)
+   .map(x=>x.split(/\s+/));
+  assert.equal(new Set(directives.map(x=>x[0])).size,directives.length);
+  return directives;
  };
- const qaHosts=collectUrlHosts(JSON.parse(qa));
- assert.ok(qaHosts.includes(issuerHost));assert.equal(o.vercelConfig.outputDirectory,config.outputDirectory);
+ const before=cspDirectives(config),after=cspDirectives(o.vercelConfig);
+ const productionOrigin='https://clerk.adastra.global';
+ const expected=before.map(([name,...tokens])=>{
+  if(!['script-src','connect-src','frame-src'].includes(name))return [name,...tokens];
+  assert.equal(tokens.filter(token=>token===productionOrigin).length,1);
+  return [name,...tokens.map(token=>token===productionOrigin?issuer:token)];
+ });
+ assert.deepEqual(after,expected);
+ for(const name of ['script-src','connect-src','frame-src']){
+  const tokens=after.find(row=>row[0]===name).slice(1);
+  assert.equal(tokens.filter(token=>token===issuer).length,1);
+  assert.ok(!tokens.includes(productionOrigin));
+ }
+ assert.doesNotMatch(JSON.stringify(o.vercelConfig),/unsafe-eval|\*\.clerk\.accounts\.dev/);
+ assert.equal(o.vercelConfig.outputDirectory,config.outputDirectory);
 });
 for(const [name,b,k] of [
  ['wrong owner',{...bind,teamId:'foreign'},key],['wrong project',{...bind,projectId:'foreign'},key],
