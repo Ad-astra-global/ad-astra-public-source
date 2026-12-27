@@ -1,12 +1,8 @@
 'use strict';
 (() => {
-  const publishableKey = 'pk_live_Y2xlcmsuYWRhc3RyYS5nbG9iYWwk';
   const returnPath = window.adAstraReturnPath(new URLSearchParams(location.search).get('return'));
   const status = document.getElementById('sign-in-status');
   const mount = document.getElementById('sign-in');
-  function clerkDomain() {
-    try { return atob(publishableKey.split('_')[2]).slice(0, -1); } catch { return 'clerk.adastra.global'; }
-  }
   async function init() {
     try {
       const clerk = window.Clerk;

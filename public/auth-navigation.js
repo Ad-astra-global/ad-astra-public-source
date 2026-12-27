@@ -7,7 +7,11 @@ window.adAstraReturnPath = function(value) {
     if(url.pathname==='/account/billing/')return url.pathname;
     if(url.pathname==='/workspace/') {
       const session=url.searchParams.get('session');
-      return url.pathname+(session && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(session)?'?session='+session:'');
+      const product=url.searchParams.get('product');
+      // A saved-session identifier takes precedence; this is navigation only,
+      // never authority to view that session or execute a product.
+      if(session && /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(session))return url.pathname+'?session='+session;
+      return url.pathname+(['day','learn','career'].includes(product)?'?product='+product:'');
     }
     const mode=url.searchParams.get('mode');
     return url.pathname+(mode && ['ask','research','create','learn','explore'].includes(mode)?'?mode='+mode:'')+(url.hash==='#ask-ad-astra'?'#ask-ad-astra':'');
