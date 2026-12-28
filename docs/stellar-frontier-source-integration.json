@@ -41,11 +41,11 @@
     },
     {
       "path": "public/journey/experience.js",
-      "sha256": "489202adb8869d83c345c2b5002d5ed651745b9a2ea2a011be6d0d1b541cf268"
+      "sha256": "3e104d5afa2a52850355f3191362876d4ffe8da2856fe5aa05e53d0961aee5c8"
     },
     {
       "path": "public/journey/fonts/space-grotesk-OFL.txt",
-      "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72"
+      "sha256": "c6dec685825f73b18c20926fddc65e8315642e12986f15db0699170940a09efc"
     },
     {
       "path": "public/journey/fonts/SpaceGrotesk_400Regular.ttf",
@@ -65,7 +65,7 @@
     },
     {
       "path": "public/journey/graphics/one-flight.js",
-      "sha256": "5f3e4236cca65ae15c64d0334af5e56c45f92756d735dce64ab7493ff28ea6bb"
+      "sha256": "76431f0725cacbc410ab6544a5111c025bfb07cb29f8b4e32fc31d2b74ff08a1"
     },
     {
       "path": "public/journey/graphics/realism-geometry.js",
@@ -81,11 +81,11 @@
     },
     {
       "path": "public/journey/index.html",
-      "sha256": "c58185ed57800c9de20b09329927579da79d5f1b55bbafade78dfdc3881be64e"
+      "sha256": "40fd9497b2a2a34618a5df2084e2c16fd5ec766548875eac30ec9d1d937765ea"
     },
     {
       "path": "public/journey/style.css",
-      "sha256": "43837fcb56994467e41c02670849e70faa87472a0659a9f70bffa51e47696e3c"
+      "sha256": "49ffe3d0a320abd18bbaace3ed1db4f146d509c0167d029e12327b04785c584f"
     }
   ],
   "independentAssetRightsAcceptance": null,
@@ -199,5 +199,6 @@
       "file": "graphics/adapters/webgl2-scene-renderer.js",
       "sha256": "9d803855ca807bfef2ce767979a2b5016ce65bb9db0c9b2a520e81f799ee4dd0"
     }
-  ]
+  ],
+  "hashPolicy": "SHA-256 canonical Git blob bytes; CRLF normalized to LF only for UTF-8 source text in working-tree verification. Binary assets always byte-exact."
 }

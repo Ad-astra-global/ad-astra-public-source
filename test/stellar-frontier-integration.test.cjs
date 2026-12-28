@@ -13,7 +13,7 @@ test('homepage opens the integrated full-viewport journey and journey links back
 test('all exact copied source and asset bytes have an immutable digest in the local manifest',()=>{
  const m=json('docs/stellar-frontier-source-integration.json');assert.equal(m.productionAdmission,false);
  for(const key of ['independentAssetRightsAcceptance','independentAcceptance','hostedAcceptance'])assert.equal(m[key],null);
- for(const item of m.files)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(root,item.path))).digest('hex'),item.sha256,item.path);
+ for(const item of m.files){const raw=fs.readFileSync(path.join(root,item.path));const canonical=/\.(js|html|css|txt)$/.test(item.path)?Buffer.from(raw.toString('utf8').replace(/\r\n/g,'\n')):raw;assert.equal(crypto.createHash('sha256').update(canonical).digest('hex'),item.sha256,item.path);}
 });
 test('graphics route is held; the commercial and production flags remain fail-closed',()=>{
  const e=json('public/route-release-evidence.json'),m=json('public/release-manifest.json'),c=json('config/edestra-graphics-integration.json'),v=json('vercel.json');
