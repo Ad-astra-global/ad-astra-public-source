@@ -1,0 +1,2 @@
+const {test}=require('node:test'),assert=require('node:assert/strict'),{spawnSync}=require('node:child_process'),path=require('node:path');
+test('GTX shared ESM policy checks pass under the existing build workflow',()=>{const r=spawnSync(process.execPath,['--test',path.join(__dirname,'gtx-runtime-enforcement.test.mjs')],{encoding:'utf8'});assert.equal(r.status,0,r.stdout+'\n'+r.stderr)});

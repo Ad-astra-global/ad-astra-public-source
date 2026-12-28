@@ -85,15 +85,15 @@
     },
     {
       "path": "public/journey/graphics/adapters/webgl2-scene-renderer.js",
-      "sha256": "9f30742a1280ef649902f853907964d17120d30e06d158e8aee8113e89ceace2"
+      "sha256": "2f283942e8c0c59734a14f2c7ebaef380c69d8e2581715526d41e54699611708"
     },
     {
       "path": "public/journey/graphics/cinematic-compositor.js",
-      "sha256": "7e8df8a1c988dea007d42cc721ed92d8ec911fb4ebadcda419fccfc5ee7a5852"
+      "sha256": "5e6adb501adb3d3264399a4d81fddf3e66c3fe7a03619ce9956842c767ac4308"
     },
     {
       "path": "public/journey/graphics/one-flight.js",
-      "sha256": "d37a2a0a26b82e3f635e0c932033c92c0a5e54eea71e0670bcee94807cbeb9e6"
+      "sha256": "1cd065cffc0ebb8ef8da8967f586d90c481b3c7aa0009edf37dbabe96febecb7"
     },
     {
       "path": "public/journey/graphics/realism-geometry.js",
@@ -122,6 +122,10 @@
     {
       "path": "public/journey/assets/film-poster-1920.jpg",
       "sha256": "54b9964af4b99874e45f0ad04d93af80289d4b49008bec471c0664afd42db025"
+    },
+    {
+      "path": "public/journey/graphics/gtx-runtime-contract.js",
+      "sha256": "a6bb74dcf4ce979662917ef442ecf1c22ef0cc2d250433e837a09755377d0c90"
     }
   ],
   "independentAssetRightsAcceptance": null,
@@ -423,5 +427,33 @@
     "source": "Owner-approved V13 original AI imagery, original film and original score; exact input inventory retained in v13SourceManifest",
     "derivativePosterPolicy": "Two responsive stills from original UHD poster",
     "independentRightsAcceptance": null
+  },
+  "gtxRuntimePolicy": {
+    "schema": "ad-astra/gtx-runtime-enforcement/v1",
+    "policyId": "AA-GTX-RUNTIME-ENFORCEMENT-v1",
+    "profileAuthorityBlob": "f1242f99545896a5d5e04544aeebf52a70151a34",
+    "projectionSha256": "a6bb74dcf4ce979662917ef442ecf1c22ef0cc2d250433e837a09755377d0c90",
+    "sourceBases": {
+      "public": "6d271aaeadd12f3d19c4024851e2a3afd76f4097",
+      "internal": "e13e6a52bde371ed2b7e21324db6729465082ef8",
+      "origin": "efe1d3372bc6918e017afa3f078cefc388302e25"
+    },
+    "thresholdMeaning": "browser-submission guard only; actual displayed FPS and hardware VRAM require separate witnessed measurement",
+    "productionAdmission": false,
+    "providerDispatch": false,
+    "publicRelease": false,
+    "independentReceipt": null,
+    "graphicsFoundationAccepted": 0,
+    "adapterRegistryAccepted": 0,
+    "authority": {
+      "publicRepository": "Ad-astra-global/ad-astra-public-source",
+      "internalRepository": "Ad-astra-global/ad-astra-internal-source",
+      "originRepository": "Ad-astra-global/ad-astra-origin",
+      "legacyCrcScope": "governance-only; historical references deny operating admission",
+      "admittedGraphicsDataAuthority": null,
+      "nativeWorkerAdmission": false,
+      "independentProductionReceipt": null
+    },
+    "timingEvidence": "deterministic synthetic callback timestamp fixture; hardware display interval and VRR require separate receipts"
   }
 }
