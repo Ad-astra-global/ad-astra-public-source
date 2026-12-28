@@ -1,11 +1,23 @@
 {
-  "scope": "Local forward source integration only; not production admission",
-  "publicBase": "c507b5502e0f4f7358b60a1511687511be60a234",
-  "visualBase": "7386bcbf7be1c04bd10c962d5c0ace75e0d8fcf9",
+  "scope": "Unified root homepage local qualification only; not production admission",
+  "publicBase": "773e9d2c07573d8788e29c63cc92f3cf46935302",
+  "visualBase": "633103f291d26210e53236359b99eac27682935a",
   "files": [
     {
+      "path": "public/index.html",
+      "sha256": "bb7f8d9dfee7ec84b312e852577249b829342091a42673a61bf5dc2abeaf6a78"
+    },
+    {
+      "path": "public/journey/index.html",
+      "sha256": "bb7f8d9dfee7ec84b312e852577249b829342091a42673a61bf5dc2abeaf6a78"
+    },
+    {
+      "path": "public/journey/assets/arrival.webp",
+      "sha256": "01bd911e169861914036550fc91a0b7d8a1344eca7cb1b8a4e9fa1918ae771f6"
+    },
+    {
       "path": "public/journey/assets/cinematic/ai-cloud.jpg",
-      "sha256": "10a6e2d0720534e54754e8b868eb066be6b4f2665aa37821a16635fa95940c4a"
+      "sha256": "4d8e9ae3febcb6eb228e6ee0865ffe0a610c913c46acddd0bbef5cdfcc6921a3"
     },
     {
       "path": "public/journey/assets/cinematic/ai-frontier.jpg",
@@ -20,28 +32,44 @@
       "sha256": "c0481780b19335259175782e7fbcf3977f5d18a212f15c6c6bf5967a8905ce54"
     },
     {
-      "path": "public/journey/assets/cinematic/ai-hd-arrival-1920.jpg",
-      "sha256": "39c201eaabbe5a962e210c4b24da2ceccf9ed68b74bf75add3aab8c6b6f2bd92"
-    },
-    {
-      "path": "public/journey/assets/cinematic/ai-hd-arrival-3840.jpg",
-      "sha256": "c9b2a1bfbc382f161394f2579a38ad77b39bec6812cb999326566e25d8a4dee7"
-    },
-    {
-      "path": "public/journey/assets/cinematic/ai-hd-arrival-960.jpg",
-      "sha256": "61ca17552fd9a4b6ba92040c1cb34f0a6975f001b227707a25932cecb14c11e9"
-    },
-    {
       "path": "public/journey/assets/cinematic/ai-planet.jpg",
       "sha256": "3aad2e3ef9d509abc1d24c6e68c4be43dfcf3f328f633e6cc682968284a9fe98"
     },
     {
       "path": "public/journey/assets/cinematic/ai-sky.jpg",
-      "sha256": "c559d064c5ff37c05e66e08f0dfa4634eee9fe613d106137ae9e1ac65ce22695"
+      "sha256": "ffe65b4ea00a592dfdc90d23056aff763de0f0f2231d9380ccdfae51f16d9ed1"
     },
     {
-      "path": "public/journey/experience.js",
-      "sha256": "3e104d5afa2a52850355f3191362876d4ffe8da2856fe5aa05e53d0961aee5c8"
+      "path": "public/journey/assets/earth-to-stars-mobile.mp4",
+      "sha256": "1451ab4aced2886ba44e6853abaa9917c9f70e1f93fe81f4aebc3355636ddbdb"
+    },
+    {
+      "path": "public/journey/assets/earth-to-stars.mp4",
+      "sha256": "d94693f8e6539925446591db5ab9ae75c7dda9faa0ea4171eafe667c5f26e34f"
+    },
+    {
+      "path": "public/journey/assets/film-poster.jpg",
+      "sha256": "471804595513534151640eebccefa8c2a805fcd33f7d2eaaff228a5a153430d1"
+    },
+    {
+      "path": "public/journey/assets/film.vtt",
+      "sha256": "5ea090d4b4560cbafe4064b450a4c599f3323172ecde5932d70f1603f2744f6f"
+    },
+    {
+      "path": "public/journey/assets/score.wav",
+      "sha256": "9dca43b077ec1242b9fb34b40af36a2d0ad7e260f6ca58babef558b9f2b30d46"
+    },
+    {
+      "path": "public/journey/favicon.svg",
+      "sha256": "b8851d1eab4920eb220a550d71ba0b59b10ed8b85c6c317e5081a0db102677cc"
+    },
+    {
+      "path": "public/journey/fonts/barlow-condensed-OFL.txt",
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "path": "public/journey/fonts/BarlowCondensed_700Bold.ttf",
+      "sha256": "53550669f93c07de6221e051905462f862066459eb50148268b5628104a58a30"
     },
     {
       "path": "public/journey/fonts/space-grotesk-OFL.txt",
@@ -61,11 +89,11 @@
     },
     {
       "path": "public/journey/graphics/cinematic-compositor.js",
-      "sha256": "88c58d438481d9eda19bc898a2618fd45d9249467ea494cc965002da0251db5e"
+      "sha256": "7e8df8a1c988dea007d42cc721ed92d8ec911fb4ebadcda419fccfc5ee7a5852"
     },
     {
       "path": "public/journey/graphics/one-flight.js",
-      "sha256": "76431f0725cacbc410ab6544a5111c025bfb07cb29f8b4e32fc31d2b74ff08a1"
+      "sha256": "d37a2a0a26b82e3f635e0c932033c92c0a5e54eea71e0670bcee94807cbeb9e6"
     },
     {
       "path": "public/journey/graphics/realism-geometry.js",
@@ -80,19 +108,232 @@
       "sha256": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad"
     },
     {
-      "path": "public/journey/index.html",
-      "sha256": "40fd9497b2a2a34618a5df2084e2c16fd5ec766548875eac30ec9d1d937765ea"
+      "path": "public/journey/journey.js",
+      "sha256": "9c8b31983587223b788dfba4148958c369fcfbd4bf30a695198ba1bd73289cbd"
     },
     {
       "path": "public/journey/style.css",
-      "sha256": "49ffe3d0a320abd18bbaace3ed1db4f146d509c0167d029e12327b04785c584f"
+      "sha256": "b96b307d9dbcf9d647e905a30e120d9ae0b15898d25a3d9f33643fa684e4a760"
+    },
+    {
+      "path": "public/journey/assets/film-poster-960.jpg",
+      "sha256": "d8e0a9f8d9928c3087da69cbe2f0f8f5ac40eccbcd126d56ab338bc69e916058"
+    },
+    {
+      "path": "public/journey/assets/film-poster-1920.jpg",
+      "sha256": "54b9964af4b99874e45f0ad04d93af80289d4b49008bec471c0664afd42db025"
     }
   ],
   "independentAssetRightsAcceptance": null,
   "independentAcceptance": null,
   "hostedAcceptance": null,
   "productionAdmission": false,
-  "originalAssetProvenance": [
+  "retainedGraphicsReferences": [
+    {
+      "gitBlob": "fb1c3d803998e537f870fd7f12ef7994973d39ec",
+      "file": "graphics/scene-atlas.js",
+      "sha256": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad"
+    },
+    {
+      "gitBlob": "793ef065754c45b65379aa0fb95fc0d2134444f4",
+      "file": "graphics/realism-geometry.js",
+      "sha256": "d6e2dce08320aa9c7bc7b0aee8155f5ad3675a702f2c99740fe070898ab633da"
+    },
+    {
+      "gitBlob": "4e2918732495773255435470643b7573b1c22c4b",
+      "file": "graphics/realism-shaders.js",
+      "sha256": "791d5f5cd15e14708ce32dbeb1d11e50395dfdfc3f856650f3377aec19df8fb7"
+    },
+    {
+      "gitBlob": "38b54fb6b43bcd000772e54a67504d8b81bc4223",
+      "file": "graphics/adapters/webgl2-scene-renderer.js",
+      "sha256": "9d803855ca807bfef2ce767979a2b5016ce65bb9db0c9b2a520e81f799ee4dd0"
+    }
+  ],
+  "hashPolicy": "SHA-256 canonical Git blob bytes; CRLF normalized to LF only for UTF-8 source text in working-tree verification. Binary assets always byte-exact.",
+  "brandingBase": "f2f5ca9ce1fefe292c4cc61149e101b3ac01fe7e",
+  "priorManifestSha256": "fe0582b22bd9c2e58b667bc85bb5122e14fb4dcec10dec81429ff09f873a47d0",
+  "v13ArchiveSha256": "d131968cf650f2714e7a11825e63180e0c96c292c45f17e5dd4a3b9a99c55ed7",
+  "historicalEvidenceOnly": true,
+  "v13SourceManifest": [
+    {
+      "path": "assets/arrival.webp",
+      "bytes": 83124,
+      "sha256": "01bd911e169861914036550fc91a0b7d8a1344eca7cb1b8a4e9fa1918ae771f6",
+      "unchanged": true
+    },
+    {
+      "path": "assets/cinematic/ai-cloud.jpg",
+      "bytes": 328938,
+      "sha256": "4d8e9ae3febcb6eb228e6ee0865ffe0a610c913c46acddd0bbef5cdfcc6921a3",
+      "unchanged": true
+    },
+    {
+      "path": "assets/cinematic/ai-frontier.jpg",
+      "bytes": 442768,
+      "sha256": "7f3479f369da53619a845f9b1869e874c81a7b95f6dbb054f950ee6d95736cb1",
+      "unchanged": true
+    },
+    {
+      "path": "assets/cinematic/ai-giant.jpg",
+      "bytes": 633986,
+      "sha256": "f13d898c1e1f031e092d1481a9c36c4ba8224c47b88606818fad9e810183a736",
+      "unchanged": true
+    },
+    {
+      "path": "assets/cinematic/ai-ground.jpg",
+      "bytes": 604464,
+      "sha256": "c0481780b19335259175782e7fbcf3977f5d18a212f15c6c6bf5967a8905ce54",
+      "unchanged": true
+    },
+    {
+      "path": "assets/cinematic/ai-planet.jpg",
+      "bytes": 744726,
+      "sha256": "3aad2e3ef9d509abc1d24c6e68c4be43dfcf3f328f633e6cc682968284a9fe98",
+      "unchanged": true
+    },
+    {
+      "path": "assets/cinematic/ai-sky.jpg",
+      "bytes": 357645,
+      "sha256": "ffe65b4ea00a592dfdc90d23056aff763de0f0f2231d9380ccdfae51f16d9ed1",
+      "unchanged": true
+    },
+    {
+      "path": "assets/earth-to-stars-mobile.mp4",
+      "bytes": 11310739,
+      "sha256": "1451ab4aced2886ba44e6853abaa9917c9f70e1f93fe81f4aebc3355636ddbdb",
+      "unchanged": true
+    },
+    {
+      "path": "assets/earth-to-stars.mp4",
+      "bytes": 24676950,
+      "sha256": "d94693f8e6539925446591db5ab9ae75c7dda9faa0ea4171eafe667c5f26e34f",
+      "unchanged": true
+    },
+    {
+      "path": "assets/film-poster.jpg",
+      "bytes": 1002967,
+      "sha256": "471804595513534151640eebccefa8c2a805fcd33f7d2eaaff228a5a153430d1",
+      "unchanged": true
+    },
+    {
+      "path": "assets/film.vtt",
+      "bytes": 650,
+      "sha256": "5ea090d4b4560cbafe4064b450a4c599f3323172ecde5932d70f1603f2744f6f",
+      "unchanged": true
+    },
+    {
+      "path": "assets/score.wav",
+      "bytes": 8071724,
+      "sha256": "9dca43b077ec1242b9fb34b40af36a2d0ad7e260f6ca58babef558b9f2b30d46",
+      "unchanged": true
+    },
+    {
+      "path": "favicon.svg",
+      "bytes": 235,
+      "sha256": "b8851d1eab4920eb220a550d71ba0b59b10ed8b85c6c317e5081a0db102677cc",
+      "unchanged": true
+    },
+    {
+      "path": "fonts/barlow-condensed-OFL.txt",
+      "bytes": 4377,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "unchanged": true
+    },
+    {
+      "path": "fonts/BarlowCondensed_700Bold.ttf",
+      "bytes": 104316,
+      "sha256": "53550669f93c07de6221e051905462f862066459eb50148268b5628104a58a30",
+      "unchanged": true
+    },
+    {
+      "path": "fonts/space-grotesk-OFL.txt",
+      "bytes": 4495,
+      "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72",
+      "unchanged": true
+    },
+    {
+      "path": "fonts/SpaceGrotesk_400Regular.ttf",
+      "bytes": 86588,
+      "sha256": "637578d47b0e70e02b3eb5056847dd9add17bd683234d28f5d11a6cf66ff2725",
+      "unchanged": true
+    },
+    {
+      "path": "fonts/SpaceGrotesk_700Bold.ttf",
+      "bytes": 86516,
+      "sha256": "8fb63865c6afd083723dc1775548306b7751f20397bebcb79646032c598c81b9",
+      "unchanged": true
+    },
+    {
+      "path": "graphics/adapters/webgl2-scene-renderer.js",
+      "bytes": 6259,
+      "sha256": "9f30742a1280ef649902f853907964d17120d30e06d158e8aee8113e89ceace2",
+      "unchanged": true
+    },
+    {
+      "path": "graphics/cinematic-compositor.js",
+      "bytes": 7327,
+      "sha256": "7e8df8a1c988dea007d42cc721ed92d8ec911fb4ebadcda419fccfc5ee7a5852",
+      "unchanged": false
+    },
+    {
+      "path": "graphics/one-flight.js",
+      "bytes": 22239,
+      "sha256": "d0093a77a58eea2dd39e1774ca5e7ead9839c481187d27f10e80161e064e7435",
+      "unchanged": true
+    },
+    {
+      "path": "graphics/realism-geometry.js",
+      "bytes": 6259,
+      "sha256": "d6e2dce08320aa9c7bc7b0aee8155f5ad3675a702f2c99740fe070898ab633da",
+      "unchanged": true
+    },
+    {
+      "path": "graphics/realism-shaders.js",
+      "bytes": 8073,
+      "sha256": "791d5f5cd15e14708ce32dbeb1d11e50395dfdfc3f856650f3377aec19df8fb7",
+      "unchanged": true
+    },
+    {
+      "path": "graphics/scene-atlas.js",
+      "bytes": 16816,
+      "sha256": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad",
+      "unchanged": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 5455,
+      "sha256": "50e3ea67c333350eb5e9c65cdb321d0b38ea62d70cd6f7982709a743099301dc",
+      "unchanged": true
+    },
+    {
+      "path": "journey.js",
+      "bytes": 12100,
+      "sha256": "fb98e78eb15b41b968fd88e00d11aacc71584473afe871c0be959e2396ac401d",
+      "unchanged": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 10969,
+      "sha256": "381dba6c372c17f5ebc44843be837c53195551082098e9de490308d9bf86c5d5",
+      "unchanged": false
+    },
+    {
+      "path": "vercel.json",
+      "bytes": 653,
+      "sha256": "e47b650ab58d4020bb4a86463be9084a9d46c3b70f6e036da54d81605513f857",
+      "unchanged": true
+    }
+  ],
+  "derivedPosters": {
+    "source": "public/journey/assets/film-poster.jpg",
+    "method": "System.Drawing high-quality bicubic resize, JPEG quality 88",
+    "widths": [
+      960,
+      1920
+    ]
+  },
+  "historicalOriginalAssetProvenance": [
     {
       "id": "planet",
       "origin": "AI-generated original concept image",
@@ -178,27 +419,9 @@
       "bytes": 633986
     }
   ],
-  "retainedGraphicsReferences": [
-    {
-      "gitBlob": "fb1c3d803998e537f870fd7f12ef7994973d39ec",
-      "file": "graphics/scene-atlas.js",
-      "sha256": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad"
-    },
-    {
-      "gitBlob": "793ef065754c45b65379aa0fb95fc0d2134444f4",
-      "file": "graphics/realism-geometry.js",
-      "sha256": "d6e2dce08320aa9c7bc7b0aee8155f5ad3675a702f2c99740fe070898ab633da"
-    },
-    {
-      "gitBlob": "4e2918732495773255435470643b7573b1c22c4b",
-      "file": "graphics/realism-shaders.js",
-      "sha256": "791d5f5cd15e14708ce32dbeb1d11e50395dfdfc3f856650f3377aec19df8fb7"
-    },
-    {
-      "gitBlob": "38b54fb6b43bcd000772e54a67504d8b81bc4223",
-      "file": "graphics/adapters/webgl2-scene-renderer.js",
-      "sha256": "9d803855ca807bfef2ce767979a2b5016ce65bb9db0c9b2a520e81f799ee4dd0"
-    }
-  ],
-  "hashPolicy": "SHA-256 canonical Git blob bytes; CRLF normalized to LF only for UTF-8 source text in working-tree verification. Binary assets always byte-exact."
+  "currentAssetProvenance": {
+    "source": "Owner-approved V13 original AI imagery, original film and original score; exact input inventory retained in v13SourceManifest",
+    "derivativePosterPolicy": "Two responsive stills from original UHD poster",
+    "independentRightsAcceptance": null
+  }
 }

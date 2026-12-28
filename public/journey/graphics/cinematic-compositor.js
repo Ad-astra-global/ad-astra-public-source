@@ -11,15 +11,30 @@ const finishFS=`#version 300 es
 precision highp float;in vec2 uv;uniform sampler2D scene;uniform sampler2D glow;uniform vec2 glowTexel;uniform float flight;out vec4 outColor;
 void main(){vec3 c=texture(scene,uv).rgb;vec3 b=texture(glow,uv).rgb*.40;
 b+=(texture(glow,uv+vec2(glowTexel.x*2.,0.)).rgb+texture(glow,uv-vec2(glowTexel.x*2.,0.)).rgb+texture(glow,uv+vec2(0.,glowTexel.y*2.)).rgb+texture(glow,uv-vec2(0.,glowTexel.y*2.)).rgb)*.15;
-float space=smoothstep(.23,.72,flight);c+=b*(.18+.23*space);float radius=length((uv-.5)*vec2(1.,.85));c*=1.-.12*smoothstep(.28,.7,radius);
-c=mix(c,c*vec3(1.025,1.005,.975),1.-space);c=mix(c,c*vec3(.985,1.,1.035),space);c=clamp(c,0.,1.);outColor=vec4(c,1.);}`;
+float space=smoothstep(.23,.72,flight);float seconds=flight*42.;float cue=.55*exp(-pow((seconds-8.4)/1.15,2.))+.78*exp(-pow((seconds-16.2)/1.05,2.))+.56*exp(-pow((seconds-24.0)/1.30,2.))+.68*exp(-pow((seconds-34.0)/1.60,2.))+.42*exp(-pow((seconds-40.3)/1.30,2.));c+=b*(.052+.065*space+.075*cue);
+vec3 optical=texture(glow,uv+vec2(glowTexel.x*8.,0.)).rgb+texture(glow,uv-vec2(glowTexel.x*8.,0.)).rgb;
+optical+=(texture(glow,uv+vec2(glowTexel.x*18.,0.)).rgb+texture(glow,uv-vec2(glowTexel.x*18.,0.)).rgb)*.35;
+c+=optical*(.012+.020*space+.019*cue)*mix(vec3(.90,.94,1.04),vec3(1.05,.94,.83),space);float radius=length((uv-.5)*vec2(1.,.85));c*=1.-.19*smoothstep(.24,.76,radius);
+c=clamp(c,0.,1.);
+float luminance=dot(c,vec3(.2126,.7152,.0722));
+float shadows=1.-smoothstep(.12,.62,luminance),highlights=smoothstep(.38,.92,luminance);
+c=mix(vec3(luminance),c,.90);
+c=mix(c,c*c*(3.-2.*c),.29);
+c=pow(clamp(c,0.,1.),vec3(1.04));
+vec3 cool=mix(vec3(.82,.93,1.04),vec3(.88,.96,1.035),space);
+vec3 warm=mix(vec3(1.09,1.025,.89),vec3(1.035,1.012,.96),space);
+c*=mix(vec3(1.),cool,shadows*.58)*mix(vec3(1.),warm,highlights*.62);
+c=c/(1.+.075*max(0.,max(max(c.r,c.g),c.b)-.62));
+float grain=fract(sin(dot(uv*vec2(3840.,2160.),vec2(12.9898,78.233))+flight*19.19)*43758.5453)-.5;
+c+=grain*(.0065*clamp(1.-luminance,.2,1.));c*=1.+.025*cue;
+outColor=vec4(clamp(c,0.,1.),1.);}`;
 const starsVS=`#version 300 es
 precision highp float;uniform float flight;uniform float aspect;uniform float sizeScale;out vec3 tint;out float opacity;
 float h(float x){return fract(sin(x*123.731+81.731)*43758.5453);}
 void main(){float id=float(gl_VertexID)+1.;float angle=h(id*1.27)*6.2831853;float radial=sqrt(h(id*3.21));float z=fract(h(id*5.73)-flight*(2.0+1.5*flight));float depth=.22+z*4.8;vec2 world=vec2(cos(angle),sin(angle))*radial*2.7;world+=vec2(.1*sin(flight*6.),.05*cos(flight*3.));vec2 pos=world/depth;pos.x/=aspect;
 float appear=smoothstep(.38,.62,flight);float life=smoothstep(.0,.12,z)*(1.-smoothstep(.86,1.,z));
 if(length(pos)>.99)life*=1.-smoothstep(.98,1.2,length(pos));gl_Position=vec4(pos,0.,1.);gl_PointSize=clamp((1.2+h(id*7.1)*3.8)/depth*sizeScale,1.,9.);
-tint=mix(vec3(.49,.70,1.),vec3(1.,.74,.42),h(id*.37));opacity=appear*life*(.10+.63*h(id*11.37));}`;
+tint=mix(vec3(.49,.70,1.),vec3(1.,.74,.42),h(id*.37));opacity=appear*life*(.022+.12*h(id*11.37));}`;
 const starsFS=`#version 300 es
 precision highp float;in vec3 tint;in float opacity;out vec4 outColor;
 void main(){float r=length(gl_PointCoord-.5)*2.;float a=pow(max(0.,1.-r),2.);outColor=vec4(tint,a*opacity);}`;

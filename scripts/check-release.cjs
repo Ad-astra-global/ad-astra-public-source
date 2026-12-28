@@ -25,9 +25,10 @@ for(const f of files){
 }
 const film=fs.readFileSync(path.join(root,'public/film/index.html'),'utf8');assert.ok(!/<video|<audio|<iframe/i.test(film));
 const homepage=fs.readFileSync(path.join(root,'public/index.html'),'utf8');
-assert.ok(homepage.includes('ad-astra-runway-orbital-motion.vtt')&&homepage.includes('ad-astra-horizon-motion.vtt'),'Public motion previews missing caption tracks');
-assert.equal((homepage.match(/class="video-transcript"/g)||[]).length,2,'Public motion previews missing text transcripts');
-for(const caption of ['ad-astra-runway-orbital-motion.vtt','ad-astra-horizon-motion.vtt']){const captionPath=path.join(root,'public/assets',caption);assert.ok(fs.existsSync(captionPath),`Missing caption track: ${caption}`);assert.ok(fs.readFileSync(captionPath,'utf8').startsWith('WEBVTT'),`Invalid caption track: ${caption}`);}
+assert.match(homepage,/<track kind="captions"[^>]*src="\/journey\/assets\/film\.vtt"/,'Unified film captions required');
+assert.equal((homepage.match(/class="transcript video-transcript"/g)||[]).length,1,'Unified film transcript required');
+assert.match(homepage,/id="gpu-slot"/);assert.doesNotMatch(homepage,/data-aa-cgi|<section\b|<iframe\b/);assert.equal(homepage,fs.readFileSync(path.join(root,'public/journey/index.html'),'utf8'));
+assert.ok(fs.readFileSync(path.join(root,'public/journey/assets/film.vtt'),'utf8').startsWith('WEBVTT'));
 const evidence=JSON.parse(fs.readFileSync(path.join(root,'public/route-release-evidence.json'),'utf8'));
 const sitemap=fs.readFileSync(path.join(root,'public/sitemap.xml'),'utf8');
 const sitemapRoutes=[...sitemap.matchAll(/<loc>\s*([^<]+)\s*<\/loc>/gi)].map(match=>match[1].trim());
@@ -44,7 +45,7 @@ assert.equal(manifest.publicModelName,'Astra Polaris');
 assert.equal(manifest.marketProfileArchitecture,'one-connected-model-with-sector-profiles');
 assert.equal(manifest.marketProfileCount,catalog.MARKET_PROFILES.length);
 assert.deepEqual(manifest.customerModes,['ask','research','create','learn','explore']);
-assert.deepEqual(experience.visualArchitecture.sceneOrder,['arrival','vision','approach','experiences','horizon','company','signature']);
+assert.deepEqual(experience.visualArchitecture.sceneOrder,['earth','ascent','atmosphere','orbit','beyond','stars']);
 assert.deepEqual(experience.seo.indexableRoutes,evidence.approvedRoutes);
 assert.equal(experience.visualArchitecture.threeD.privatePreviewOnly,true);
 assert.equal(experience.growthAutomation.externalCrmWrites,false);

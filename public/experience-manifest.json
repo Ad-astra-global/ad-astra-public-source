@@ -4,23 +4,22 @@
   "publicLaunchEnabled": false,
   "visualArchitecture": {
     "sceneOrder": [
-      "arrival",
-      "vision",
-      "approach",
-      "experiences",
-      "horizon",
-      "company",
-      "signature"
+      "earth",
+      "ascent",
+      "atmosphere",
+      "orbit",
+      "beyond",
+      "stars"
     ],
     "palette": {
-      "navy": "#07111c",
-      "cyan": "#9bdfe3",
-      "violet": "#9a7cff",
-      "gold": "#e9c990"
+      "midnight": "#05080d",
+      "ivory": "#f5f2ed",
+      "gold": "#e7bc80",
+      "warm": "#e4d9cb"
     },
     "threeD": {
       "privatePreviewOnly": true,
-      "fallback": "static-neural-sphere-with-alt-text",
+      "fallback": "responsive original still and optional captioned film",
       "reducedMotion": true
     },
     "neuralArt": {
@@ -59,16 +58,19 @@
       "reducedMotionFallback": "poster-frame"
     },
     "videoBlueprint": {
-      "title": "The Architecture of Alignment",
-      "targetDurationSeconds": 60,
-      "publicPlayback": "premiere-gated",
+      "title": "From Earth to the Stars",
+      "targetDurationSeconds": 42.04,
+      "publicPlayback": "held; protected QA only",
       "scenes": [
-        "hook",
-        "narrow-core",
-        "agi-research",
-        "asi-horizon-return"
+        "earth",
+        "ascent",
+        "atmosphere",
+        "orbit",
+        "beyond",
+        "stars"
       ],
-      "claimBoundary": "conceptual-research-framing"
+      "claimBoundary": "original conceptual film, no live intelligence or customer activity",
+      "independentRightsAcceptance": null
     },
     "productsSolutions": {
       "route": "/products/",
@@ -105,6 +107,38 @@
       "renderer": "static-css-or-scene-adapter",
       "fallback": "accessible-text-and-static-orbit",
       "liveTelemetry": false
+    },
+    "historicalSceneOrder": [
+      "arrival",
+      "vision",
+      "approach",
+      "experiences",
+      "horizon",
+      "company",
+      "signature"
+    ],
+    "continuousJourney": {
+      "route": "/",
+      "compatibilityRoute": "/journey/",
+      "durationSeconds": 42,
+      "chapters": 6,
+      "graphicsSystems": 7,
+      "compositorPasses": 3,
+      "explicitMotion": true,
+      "productActivation": false,
+      "productionAcceptance": false
+    },
+    "historicalVideoBlueprint": {
+      "title": "The Architecture of Alignment",
+      "targetDurationSeconds": 60,
+      "publicPlayback": "premiere-gated",
+      "scenes": [
+        "hook",
+        "narrow-core",
+        "agi-research",
+        "asi-horizon-return"
+      ],
+      "claimBoundary": "conceptual-research-framing"
     }
   },
   "seo": {

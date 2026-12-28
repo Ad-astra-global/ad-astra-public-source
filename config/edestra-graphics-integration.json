@@ -71,10 +71,10 @@
   "liveBilling": false,
   "publicPromotion": false,
   "continuousJourney": {
-    "route": "/journey/",
-    "sourceCandidate": "c507b5502e0f4f7358b60a1511687511be60a234",
-    "visualBaseline": "7386bcbf7be1c04bd10c962d5c0ace75e0d8fcf9",
-    "renderer": "WebGL2 continuous composition",
+    "route": "/",
+    "sourceCandidate": "773e9d2c07573d8788e29c63cc92f3cf46935302",
+    "visualBaseline": "633103f291d26210e53236359b99eac27682935a",
+    "renderer": "WebGL2 continuous seven-system three-pass composition",
     "sourceSystems": [
       "cosmic-atlas",
       "neural-field",
@@ -88,10 +88,12 @@
     "policy": {
       "motion": "explicit-user-gesture; session-only reduced-motion choice",
       "saveData": "always-static",
-      "hiddenTab": "pause-and-release",
+      "hiddenTab": "pause; release on pagehide and context loss",
       "noCustomerData": true
     },
     "independentAcceptance": null,
-    "productionAdmission": false
+    "productionAdmission": false,
+    "compatibilityRoute": "/journey/",
+    "fallback": "original captioned film or still"
   }
 }
