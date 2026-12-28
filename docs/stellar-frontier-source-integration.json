@@ -1,0 +1,203 @@
+{
+  "scope": "Local forward source integration only; not production admission",
+  "publicBase": "c507b5502e0f4f7358b60a1511687511be60a234",
+  "visualBase": "7386bcbf7be1c04bd10c962d5c0ace75e0d8fcf9",
+  "files": [
+    {
+      "path": "public/journey/assets/cinematic/ai-cloud.jpg",
+      "sha256": "10a6e2d0720534e54754e8b868eb066be6b4f2665aa37821a16635fa95940c4a"
+    },
+    {
+      "path": "public/journey/assets/cinematic/ai-frontier.jpg",
+      "sha256": "7f3479f369da53619a845f9b1869e874c81a7b95f6dbb054f950ee6d95736cb1"
+    },
+    {
+      "path": "public/journey/assets/cinematic/ai-giant.jpg",
+      "sha256": "f13d898c1e1f031e092d1481a9c36c4ba8224c47b88606818fad9e810183a736"
+    },
+    {
+      "path": "public/journey/assets/cinematic/ai-ground.jpg",
+      "sha256": "c0481780b19335259175782e7fbcf3977f5d18a212f15c6c6bf5967a8905ce54"
+    },
+    {
+      "path": "public/journey/assets/cinematic/ai-hd-arrival-1920.jpg",
+      "sha256": "39c201eaabbe5a962e210c4b24da2ceccf9ed68b74bf75add3aab8c6b6f2bd92"
+    },
+    {
+      "path": "public/journey/assets/cinematic/ai-hd-arrival-3840.jpg",
+      "sha256": "c9b2a1bfbc382f161394f2579a38ad77b39bec6812cb999326566e25d8a4dee7"
+    },
+    {
+      "path": "public/journey/assets/cinematic/ai-hd-arrival-960.jpg",
+      "sha256": "61ca17552fd9a4b6ba92040c1cb34f0a6975f001b227707a25932cecb14c11e9"
+    },
+    {
+      "path": "public/journey/assets/cinematic/ai-planet.jpg",
+      "sha256": "3aad2e3ef9d509abc1d24c6e68c4be43dfcf3f328f633e6cc682968284a9fe98"
+    },
+    {
+      "path": "public/journey/assets/cinematic/ai-sky.jpg",
+      "sha256": "c559d064c5ff37c05e66e08f0dfa4634eee9fe613d106137ae9e1ac65ce22695"
+    },
+    {
+      "path": "public/journey/experience.js",
+      "sha256": "489202adb8869d83c345c2b5002d5ed651745b9a2ea2a011be6d0d1b541cf268"
+    },
+    {
+      "path": "public/journey/fonts/space-grotesk-OFL.txt",
+      "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72"
+    },
+    {
+      "path": "public/journey/fonts/SpaceGrotesk_400Regular.ttf",
+      "sha256": "637578d47b0e70e02b3eb5056847dd9add17bd683234d28f5d11a6cf66ff2725"
+    },
+    {
+      "path": "public/journey/fonts/SpaceGrotesk_700Bold.ttf",
+      "sha256": "8fb63865c6afd083723dc1775548306b7751f20397bebcb79646032c598c81b9"
+    },
+    {
+      "path": "public/journey/graphics/adapters/webgl2-scene-renderer.js",
+      "sha256": "9f30742a1280ef649902f853907964d17120d30e06d158e8aee8113e89ceace2"
+    },
+    {
+      "path": "public/journey/graphics/cinematic-compositor.js",
+      "sha256": "88c58d438481d9eda19bc898a2618fd45d9249467ea494cc965002da0251db5e"
+    },
+    {
+      "path": "public/journey/graphics/one-flight.js",
+      "sha256": "5f3e4236cca65ae15c64d0334af5e56c45f92756d735dce64ab7493ff28ea6bb"
+    },
+    {
+      "path": "public/journey/graphics/realism-geometry.js",
+      "sha256": "d6e2dce08320aa9c7bc7b0aee8155f5ad3675a702f2c99740fe070898ab633da"
+    },
+    {
+      "path": "public/journey/graphics/realism-shaders.js",
+      "sha256": "791d5f5cd15e14708ce32dbeb1d11e50395dfdfc3f856650f3377aec19df8fb7"
+    },
+    {
+      "path": "public/journey/graphics/scene-atlas.js",
+      "sha256": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad"
+    },
+    {
+      "path": "public/journey/index.html",
+      "sha256": "c58185ed57800c9de20b09329927579da79d5f1b55bbafade78dfdc3881be64e"
+    },
+    {
+      "path": "public/journey/style.css",
+      "sha256": "43837fcb56994467e41c02670849e70faa87472a0659a9f70bffa51e47696e3c"
+    }
+  ],
+  "independentAssetRightsAcceptance": null,
+  "independentAcceptance": null,
+  "hostedAcceptance": null,
+  "productionAdmission": false,
+  "originalAssetProvenance": [
+    {
+      "id": "planet",
+      "origin": "AI-generated original concept image",
+      "masterSha256": "57f5955c41b03c98395099ec998410094bc7557181a461d850237eed5af29be3",
+      "asset": "dist/assets/cinematic/ai-planet.jpg",
+      "assetSha256": "3aad2e3ef9d509abc1d24c6e68c4be43dfcf3f328f633e6cc682968284a9fe98",
+      "dimensions": "1774x887",
+      "compression": "JPEG quality 94",
+      "bytes": 744726
+    },
+    {
+      "id": "sky",
+      "origin": "AI-generated original concept image",
+      "masterSha256": "990427e9ecd2aee0c7213af279d9c94933c1d874afc56bb11d55fff614d2bbb2",
+      "asset": "dist/assets/cinematic/ai-sky.jpg",
+      "assetSha256": "c559d064c5ff37c05e66e08f0dfa4634eee9fe613d106137ae9e1ac65ce22695",
+      "dimensions": "1774x887",
+      "compression": "JPEG quality 94",
+      "bytes": 547554
+    },
+    {
+      "id": "ground",
+      "origin": "Original AI-generated panoramic Earth valley concept, inspired by general cinematic world-building principles, no film assets",
+      "asset": "dist/assets/cinematic/ai-ground.jpg",
+      "masterSha256": "d46afed4191b3fc6614cbaeed96b59d007c51a7edcf268563057485b01b6c34a",
+      "assetSha256": "c0481780b19335259175782e7fbcf3977f5d18a212f15c6c6bf5967a8905ce54",
+      "dimensions": "1774x887",
+      "compression": "JPEG quality 94",
+      "bytes": 604464
+    },
+    {
+      "id": "cloud-passage",
+      "origin": "Original AI-generated cinematic cloudscape",
+      "asset": "dist/assets/cinematic/ai-cloud.jpg",
+      "masterSha256": "7fe3021bd8d86cb6c65b3ab38cb15b0cb1e55a08773dd362f3ce540f5af29923",
+      "assetSha256": "10a6e2d0720534e54754e8b868eb066be6b4f2665aa37821a16635fa95940c4a",
+      "dimensions": "1774x887",
+      "compression": "JPEG quality 94",
+      "bytes": 355116
+    },
+    {
+      "id": "hd-arrival-3840",
+      "origin": "Actual 3840x2160 RTX WebGL2 opening render; responsive variants derived from original 4K capture",
+      "asset": "dist/assets/cinematic/ai-hd-arrival-3840.jpg",
+      "assetSha256": "c9b2a1bfbc382f161394f2579a38ad77b39bec6812cb999326566e25d8a4dee7",
+      "bytes": 1482492,
+      "dimensions": "3840x2160"
+    },
+    {
+      "id": "hd-arrival-1920",
+      "origin": "Actual 3840x2160 RTX WebGL2 opening render; responsive variants derived from original 4K capture",
+      "asset": "dist/assets/cinematic/ai-hd-arrival-1920.jpg",
+      "assetSha256": "39c201eaabbe5a962e210c4b24da2ceccf9ed68b74bf75add3aab8c6b6f2bd92",
+      "bytes": 548316,
+      "dimensions": "1920x1080"
+    },
+    {
+      "id": "hd-arrival-960",
+      "origin": "Actual 3840x2160 RTX WebGL2 opening render; responsive variants derived from original 4K capture",
+      "asset": "dist/assets/cinematic/ai-hd-arrival-960.jpg",
+      "assetSha256": "61ca17552fd9a4b6ba92040c1cb34f0a6975f001b227707a25932cecb14c11e9",
+      "bytes": 188023,
+      "dimensions": "960x540"
+    },
+    {
+      "id": "stellar-frontier",
+      "origin": "Original AI-generated conceptual star nursery; no external media or known astronomical photographic reproduction",
+      "masterSha256": "51a08b83afd85cd1244a63611bcb1c015a6934b12284226b32895882fb9aacb2",
+      "asset": "dist/assets/cinematic/ai-frontier.jpg",
+      "assetSha256": "7f3479f369da53619a845f9b1869e874c81a7b95f6dbb054f950ee6d95736cb1",
+      "dimensions": "1774x887",
+      "compression": "JPEG quality 94",
+      "bytes": 442768
+    },
+    {
+      "id": "ringed-world",
+      "origin": "Original AI-generated equirectangular conceptual storm-flow albedo (not a measured planetary map)",
+      "masterSha256": "57877a906262ddff63805a9bc58adfda65982584c6b6b668d58a8ce9a569818c",
+      "asset": "dist/assets/cinematic/ai-giant.jpg",
+      "assetSha256": "f13d898c1e1f031e092d1481a9c36c4ba8224c47b88606818fad9e810183a736",
+      "dimensions": "1774x887",
+      "compression": "JPEG quality 94",
+      "bytes": 633986
+    }
+  ],
+  "retainedGraphicsReferences": [
+    {
+      "gitBlob": "fb1c3d803998e537f870fd7f12ef7994973d39ec",
+      "file": "graphics/scene-atlas.js",
+      "sha256": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad"
+    },
+    {
+      "gitBlob": "793ef065754c45b65379aa0fb95fc0d2134444f4",
+      "file": "graphics/realism-geometry.js",
+      "sha256": "d6e2dce08320aa9c7bc7b0aee8155f5ad3675a702f2c99740fe070898ab633da"
+    },
+    {
+      "gitBlob": "4e2918732495773255435470643b7573b1c22c4b",
+      "file": "graphics/realism-shaders.js",
+      "sha256": "791d5f5cd15e14708ce32dbeb1d11e50395dfdfc3f856650f3377aec19df8fb7"
+    },
+    {
+      "gitBlob": "38b54fb6b43bcd000772e54a67504d8b81bc4223",
+      "file": "graphics/adapters/webgl2-scene-renderer.js",
+      "sha256": "9d803855ca807bfef2ce767979a2b5016ce65bb9db0c9b2a520e81f799ee4dd0"
+    }
+  ]
+}

@@ -2203,6 +2203,41 @@
         }
       },
       "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/journey/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Stellar Frontier V9 locally integrated graphics journey; exact artifact, rights, device and independent acceptance pending."
     }
   ]
 }

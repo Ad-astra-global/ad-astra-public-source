@@ -5,7 +5,7 @@ const {test}=require('node:test');const assert=require('node:assert/strict');
 const {prepareStatusOnlyOverlay,prepareAdmittedCustomerQaOverlay}=require('../lib/customer-qa-client-overlay.cjs');
 const root=path.join(__dirname,'..');
 function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.join(dir,e.name)]);}
-const files=new Map(walk(path.join(root,'public')).filter(p=>/\.(html|js)$/.test(p)).map(p=>[path.relative(root,p),fs.readFileSync(p,'utf8')]));
+const files=new Map(walk(path.join(root,'public')).filter(p=>/\.(html|js)$/.test(p)).map(p=>[path.relative(root,p).split(path.sep).join('/'),fs.readFileSync(p,'utf8')]));
 const paths=[...files.keys()];const config=JSON.parse(fs.readFileSync(path.join(root,'vercel.json'),'utf8'));
 const issuer='https://synthetic-fixture.clerk.accounts.dev';
 const key='pk_test_'+Buffer.from(new URL(issuer).hostname+'$').toString('base64');
