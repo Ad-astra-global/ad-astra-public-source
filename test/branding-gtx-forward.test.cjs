@@ -50,3 +50,9 @@ test('brand mandate has a visible route-local style on every affected stylesheet
     assert.match(read(file), /\.brand-mandate\{[^}]*color:var\(--gold\)/, `${file} lacks mandate styling`);
   }
 });
+
+test('verification workflow uses permitted protected events', () => {
+  const workflow = read('.github/workflows/verify.yml');
+  assert.match(workflow, /on: \[pull_request, workflow_dispatch\]/);
+  assert.doesNotMatch(workflow, /on: \[push,/);
+});
