@@ -1,5 +1,7 @@
 name: Verify AD ASTRA source
-on: [push, pull_request, workflow_dispatch]
+# Repository policy rejects push-triggered Actions runs. Pull requests provide
+# the required protected validation; manual dispatch remains available.
+on: [pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:

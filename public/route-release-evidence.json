@@ -1398,6 +1398,846 @@
       },
       "reason": "Existing source route was missing from the evidence register. No approval is inferred; retain current public/customer boundary.",
       "surface": "authenticated-preview"
+    },
+    {
+      "path": "/markets/creative-media/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/healthcare-providers/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/health-insurance/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/life-sciences-biotech/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/finance-banking/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/capital-markets/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/insurance-reinsurance/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/renewables-solar/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/utilities-grid-storage/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/oil-gas-nuclear/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/manufacturing-heavy-industry/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/mining-critical-materials/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/chemicals-advanced-materials/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/maritime-ports-shipping/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/aviation-airports/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/rail-transit-automotive/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/water-waste-climate/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/telecom-digital-infrastructure/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/cybersecurity/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/government-public/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/defense-national-security/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/space-aerospace/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/markets/robotics-autonomy/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Source-only market-readiness category; exact content, independent review and release authorization not bound."
+    },
+    {
+      "path": "/journey/",
+      "decision": "held",
+      "gates": {
+        "contentAndClaims": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "brandAndRights": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "seoTechnicalQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "accessibilityResponsiveQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "privacyAndAnalyticsQa": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "independentReview": {
+          "status": "pending",
+          "evidenceRef": null
+        },
+        "humanReleaseAuthorization": {
+          "status": "pending",
+          "evidenceRef": null
+        }
+      },
+      "reason": "Stellar Frontier V9 locally integrated graphics journey; exact artifact, rights, device and independent acceptance pending."
     }
   ]
 }
