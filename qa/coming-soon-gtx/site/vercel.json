@@ -1,0 +1,48 @@
+{
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": ".",
+  "routes": [
+    {
+      "src": "^/$",
+      "dest": "/index.html",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "caseSensitive": true,
+      "headers": {
+        "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'none'; worker-src 'none'; object-src 'none'; frame-src 'none'; form-action 'none'; base-uri 'none'; frame-ancestors 'none'",
+        "X-Robots-Tag": "noindex, nofollow, noarchive",
+        "Cache-Control": "no-store",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+      }
+    },
+    {
+      "src": "^/(style\\.css|coming-soon\\.js|graphics/(?:one-flight|hardware-gate|gtx-runtime-contract|cinematic-compositor|scene-atlas|realism-geometry|realism-shaders)\\.js|graphics/adapters/webgl2-scene-renderer\\.js|assets/arrival\\.webp|assets/cinematic/ai-(?:planet|sky|ground|cloud|frontier|giant)\\.jpg|fonts/(?:BarlowCondensed_700Bold|SpaceGrotesk_400Regular|SpaceGrotesk_700Bold)\\.ttf|fonts/(?:barlow-condensed-OFL|space-grotesk-OFL)\\.txt)$",
+      "methods": [
+        "GET",
+        "HEAD"
+      ],
+      "caseSensitive": true,
+      "headers": {
+        "X-Content-Type-Options": "nosniff",
+        "Cache-Control": "no-store",
+        "X-Robots-Tag": "noindex, nofollow, noarchive"
+      },
+      "dest": "/$1"
+    },
+    {
+      "src": "^/.*$",
+      "status": 404,
+      "headers": {
+        "X-Robots-Tag": "noindex, nofollow, noarchive",
+        "Cache-Control": "no-store"
+      },
+      "dest": "/404.html"
+    }
+  ]
+}
