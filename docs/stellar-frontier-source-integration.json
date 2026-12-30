@@ -5,11 +5,11 @@
   "files": [
     {
       "path": "public/index.html",
-      "sha256": "bb7f8d9dfee7ec84b312e852577249b829342091a42673a61bf5dc2abeaf6a78"
+      "sha256": "a82bfe55316bea4991021f8f046dee507d85795fd62c8d42d6544e0f70154e9b"
     },
     {
       "path": "public/journey/index.html",
-      "sha256": "bb7f8d9dfee7ec84b312e852577249b829342091a42673a61bf5dc2abeaf6a78"
+      "sha256": "a82bfe55316bea4991021f8f046dee507d85795fd62c8d42d6544e0f70154e9b"
     },
     {
       "path": "public/journey/assets/arrival.webp",
