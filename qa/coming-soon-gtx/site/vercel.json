@@ -22,7 +22,7 @@
       }
     },
     {
-      "src": "^/(style\\.css|coming-soon\\.js|graphics/(?:one-flight|hardware-gate|gtx-runtime-contract|cinematic-compositor|scene-atlas|realism-geometry|realism-shaders)\\.js|graphics/adapters/webgl2-scene-renderer\\.js|assets/arrival\\.webp|assets/cinematic/ai-(?:planet|sky|ground|cloud|frontier|giant)\\.jpg|fonts/(?:BarlowCondensed_700Bold|SpaceGrotesk_400Regular|SpaceGrotesk_700Bold)\\.ttf|fonts/(?:barlow-condensed-OFL|space-grotesk-OFL)\\.txt)$",
+      "src": "^/(style\\.css|coming-soon\\.js|graphics/(?:one-flight|hardware-gate|gtx-runtime-contract|cinematic-compositor|scene-atlas|realism-geometry|realism-shaders)\\.js|graphics/adapters/webgl2-scene-renderer\\.js|assets/arrival\\.webp|assets/cinematic/ai-(?:planet|sky|ground|cloud|frontier|giant|orbit)\\.jpg|fonts/(?:BarlowCondensed_700Bold|SpaceGrotesk_400Regular|SpaceGrotesk_700Bold)\\.ttf|fonts/(?:barlow-condensed-OFL|space-grotesk-OFL)\\.txt)$",
       "methods": [
         "GET",
         "HEAD"

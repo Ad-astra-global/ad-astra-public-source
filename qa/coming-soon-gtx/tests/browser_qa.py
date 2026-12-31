@@ -42,11 +42,11 @@ if '--http-only' in sys.argv:
  print('PASS local loopback route simulation: 10 allowed read cases, 16 denied read cases, POST/OPTIONS denied, strict CSP.')
  srv.shutdown();sys.exit(0)
 with sync_playwright() as pw:
- browser=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'])
+ browser=pw.chromium.launch(args=['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader'])
  try:
   c=browser.new_context(viewport={'width':1366,'height':900});p=c.new_page();errors=[];outside=[];p.on('pageerror',lambda e:errors.append(str(e)));p.on('request',lambda r:outside.append(r.url) if not r.url.startswith(url+'/') else None)
   p.add_init_script("window.__contexts=0;window.__draws=0;const gc=HTMLCanvasElement.prototype.getContext;HTMLCanvasElement.prototype.getContext=function(t,...args){if(t==='webgl2')window.__contexts++;return gc.call(this,t,...args)};const da=WebGL2RenderingContext.prototype.drawArrays;WebGL2RenderingContext.prototype.drawArrays=function(...a){window.__draws++;return da.apply(this,a)};")
-  a=p.goto(url+'/');assert a.status==200;assert "connect-src 'none'" in a.headers['content-security-policy'];assert p.locator('h1').count()==1;assert p.evaluate('window.__contexts')==0;assert p.locator('#prepare').is_enabled()
+  a=p.goto(url+'/');assert a.status==200;assert "connect-src 'none'" in a.headers['content-security-policy'];assert p.locator('h1').count()==1;assert p.evaluate('window.__contexts')==0;assert p.locator('#prepare').is_enabled();assert p.locator('main').count()==1;assert p.locator('section').count()==0;assert p.evaluate('document.documentElement.scrollWidth<=innerWidth');p.screenshot(path='evidence/desktop-1366.png')
   for path in ['/api/ask','/checkout','/workspace/','/sign-in','/vercel.json','/index.html']:assert p.request.get(url+path).status==404,path
   assert p.request.head(url+'/').status==200 and p.request.post(url+'/').status==404
   p.locator('#prepare').evaluate('el=>el.click()');assert p.locator('#start').is_hidden();assert p.evaluate('window.__contexts')==0
@@ -59,7 +59,7 @@ with sync_playwright() as pw:
   print('PASS Chromium desktop: zero context before trusted start, synthetic prepare/start denied, real software path denied, zero shader draws, no network egress, six held routes return 404, CSP enforced.')
   c.close()
   for width in (390,320):
-   c=browser.new_context(viewport={'width':width,'height':844},reduced_motion='reduce');p=c.new_page();p.goto(url+'/');assert p.locator('#prepare').is_disabled();assert p.locator('h1').is_visible();assert p.evaluate('document.documentElement.scrollWidth<=innerWidth');assert p.locator('#transcript').count()==1;c.close()
+   c=browser.new_context(viewport={'width':width,'height':844},reduced_motion='reduce');p=c.new_page();p.goto(url+'/');assert p.locator('#prepare').is_disabled();assert p.locator('h1').is_visible();assert p.evaluate('document.documentElement.scrollWidth<=innerWidth');assert p.locator('#transcript').count()==1;p.screenshot(path=f'evidence/mobile-{width}.png');p.locator('#transcript summary').click();assert p.locator('#transcript').get_attribute('open') is not None;assert p.evaluate('document.documentElement.scrollWidth<=innerWidth');c.close()
   print('PASS mobile 390/320: no overflow, static content accessible, reduced-motion prevents preparation.')
   c=browser.new_context(java_script_enabled=False,viewport={'width':390,'height':844});p=c.new_page();p.goto(url+'/');assert p.locator('h1').is_visible();assert p.locator('#prepare').is_hidden();assert p.locator('#transcript').is_visible();assert p.locator('noscript').is_visible();c.close()
   print('PASS no JavaScript: written journey and brand/status accessible; graphics controls hidden.')

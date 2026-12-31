@@ -1,9 +1,11 @@
 {
-  "sourceSha": "fe59c17261750e33dd1ca9e618ea44c49caf922e",
+  "schema": "ad-astra/gtx-cinematic-private/v2",
+  "parentSourceSha": "2558995bdc6eda3e2b92975e67a668a783bee826",
   "sourceOnly": true,
   "publicRelease": false,
   "productionAuthorized": false,
   "independentAcceptance": false,
+  "creativeAcceptance": false,
   "independentRightsAcceptance": null,
   "displayedFps": null,
   "graphicsFoundationAccepted": 0,
@@ -16,18 +18,18 @@
     },
     {
       "path": "site/assets/arrival.webp",
-      "size": 83124,
-      "sha256": "01bd911e169861914036550fc91a0b7d8a1344eca7cb1b8a4e9fa1918ae771f6"
+      "size": 205830,
+      "sha256": "904d4303d7b703998f11f5f8ebdf1312b1f527c290a498f6ab62bd69e993c3f7"
     },
     {
       "path": "site/assets/cinematic/ai-cloud.jpg",
-      "size": 328938,
-      "sha256": "4d8e9ae3febcb6eb228e6ee0865ffe0a610c913c46acddd0bbef5cdfcc6921a3"
+      "size": 346788,
+      "sha256": "425b37ba64e0b1e5ef6bf4abfd13b715c0f2ef75b3c163f8f8051d102fd41159"
     },
     {
       "path": "site/assets/cinematic/ai-frontier.jpg",
-      "size": 442768,
-      "sha256": "7f3479f369da53619a845f9b1869e874c81a7b95f6dbb054f950ee6d95736cb1"
+      "size": 330426,
+      "sha256": "441e67430cb7eebbb58105dbb9036981e22281053cde4d530a11b318d2b3cd31"
     },
     {
       "path": "site/assets/cinematic/ai-giant.jpg",
@@ -36,8 +38,13 @@
     },
     {
       "path": "site/assets/cinematic/ai-ground.jpg",
-      "size": 604464,
-      "sha256": "c0481780b19335259175782e7fbcf3977f5d18a212f15c6c6bf5967a8905ce54"
+      "size": 376175,
+      "sha256": "050e1c1cba56c5c66f5168868f04fe6328872bf017608a5c3d6fe8df7eeff15e"
+    },
+    {
+      "path": "site/assets/cinematic/ai-orbit.jpg",
+      "size": 382918,
+      "sha256": "26894d53435cadb96154980d7c11c1cf7c744a32ff275f3dec80fe2927216a74"
     },
     {
       "path": "site/assets/cinematic/ai-planet.jpg",
@@ -51,8 +58,8 @@
     },
     {
       "path": "site/coming-soon.js",
-      "size": 4624,
-      "sha256": "78d0413f0c0f7f809d7f798e24e2aab98fa809f2c499df30cd974d8d36250e4a"
+      "size": 5305,
+      "sha256": "41f382c7c5c7db33779d0fc9adceb1e0684e1d90d2dbb4b72f0777efbeac2a56"
     },
     {
       "path": "site/fonts/BarlowCondensed_700Bold.ttf",
@@ -101,8 +108,8 @@
     },
     {
       "path": "site/graphics/one-flight.js",
-      "size": 24014,
-      "sha256": "50459ec5bb10813a7b7d2b300eb021aac6c8ad292877257295078cac7c19b302"
+      "size": 24501,
+      "sha256": "930504c2abf235554ffd874d90b00cabf30638a6db2c92167d6f601afd48d9eb"
     },
     {
       "path": "site/graphics/realism-geometry.js",
@@ -121,18 +128,18 @@
     },
     {
       "path": "site/index.html",
-      "size": 3832,
-      "sha256": "65b2e5b373e1ef287505c130366936361c7ffccfd0378d8187c6847fc8fc4a45"
+      "size": 3654,
+      "sha256": "23ae9c740ecd4e5068cf704e433cdbcc8c6b43e1ac7f4824e365a47d63d2333f"
     },
     {
       "path": "site/style.css",
-      "size": 3045,
-      "sha256": "a6c1a39285653b6e45b889db0d769933299f1297caf650df73ee073406396b44"
+      "size": 6042,
+      "sha256": "9785ffee532442a8d656042b80a6690ca7b4c35c5b5b0ad3213415d99732ba5b"
     },
     {
       "path": "site/vercel.json",
-      "size": 1788,
-      "sha256": "6e7d537cd24d910d642938adef11dc30441694b42bcf41892cf78d5dfc0bee30"
+      "size": 1794,
+      "sha256": "6e552800207306d6970030fda2de8a52f998e751d7571782a6339a58a9af6fed"
     }
   ]
 }
