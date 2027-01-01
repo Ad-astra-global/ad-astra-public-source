@@ -1,6 +1,6 @@
 {
   "schema": "ad-astra/gtx-seven-market-journey-qa/v1",
-  "parentSourceSha": "14d992c2df28c55fd94f5c9f508ef799b724c341",
+  "parentSourceSha": "2c2f3f2dceb3bd798df0f1e37e9930aeeae0f5d3",
   "sourceOnly": true,
   "publicRelease": false,
   "productionAuthorized": false,
@@ -150,8 +150,8 @@
     },
     {
       "path": "site/graphics/one-flight.js",
-      "size": 17298,
-      "sha256": "2efad6a0d7450d1c338a4717b16067ed6a470353f643068bf7f27570031f2329"
+      "size": 21003,
+      "sha256": "a712c050fae30c865979910d6d579ef45dc726c71225306c83898ac947ceb967"
     },
     {
       "path": "site/graphics/realism-geometry.js",
@@ -212,11 +212,11 @@
     "priorSourceTree": "7fdbf40a33f45e43893b73cedfe769106c8d4a0e",
     "physicalEvidence": "HISTORICAL_NOT_CURRENT"
   },
-  "orderedServedFilesSha256": "5a884c14af0a094f498ab2b1005092776f0d634717ef7a4e9baf0aace94e2bdc",
+  "orderedServedFilesSha256": "90835cdcea70a503e0a4348d49a281b7292c8e1d7a891fbf4b0fbe881c498c58",
   "servedFiles": 36,
-  "correction": "One continuous seven-chapter Ad Astra company-facing journey, unboxed text and controls, accessible flowing transcript; procedural GTX QA only",
-  "localFocusedTestsPassed": 18,
-  "localBrowserChecksPassed": 102,
+  "correction": "One continuous seven-chapter company-facing journey, same source assets, additional bounded GPU dye-advection feedback pass; private QA only",
+  "localFocusedTestsPassed": 19,
+  "localBrowserChecksPassed": 104,
   "correctedBrowserAcceptance": false,
   "hostedAcceptance": false,
   "historicalPriorIntegratedHomepage": {
@@ -224,5 +224,14 @@
     "sourceTree": "2a7149735802d949cd480d7b002a411d9b6c3a81",
     "orderedServedFilesSha256": "c1040b49e73c213d6be5596249954f4ce605be687c8f3b18512615a8cdf7666b",
     "status": "HISTORICAL_NOT_CURRENT"
+  },
+  "liquidForward": {
+    "baseSourceSha": "2c2f3f2dceb3bd798df0f1e37e9930aeeae0f5d3",
+    "baseTree": "d8556046839d8bed4dfb041a86122bbec609a725",
+    "previousDigest": "5a884c14af0a094f498ab2b1005092776f0d634717ef7a4e9baf0aace94e2bdc",
+    "previousHostedDeployment": "dpl_3CHT5d5jLQwN6kqxnDh6p3vq4wjY",
+    "previousHostedEvidenceDoesNotTransfer": true,
+    "localUhdChecksPassed": 13,
+    "qualification": "evidence/liquid-forward-qualification.json"
   }
 }
