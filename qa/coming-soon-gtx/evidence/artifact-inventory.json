@@ -1,0 +1,163 @@
+{
+  "schema": "ad-astra/gtx-v10-1-combined-qa/v1",
+  "parentSourceSha": "1265e4af757e3bedf4c27be89e110960736d6056",
+  "sourceOnly": true,
+  "publicRelease": false,
+  "productionAuthorized": false,
+  "independentAcceptance": false,
+  "creativeAcceptance": false,
+  "independentRightsAcceptance": null,
+  "displayedFps": null,
+  "graphicsFoundationAccepted": 0,
+  "graphicsAdaptersAdmitted": 0,
+  "commandAdaptersAdmitted": 0,
+  "visualEffectsAccepted": 0,
+  "files": [
+    {
+      "path": "site/404.html",
+      "size": 438,
+      "sha256": "67206d7effcc45f819a80a3ab981f9cec0c7b9d12f636743cc59d2d725b391ae"
+    },
+    {
+      "path": "site/assets/arrival.png",
+      "size": 1740199,
+      "sha256": "c5997e1c6ae9c6ca4cc2f84d434c74e41e7096a569b1be4aa5f50458377b6d47"
+    },
+    {
+      "path": "site/assets/cinematic/ai-cloud.jpg",
+      "size": 346788,
+      "sha256": "425b37ba64e0b1e5ef6bf4abfd13b715c0f2ef75b3c163f8f8051d102fd41159"
+    },
+    {
+      "path": "site/assets/cinematic/ai-frontier.jpg",
+      "size": 330426,
+      "sha256": "441e67430cb7eebbb58105dbb9036981e22281053cde4d530a11b318d2b3cd31"
+    },
+    {
+      "path": "site/assets/cinematic/ai-giant.jpg",
+      "size": 633986,
+      "sha256": "f13d898c1e1f031e092d1481a9c36c4ba8224c47b88606818fad9e810183a736"
+    },
+    {
+      "path": "site/assets/cinematic/ai-orbit.jpg",
+      "size": 382918,
+      "sha256": "26894d53435cadb96154980d7c11c1cf7c744a32ff275f3dec80fe2927216a74"
+    },
+    {
+      "path": "site/assets/cinematic/ai-planet.jpg",
+      "size": 744726,
+      "sha256": "3aad2e3ef9d509abc1d24c6e68c4be43dfcf3f328f633e6cc682968284a9fe98"
+    },
+    {
+      "path": "site/assets/cinematic/ai-sky.jpg",
+      "size": 357645,
+      "sha256": "ffe65b4ea00a592dfdc90d23056aff763de0f0f2231d9380ccdfae51f16d9ed1"
+    },
+    {
+      "path": "site/coming-soon.js",
+      "size": 6098,
+      "sha256": "1f23359c7b2e767100afdf44729ca99b6f52b3e5e1931b2903dbda91f319bfeb"
+    },
+    {
+      "path": "site/fonts/BarlowCondensed_700Bold.ttf",
+      "size": 104316,
+      "sha256": "53550669f93c07de6221e051905462f862066459eb50148268b5628104a58a30"
+    },
+    {
+      "path": "site/fonts/SpaceGrotesk_400Regular.ttf",
+      "size": 86588,
+      "sha256": "637578d47b0e70e02b3eb5056847dd9add17bd683234d28f5d11a6cf66ff2725"
+    },
+    {
+      "path": "site/fonts/SpaceGrotesk_700Bold.ttf",
+      "size": 86516,
+      "sha256": "8fb63865c6afd083723dc1775548306b7751f20397bebcb79646032c598c81b9"
+    },
+    {
+      "path": "site/fonts/barlow-condensed-OFL.txt",
+      "size": 4377,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "path": "site/fonts/space-grotesk-OFL.txt",
+      "size": 4402,
+      "sha256": "c6dec685825f73b18c20926fddc65e8315642e12986f15db0699170940a09efc"
+    },
+    {
+      "path": "site/graphics/adapters/webgl2-scene-renderer.js",
+      "size": 6846,
+      "sha256": "2f283942e8c0c59734a14f2c7ebaef380c69d8e2581715526d41e54699611708"
+    },
+    {
+      "path": "site/graphics/cinematic-compositor.js",
+      "size": 7620,
+      "sha256": "a2b1365350ee6ec9139e36c3316ef45a6fa2fc6c8de117c062b33fa5961a74ed"
+    },
+    {
+      "path": "site/graphics/gtx-runtime-contract.js",
+      "size": 3989,
+      "sha256": "a6bb74dcf4ce979662917ef442ecf1c22ef0cc2d250433e837a09755377d0c90"
+    },
+    {
+      "path": "site/graphics/hardware-gate.js",
+      "size": 2572,
+      "sha256": "8d10de27cd22f4c708483864ffbb7ce306f308b70d2f20eaccecac4cf8324818"
+    },
+    {
+      "path": "site/graphics/one-flight.js",
+      "size": 17367,
+      "sha256": "978f928f9c351c975b09fd348b5a27dd7d79ca35c50f00f2cfbfe4ffaa05a34b"
+    },
+    {
+      "path": "site/graphics/realism-geometry.js",
+      "size": 6259,
+      "sha256": "d6e2dce08320aa9c7bc7b0aee8155f5ad3675a702f2c99740fe070898ab633da"
+    },
+    {
+      "path": "site/graphics/realism-shaders.js",
+      "size": 8073,
+      "sha256": "791d5f5cd15e14708ce32dbeb1d11e50395dfdfc3f856650f3377aec19df8fb7"
+    },
+    {
+      "path": "site/graphics/scene-atlas.js",
+      "size": 16816,
+      "sha256": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad"
+    },
+    {
+      "path": "site/graphics/universal-field.js",
+      "size": 2086,
+      "sha256": "ce1b45bdf6e92b0f9257190e998ae44621eeadac80397eb58e7af6338911171a"
+    },
+    {
+      "path": "site/humanity-narrative.js",
+      "size": 1811,
+      "sha256": "1b7e622688ebc951275d3d02a353c6d00fe56e07aede18b54746e13dd7c2db76"
+    },
+    {
+      "path": "site/index.html",
+      "size": 5683,
+      "sha256": "8b5bd66b4b2393b46d43cca544578af59f12821c70bc986778940e09fb151b24"
+    },
+    {
+      "path": "site/style.css",
+      "size": 15351,
+      "sha256": "0b6f47c6f64048e2b4126c7db2bc6a38777ef7be5aa4e81b403252152f17211b"
+    },
+    {
+      "path": "site/vercel.json",
+      "size": 1826,
+      "sha256": "b573be6c99a083031d8bdfca3e2873d2e414fc4e5a4e23d90aa4912043d9a175"
+    }
+  ],
+  "historicalV10": {
+    "archiveSha256": "da54e82ccd6edf99a76113fb0f77f794cdb0686398ab52e6ac6d0fc28e522f2e",
+    "manifestSha256": "2a47ff24dfaa5e6a7b70e4d29a342705a16f92571383fe24fd3d9717ba43660f",
+    "physicalEvidence": "HISTORICAL_NOT_CORRECTED_ARTIFACT"
+  },
+  "orderedServedFilesSha256": "1029641aa7be15a4e4f4b52b0dd92a13165275ca17814ccceee52c6fda5ec9e6",
+  "servedFiles": 27,
+  "correction": "Save-data and hidden/insecure view guidance matches available controls; no motion bypass.",
+  "localFocusedTestsPassed": 16,
+  "correctedBrowserAcceptance": false,
+  "hostedAcceptance": false
+}

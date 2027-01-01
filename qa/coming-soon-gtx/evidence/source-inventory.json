@@ -1,0 +1,27 @@
+{
+  "repo": "Ad-astra-global/ad-astra-public-source",
+  "sourceSha": "fe59c17261750e33dd1ca9e618ea44c49caf922e",
+  "verifiedCanonicalBlobs": {
+    "graphics/one-flight.js": "b3b5e491b4a96fd93081bcd766dc004be685e7a1",
+    "graphics/gtx-runtime-contract.js": "e7ffe6e80e9e820bebae75576d9053f5828fb30e",
+    "graphics/adapters/webgl2-scene-renderer.js": "6f2707bd3aa31c8f1d52aba389b56b02b7f6bacc",
+    "graphics/cinematic-compositor.js": "d398c04a4cc11b9a899d4b179f7fb6c4a60c47ce",
+    "graphics/scene-atlas.js": "fb1c3d803998e537f870fd7f12ef7994973d39ec",
+    "graphics/realism-geometry.js": "793ef065754c45b65379aa0fb95fc0d2134444f4",
+    "graphics/realism-shaders.js": "4e2918732495773255435470643b7573b1c22c4b",
+    "assets/arrival.webp": "fff29ca32e25fcd43bc12036ae60b9dc03308b56",
+    "assets/cinematic/ai-planet.jpg": "3439b97ab3f34aea3fbcb5a582a784f748fe5404",
+    "assets/cinematic/ai-sky.jpg": "ac9a03f88140c56cb81172763c047f128a6fc38d",
+    "assets/cinematic/ai-ground.jpg": "7c91ca661f3e04be2f0c778d8d6159f720c18fc6",
+    "assets/cinematic/ai-cloud.jpg": "5f50fa4379888d28cfd8fa71e2c848eb496428b2",
+    "assets/cinematic/ai-frontier.jpg": "437de1bad4ad4761f22801357004ef367a06eb96",
+    "assets/cinematic/ai-giant.jpg": "12807ab9428384b0c90b02f767b6f02415cac5b1",
+    "fonts/BarlowCondensed_700Bold.ttf": "256f924756b20e4a9c67e7bc2b44145e72a3a66c",
+    "fonts/SpaceGrotesk_400Regular.ttf": "8215f81e1163af47817f14b12e84128e6324ef88",
+    "fonts/SpaceGrotesk_700Bold.ttf": "8a8611a5836243678f08e7b5081afee916be03b9",
+    "fonts/barlow-condensed-OFL.txt": "2f22ba6ca4dbc12145ae40b14c3368f387cba0e2",
+    "fonts/space-grotesk-OFL.txt": "f831dbc69f05a4d5abbb54c530f0123bc0ff2d8b"
+  },
+  "productionAuthorized": false,
+  "independentRightsAcceptance": null
+}
