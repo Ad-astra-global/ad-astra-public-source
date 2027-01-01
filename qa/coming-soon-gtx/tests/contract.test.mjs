@@ -79,3 +79,15 @@ test('save-data, hidden or insecure view never promises an unavailable motion ov
 import crypto from 'node:crypto';
 test('exact seven-scene artwork provenance and responsive allowlist',()=>{const p=JSON.parse(read('evidence/journey-artwork.json'));const map=p.market_coverage.flat();assert.equal(map.length,33);assert.equal(new Set(map).size,33);assert.equal(p.assets.length,8);assert.equal(p.all_native_uhd,false);assert.equal(p.asset_ownership_independently_verified,false);const config=JSON.parse(read('site/vercel.json'));const match=(route,method)=>config.routes.find(r=>new RegExp(r.src).test(route)&&(!r.methods||r.methods.includes(method)));for(const a of p.assets){assert.equal(a.native_width,1672);assert.equal(a.native_height,941);for(const k of ['wide','portrait']){const f=a[k],b=fs.readFileSync('site/'+f.path);assert.equal(b.length,f.bytes);assert.equal(crypto.createHash('sha256').update(b).digest('hex'),f.sha256);for(const m of ['GET','HEAD'])assert.notEqual(match('/'+f.path,m).status,404);}}assert.equal(match('/evidence/journey-artwork.json','GET').status,404);const j=read('site/coming-soon.js');assert.match(j,/if\(!connection\?\.saveData\)\{setPoster\(stillImages\[n\]\);\}else\{setPoster\(HERO\);\}/);});
 
+
+test('company-facing narrative is unboxed; technical receipts remain nonvisual',()=>{
+ const h=read('site/index.html'),css=read('site/style.css');
+ for(const scene of scenes)assert.match(scene[2],/^Ad Astra /);
+ assert.match(h,/<p class="qa" id="metrics" hidden aria-hidden="true">/);
+ assert.match(h,/<p id="status" class="sr-only" role="status" aria-live="polite">/);
+ assert.doesNotMatch(h,/Private seven-chapter Aerospace GTX qualification candidate|36 Command adapter admissions/);
+ assert.match(css,/\.transcript\{position:static;[^}]+background:none;border:0;box-shadow:none/);
+ assert.match(css,/Company-facing cinematic copy/);
+ assert.match(css,/border:0;border-bottom:1px solid currentColor;background:transparent/);
+ assert.equal(adapterAdmission('public-webgl2-journey').productionAuthorized,false);
+});

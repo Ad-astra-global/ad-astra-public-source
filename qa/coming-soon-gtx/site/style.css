@@ -56,7 +56,7 @@ progress::-webkit-progress-bar{background:transparent}progress::-webkit-progress
 details{position:relative}
 summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:.25rem;text-decoration:underline;text-decoration-color:#e7bc8099;text-underline-offset:.35rem}
 summary::-webkit-details-marker{display:none}summary:before{content:'+ ';color:var(--gold)}details[open] summary:before{content:'- '}
-.transcript{position:absolute;bottom:3rem;left:0;max-height:72vh;overflow:auto;width:min(45rem,calc(100vw - 4rem));padding:1.25rem 1.5rem 1.25rem 0;background:linear-gradient(90deg,#05080dfb 75%,#05080de5);font-size:.98rem;line-height:1.55;letter-spacing:0;z-index:4}
+.transcript{position:static;width:100%;max-width:62ch;overflow:visible;padding:1.25rem 0 0;background:none;border:0;box-shadow:none;font-size:1rem;line-height:1.65;letter-spacing:0}
 .transcript h2{font-size:clamp(1.65rem,3vw,2.4rem);font-weight:400;margin:0 0 .8rem;line-height:1.05}
 .transcript li{margin:.6rem 0}.qa{font-size:.78rem;color:#e0c7a3}.copyright{margin:0;color:#d4ccbd;white-space:nowrap;margin-left:auto}.noscript{font-size:.78rem}
 #main[data-manual=true] .poster{object-position:60% center}
@@ -76,7 +76,7 @@ summary::-webkit-details-marker{display:none}summary:before{content:'+ ';color:v
  .controls button,.chapter-controls button{font-size:.72rem}.chapter-controls{gap:0 .8rem}
  .flight-deck{font-size:.66rem;flex-wrap:wrap;gap:.4rem}
  .course{flex-basis:100%;max-width:100%}
- .transcript{width:calc(100vw - 2.2rem);max-height:65vh;padding:.85rem .85rem .85rem 0;bottom:2.7rem}
+ .transcript{max-width:100%;padding:.9rem 0 0}
  #main[data-manual=true] .poster{object-position:65% center}
  #main[data-rendering=true] .shade{background:linear-gradient(0deg,#05080de8,#05080d80 34%,transparent 80%)}
 }
@@ -92,3 +92,17 @@ summary::-webkit-details-marker{display:none}summary:before{content:'+ ';color:v
 /* Responsive source crops are original pixels; transparent gradients keep the single cinematic stage legible. */
 picture{display:contents}.market-note{display:block;margin-top:.2rem;color:#e5d9c5;font-size:.82rem}
 @media(max-width:720px) and (orientation:portrait){.poster,#main[data-manual=true] .poster{object-position:center center}.story{padding-top:clamp(2rem,14vh,8rem)}.shade{background:linear-gradient(0deg,#05080dfc 0%,#05080de7 35%,#05080d55 65%,transparent 87%),linear-gradient(180deg,#05080d99,transparent 17%)}}
+
+/* Company-facing cinematic copy: no boxed text, inset disclosure or UI diagnostics. */
+.sr-only{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+#prepare,#start,.controls:not(:has(#prepare:not([hidden]))):not(:has(#start:not([hidden]))) #explore-still{border:0;border-bottom:1px solid currentColor;background:transparent;color:var(--white);min-width:0;padding:.8rem 0;text-decoration:none;justify-content:flex-start;gap:.85rem}
+#prepare:hover,#start:hover,.controls:not(:has(#prepare:not([hidden]))):not(:has(#start:not([hidden]))) #explore-still:hover{color:var(--gold);background:transparent}
+.flight-deck{flex-wrap:wrap;align-items:flex-start}
+.flight-deck details[open]{flex:1 0 100%;order:2}
+#main:has(#transcript[open]) .poster,#main:has(#transcript[open]) #gpu-slot,#main:has(#transcript[open]) .shade{position:fixed}
+#main:has(#transcript[open]) .shade{background:linear-gradient(90deg,#05080df0 0%,#05080dbc 48%,#05080d55 100%),linear-gradient(0deg,#05080ded,transparent 85%)}
+.transcript ol{padding-left:1.3em}
+.transcript li{margin:1.25rem 0}
+.transcript strong{display:block;font-weight:700;color:var(--white);margin-bottom:.25rem}
+.market-note{color:var(--quiet)}
+@media(max-width:720px){#main:has(#transcript[open]) .shade{background:linear-gradient(0deg,#05080df8,#05080dbd 75%,#05080d90)}}

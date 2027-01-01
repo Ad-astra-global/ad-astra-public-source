@@ -1,6 +1,6 @@
 {
   "schema": "ad-astra/gtx-seven-market-journey-qa/v1",
-  "parentSourceSha": "11c1f956be65e233d0209676de77e530cfd882cd",
+  "parentSourceSha": "14d992c2df28c55fd94f5c9f508ef799b724c341",
   "sourceOnly": true,
   "publicRelease": false,
   "productionAuthorized": false,
@@ -175,18 +175,18 @@
     },
     {
       "path": "site/humanity-narrative.js",
-      "size": 2245,
-      "sha256": "fb37f8ad946f755ce9d66a83440f10fdd608293aabca2b820e992942f1c11d82"
+      "size": 1881,
+      "sha256": "935070c4553352753a79d29fd614485f2192e80e97fa5855e3d4618598504f9a"
     },
     {
       "path": "site/index.html",
-      "size": 8439,
-      "sha256": "2ca5b62bf125293a690329010c5f0adee5a5ac8dab869bf5b327868102eb0a7a"
+      "size": 7706,
+      "sha256": "3a1a4bf7764e748d2de305b144d044c98eb93fc11a46ed41db33224bea87ae96"
     },
     {
       "path": "site/style.css",
-      "size": 9286,
-      "sha256": "01dd4c39e50de61a8a75ae63e11dba237e2f776eada0003bf233dba92a499776"
+      "size": 10619,
+      "sha256": "80ca861f47c04c30bbe474ade63ad0207dcfb9e1a75b9f3848261f9b2d0243a0"
     },
     {
       "path": "site/vercel.json",
@@ -212,11 +212,17 @@
     "priorSourceTree": "7fdbf40a33f45e43893b73cedfe769106c8d4a0e",
     "physicalEvidence": "HISTORICAL_NOT_CURRENT"
   },
-  "orderedServedFilesSha256": "c1040b49e73c213d6be5596249954f4ce605be687c8f3b18512615a8cdf7666b",
+  "orderedServedFilesSha256": "5a884c14af0a094f498ab2b1005092776f0d634717ef7a4e9baf0aace94e2bdc",
   "servedFiles": 36,
-  "correction": "One staged 33-market 7-scene poster/flight; responsive WebP renditions; procedural graphics only",
-  "localFocusedTestsPassed": 17,
-  "localBrowserChecksPassed": 90,
+  "correction": "One continuous seven-chapter Ad Astra company-facing journey, unboxed text and controls, accessible flowing transcript; procedural GTX QA only",
+  "localFocusedTestsPassed": 18,
+  "localBrowserChecksPassed": 102,
   "correctedBrowserAcceptance": false,
-  "hostedAcceptance": false
+  "hostedAcceptance": false,
+  "historicalPriorIntegratedHomepage": {
+    "sourceCommit": "14d992c2df28c55fd94f5c9f508ef799b724c341",
+    "sourceTree": "2a7149735802d949cd480d7b002a411d9b6c3a81",
+    "orderedServedFilesSha256": "c1040b49e73c213d6be5596249954f4ce605be687c8f3b18512615a8cdf7666b",
+    "status": "HISTORICAL_NOT_CURRENT"
+  }
 }
