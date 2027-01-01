@@ -1,0 +1,81 @@
+{
+  "scope": "private Logan exact integrated served-file QA; not hosted or independently accepted",
+  "proposedServedFileDigest": "c1040b49e73c213d6be5596249954f4ce605be687c8f3b18512615a8cdf7666b",
+  "sourceBase": "11c1f956be65e233d0209676de77e530cfd882cd",
+  "sourceTree": "7fdbf40a33f45e43893b73cedfe769106c8d4a0e",
+  "testInputArchiveSha256": "9d3c4b31ba116925930f94c2a05d0f1a8336fe8d61b6370d0b050957132d46da",
+  "rawReceiptSha256": "116b4f33b751a6fb3cb0c6d973ffae8742b345553dcabc219349b23697aafb3b",
+  "tests": {
+    "files": 36,
+    "browser": 90,
+    "focusedSource": 17,
+    "allowlistHttp": "PASS",
+    "pythonBrowserCI": "NOT_RUN_NO_PYTHON_PLAYWRIGHT"
+  },
+  "completed": true,
+  "graphics": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "seconds": 42,
+    "frames": 2368,
+    "renderBuffer": [
+      1600,
+      900
+    ],
+    "systems": 7,
+    "lastMeasuredSubmissionRate": 56.18,
+    "displayedFps": null,
+    "proceduralNeuralLiquid": true,
+    "actualNeuralInference": false,
+    "independentAcceptance": false
+  },
+  "flightCaptures": [
+    {
+      "chapter": 1,
+      "headline": "Intelligence for humanity.",
+      "progress": 0.050990476189908526,
+      "frames": 121
+    },
+    {
+      "chapter": 2,
+      "headline": "Care. Confidence. Clarity.",
+      "progress": 0.1678285714274361,
+      "frames": 397
+    },
+    {
+      "chapter": 3,
+      "headline": "A stronger Earth.",
+      "progress": 0.33820238095124566,
+      "frames": 800
+    },
+    {
+      "chapter": 4,
+      "headline": "Build what comes next.",
+      "progress": 0.5033619047607695,
+      "frames": 1191
+    },
+    {
+      "chapter": 5,
+      "headline": "Connect our world.",
+      "progress": 0.6684619047607695,
+      "frames": 1584
+    },
+    {
+      "chapter": 6,
+      "headline": "Strengthen our shared future.",
+      "progress": 0.8379404761893409,
+      "frames": 1985
+    },
+    {
+      "chapter": 7,
+      "headline": "From Earth to the stars.",
+      "progress": 0.9881785714274361,
+      "frames": 2340
+    }
+  ],
+  "browserClosed": true,
+  "uncaughtErrors": 0,
+  "sourceOnly": true,
+  "productionAuthorized": false,
+  "hostedAcceptance": false,
+  "publicRelease": false
+}

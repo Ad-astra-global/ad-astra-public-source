@@ -1,39 +1,45 @@
-// Original Ad Astra launch-readiness narrative. Aspirational, not service availability.
+// Original aspirational narrative; all products held and no availability asserted.
 export const scenes=Object.freeze([
   [
     "TODAY / HUMANITY",
     "Intelligence for humanity.",
-    "For people. For industry. For Earth.",
-    "Ad Astra is building a unified intelligence platform to make everyday life better, help organizations solve complex problems, and open new possibilities for humanity."
+    "Make everyday life more human.",
+    "We are building an accessible companion for learning, personal decisions, creative work, business, commerce and travel. More time for what matters."
   ],
   [
-    "TODAY / DAILY LIFE",
-    "Make life more human.",
-    "More time for what matters.",
-    "Our vision is an accessible companion for learning, planning, creating and navigating daily decisions, designed around people and their choices."
+    "TODAY / LIFE & TRUST",
+    "Care. Confidence. Clarity.",
+    "Intelligence in service of people.",
+    "Our vision brings together knowledge and accountable workflows for healthcare, life sciences, health coverage, financial services, insurance and legal professionals. Human judgment stays in control."
   ],
   [
-    "BUILDING / HUMAN INTELLIGENCE",
-    "Turn knowledge into action.",
-    "Think clearly. Create confidently.",
-    "We are developing grounded reasoning, research, intelligent workspaces and permissioned agents, with privacy, accountability and human judgment at the center."
+    "BUILDING / LIVING EARTH",
+    "A stronger Earth.",
+    "Understand the systems that sustain us.",
+    "Our ambition spans clean and conventional energy, utilities and grids, storage, food systems, water and climate resilience. Help people understand complexity and make informed decisions."
   ],
   [
-    "BUILDING / A RESILIENT EARTH",
-    "Build a stronger Earth.",
-    "Intelligence where progress matters.",
-    "We aim to connect expertise across energy, infrastructure, industry and climate, helping teams understand complex systems and make better-informed decisions."
+    "BUILDING / ENGINEERING",
+    "Build what comes next.",
+    "Turn insight into human progress.",
+    "Engineering intelligence for manufacturing, materials, critical resources, construction, infrastructure and civil robotics. We are developing research, reasoning and digital-twin experiences."
   ],
   [
-    "TOMORROW / DISCOVERY",
-    "See farther. Solve together.",
-    "From the world we know to the worlds we imagine.",
-    "Our direction is scientific discovery, geospatial understanding and immersive digital worlds, supporting people as they explore and solve challenges together."
+    "BUILDING / CONNECTED WORLD",
+    "Connect our world.",
+    "From local decisions to global movement.",
+    "We envision intelligent workflows across logistics, ports, shipping, aviation, rail, transit and automotive systems. Better information, coordinated decisions and human oversight."
   ],
   [
-    "TOMORROW / EARTH TO STARS",
+    "TOMORROW / TRUSTED CIVILIZATION",
+    "Strengthen our shared future.",
+    "Knowledge, trust and resilience.",
+    "Our direction includes digital infrastructure, cybersecurity, public services and civilian resilience. Responsible intelligence, protected information and permissioned action are central."
+  ],
+  [
+    "TOMORROW / FRONTIER",
+    "From Earth to the stars.",
     "Expand human potential.",
-    "A future made possible by people.",
-    "Our ambition is a world where intelligence expands opportunity, builds resilience and unlocks new frontiers, with humanity always at its heart."
+    "Scientific discovery, Earth observation, immersive graphics and exploration are part of our vision. Intelligence should unlock new possibilities for humanity, not replace human purpose."
   ]
 ].map(Object.freeze));

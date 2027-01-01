@@ -10,7 +10,7 @@ export const TOTAL=42;const smooth=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3
 const ORDER=['cosmic-atlas','neural-field','temporal-flow','knowledge-graph','industrial-twin','data-landscape','scientific-field'];
 if(ORDER.length!==SYSTEMS.length||ORDER.some(id=>getScene(id).system!==id))throw Error('source system mismatch');
 const sv="#version 300 es\nprecision highp float;out vec2 uv;void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);uv=p;gl_Position=vec4(p*2.-1.,0.,1.);}";
-export const FLIGHT_KEYS=Object.freeze([{at:0,name:'arrival'},{at:.16,name:'cloud'},{at:.33,name:'orbit'},{at:.46,name:'planet'},{at:.67,name:'giant'},{at:.83,name:'sky'},{at:1,name:'frontier'}].map(Object.freeze));
+export const FLIGHT_KEYS=Object.freeze(['arrival','cloud','orbit','planet','giant','sky','frontier'].map((name,i)=>Object.freeze({at:i/6,name})));
 export function flightPathSample(progress){
  if(typeof progress!=='number'||!Number.isFinite(progress))throw Error('INVALID_FLIGHT_PROGRESS');
  const p=Math.min(1,Math.max(0,progress));

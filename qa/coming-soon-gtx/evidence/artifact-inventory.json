@@ -1,6 +1,6 @@
 {
-  "schema": "ad-astra/gtx-v10-1-combined-qa/v1",
-  "parentSourceSha": "1265e4af757e3bedf4c27be89e110960736d6056",
+  "schema": "ad-astra/gtx-seven-market-journey-qa/v1",
+  "parentSourceSha": "11c1f956be65e233d0209676de77e530cfd882cd",
   "sourceOnly": true,
   "publicRelease": false,
   "productionAuthorized": false,
@@ -19,44 +19,89 @@
       "sha256": "67206d7effcc45f819a80a3ab981f9cec0c7b9d12f636743cc59d2d725b391ae"
     },
     {
-      "path": "site/assets/arrival.png",
-      "size": 1740199,
-      "sha256": "c5997e1c6ae9c6ca4cc2f84d434c74e41e7096a569b1be4aa5f50458377b6d47"
+      "path": "site/assets/journey/arrival-hero-portrait.webp",
+      "size": 95798,
+      "sha256": "47bec97d6f903eae3d5a34e0b01cfd95fa987c04db7bdefebec4572b7b4566d0"
     },
     {
-      "path": "site/assets/cinematic/ai-cloud.jpg",
-      "size": 346788,
-      "sha256": "425b37ba64e0b1e5ef6bf4abfd13b715c0f2ef75b3c163f8f8051d102fd41159"
+      "path": "site/assets/journey/arrival-hero-wide.webp",
+      "size": 197992,
+      "sha256": "77c293f376eee85271e239a2de4834371e4c067f3bc8fe5f620056f280d0204d"
     },
     {
-      "path": "site/assets/cinematic/ai-frontier.jpg",
-      "size": 330426,
-      "sha256": "441e67430cb7eebbb58105dbb9036981e22281053cde4d530a11b318d2b3cd31"
+      "path": "site/assets/journey/scene-1-portrait.webp",
+      "size": 127368,
+      "sha256": "e647b6b5e86dbf25c4b288c815fdc2b85c37e861023e6291255066c5c2169b1c"
     },
     {
-      "path": "site/assets/cinematic/ai-giant.jpg",
-      "size": 633986,
-      "sha256": "f13d898c1e1f031e092d1481a9c36c4ba8224c47b88606818fad9e810183a736"
+      "path": "site/assets/journey/scene-1-wide.webp",
+      "size": 338334,
+      "sha256": "5ebd994e65974d9addfaae043e884a66fec076fbbdf01eec9462cdb859cc7fb1"
     },
     {
-      "path": "site/assets/cinematic/ai-orbit.jpg",
-      "size": 382918,
-      "sha256": "26894d53435cadb96154980d7c11c1cf7c744a32ff275f3dec80fe2927216a74"
+      "path": "site/assets/journey/scene-2-portrait.webp",
+      "size": 73912,
+      "sha256": "f98de1e9420c626a5ce9ff5b9d461a81567387d2cd246e52e5bc5f4b2180f773"
     },
     {
-      "path": "site/assets/cinematic/ai-planet.jpg",
-      "size": 744726,
-      "sha256": "3aad2e3ef9d509abc1d24c6e68c4be43dfcf3f328f633e6cc682968284a9fe98"
+      "path": "site/assets/journey/scene-2-wide.webp",
+      "size": 238448,
+      "sha256": "df2c4e53864963362f07e08547f782db0233b08a374aa0ca9bbaf3ea06acbbdb"
     },
     {
-      "path": "site/assets/cinematic/ai-sky.jpg",
-      "size": 357645,
-      "sha256": "ffe65b4ea00a592dfdc90d23056aff763de0f0f2231d9380ccdfae51f16d9ed1"
+      "path": "site/assets/journey/scene-3-portrait.webp",
+      "size": 135124,
+      "sha256": "e0f20f71e129d50dce80693b21b23fd3fd0c1f6da023bca7b564d56a526705c2"
+    },
+    {
+      "path": "site/assets/journey/scene-3-wide.webp",
+      "size": 326412,
+      "sha256": "42f9d43e184585f130aa95562e2ea0c5d80d10e8e1531e6c4b001a191876634e"
+    },
+    {
+      "path": "site/assets/journey/scene-4-portrait.webp",
+      "size": 91120,
+      "sha256": "6ffc67ac5daf498f147954d721202585ecb72c586cd99868b8e3363a6a474c80"
+    },
+    {
+      "path": "site/assets/journey/scene-4-wide.webp",
+      "size": 280666,
+      "sha256": "fcdd566b0fc2a0f43ae66055f29abb3e515a2c74953c28720f3d507e9410795b"
+    },
+    {
+      "path": "site/assets/journey/scene-5-portrait.webp",
+      "size": 118948,
+      "sha256": "83ff07b42b5bf9337755080e30c517a8ab796883a430c3e704bd243cde59a42b"
+    },
+    {
+      "path": "site/assets/journey/scene-5-wide.webp",
+      "size": 283444,
+      "sha256": "2e0f4ff1027b461eb8fc3113758646dbf805368c2e9d712ebe104a7e91168e38"
+    },
+    {
+      "path": "site/assets/journey/scene-6-portrait.webp",
+      "size": 97858,
+      "sha256": "eccd67494fd698d787bc25892a8d8d5d5a6623502052c5a9c1100ae7f4f82da9"
+    },
+    {
+      "path": "site/assets/journey/scene-6-wide.webp",
+      "size": 252632,
+      "sha256": "23db0226c0cb2de6c7b736eacd82ab316c0567c08ed8023197d4db3e87c8c77a"
+    },
+    {
+      "path": "site/assets/journey/scene-7-portrait.webp",
+      "size": 77106,
+      "sha256": "ca952dc88f660d22d9914949c1919a9bd40d2696d55520c7071a2fdfea92c38c"
+    },
+    {
+      "path": "site/assets/journey/scene-7-wide.webp",
+      "size": 169734,
+      "sha256": "b246b0cc204ed25ab2d943cd2fb266868f8e6d7d90558e3bbda5aa1005ee8fa8"
     },
     {
       "path": "site/coming-soon.js",
-      "size": 6098,
-      "sha256": "1f23359c7b2e767100afdf44729ca99b6f52b3e5e1931b2903dbda91f319bfeb"
+      "size": 8709,
+      "sha256": "f4d85956f9991a0d26200e3e786565c3141da51aa88e78443d2d4a4d49a4f810"
     },
     {
       "path": "site/fonts/BarlowCondensed_700Bold.ttf",
@@ -105,8 +150,8 @@
     },
     {
       "path": "site/graphics/one-flight.js",
-      "size": 17367,
-      "sha256": "978f928f9c351c975b09fd348b5a27dd7d79ca35c50f00f2cfbfe4ffaa05a34b"
+      "size": 17298,
+      "sha256": "2efad6a0d7450d1c338a4717b16067ed6a470353f643068bf7f27570031f2329"
     },
     {
       "path": "site/graphics/realism-geometry.js",
@@ -130,23 +175,23 @@
     },
     {
       "path": "site/humanity-narrative.js",
-      "size": 1811,
-      "sha256": "1b7e622688ebc951275d3d02a353c6d00fe56e07aede18b54746e13dd7c2db76"
+      "size": 2245,
+      "sha256": "fb37f8ad946f755ce9d66a83440f10fdd608293aabca2b820e992942f1c11d82"
     },
     {
       "path": "site/index.html",
-      "size": 5683,
-      "sha256": "8b5bd66b4b2393b46d43cca544578af59f12821c70bc986778940e09fb151b24"
+      "size": 8439,
+      "sha256": "2ca5b62bf125293a690329010c5f0adee5a5ac8dab869bf5b327868102eb0a7a"
     },
     {
       "path": "site/style.css",
-      "size": 15351,
-      "sha256": "0b6f47c6f64048e2b4126c7db2bc6a38777ef7be5aa4e81b403252152f17211b"
+      "size": 9286,
+      "sha256": "01dd4c39e50de61a8a75ae63e11dba237e2f776eada0003bf233dba92a499776"
     },
     {
       "path": "site/vercel.json",
-      "size": 1826,
-      "sha256": "b573be6c99a083031d8bdfca3e2873d2e414fc4e5a4e23d90aa4912043d9a175"
+      "size": 1806,
+      "sha256": "93e8cc26ca0ffe4a86734634850ee6e7611f3640c4fc37fa34497b7c9d01d990"
     }
   ],
   "historicalV10": {
@@ -154,10 +199,24 @@
     "manifestSha256": "2a47ff24dfaa5e6a7b70e4d29a342705a16f92571383fe24fd3d9717ba43660f",
     "physicalEvidence": "HISTORICAL_NOT_CORRECTED_ARTIFACT"
   },
-  "orderedServedFilesSha256": "1029641aa7be15a4e4f4b52b0dd92a13165275ca17814ccceee52c6fda5ec9e6",
-  "servedFiles": 27,
-  "correction": "Save-data and hidden/insecure view guidance matches available controls; no motion bypass.",
-  "localFocusedTestsPassed": 16,
+  "historicalV10_1": {
+    "schema": "ad-astra/gtx-v10-1-combined-qa/v1",
+    "orderedServedFilesSha256": "1029641aa7be15a4e4f4b52b0dd92a13165275ca17814ccceee52c6fda5ec9e6",
+    "servedFiles": 27,
+    "historicalV10": {
+      "archiveSha256": "da54e82ccd6edf99a76113fb0f77f794cdb0686398ab52e6ac6d0fc28e522f2e",
+      "manifestSha256": "2a47ff24dfaa5e6a7b70e4d29a342705a16f92571383fe24fd3d9717ba43660f",
+      "physicalEvidence": "HISTORICAL_NOT_CORRECTED_ARTIFACT"
+    },
+    "priorSourceCommit": "11c1f956be65e233d0209676de77e530cfd882cd",
+    "priorSourceTree": "7fdbf40a33f45e43893b73cedfe769106c8d4a0e",
+    "physicalEvidence": "HISTORICAL_NOT_CURRENT"
+  },
+  "orderedServedFilesSha256": "c1040b49e73c213d6be5596249954f4ce605be687c8f3b18512615a8cdf7666b",
+  "servedFiles": 36,
+  "correction": "One staged 33-market 7-scene poster/flight; responsive WebP renditions; procedural graphics only",
+  "localFocusedTestsPassed": 17,
+  "localBrowserChecksPassed": 90,
   "correctedBrowserAcceptance": false,
   "hostedAcceptance": false
 }
