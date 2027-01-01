@@ -1,0 +1,70 @@
+{
+  "scope": "PRIVATE LOCAL QA; exact source candidate only",
+  "historicalRecords": [
+    "source-inventory.json",
+    "cinematic-forward.json"
+  ],
+  "archiveSha256": "da54e82ccd6edf99a76113fb0f77f794cdb0686398ab52e6ac6d0fc28e522f2e",
+  "manifestSha256": "2a47ff24dfaa5e6a7b70e4d29a342705a16f92571383fe24fd3d9717ba43660f",
+  "originEvidence": {
+    "repo": "Ad-astra-global/ad-astra-origin",
+    "commit": "0d2baec9f75e91e58a1abb5ae8680af534350fa3",
+    "rawCinematic": "docs/evidence/coming-soon-v10-logan-qa-20261231.json",
+    "blob": "18193c465211731b6bda92a47af9c8068292ecf4",
+    "sha256": "6557045936ad1e3ba94953bee39be8f4643d2b80311d6c8609d80e5cfac5711e",
+    "manifest": "docs/evidence/coming-soon-v10-manifest-20261231.json",
+    "manifestBlob": "77ac3d4fd4db36eaddd6f32400fd79af37bee6b4"
+  },
+  "hero": {
+    "path": "site/assets/arrival.png",
+    "nativeDimensions": [
+      1672,
+      941
+    ],
+    "sha256": "c5997e1c6ae9c6ca4cc2f84d434c74e41e7096a569b1be4aa5f50458377b6d47",
+    "rightsAccepted": false,
+    "classification": "original generated concept artwork; not observational photography or native 4K"
+  },
+  "runtime": {
+    "sourceChecks": 15,
+    "routeChecks": 99,
+    "browserChecks": 21,
+    "manifestFiles": 27,
+    "webgl2": "Logan RTX5070 private loopback",
+    "systems": 7,
+    "seconds": 42,
+    "frameSubmissions": 2380,
+    "renderBuffer": [
+      3840,
+      2160
+    ],
+    "fullResolutionSamples": 22,
+    "submissionCadence": [
+      56.35,
+      56.9
+    ],
+    "displayedFps": null,
+    "physicalMobile": false,
+    "hostedAcceptance": false
+  },
+  "separateSolver": {
+    "status": "PARTIAL_CORRECTNESS_PASS_TIMING_UNVERIFIED",
+    "source": "Origin separate private QA",
+    "integratedIntoV10": false
+  },
+  "admission": {
+    "providerPromotionEnforced": false,
+    "creativeAcceptance": false,
+    "assetRightsAccepted": false,
+    "independentAcceptance": false,
+    "publicRelease": false,
+    "productionAuthorized": false,
+    "counts": {
+      "effects": 0,
+      "command": 0,
+      "graphics": 0,
+      "foundation": 0,
+      "production": 0
+    }
+  }
+}
