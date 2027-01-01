@@ -1,0 +1,28 @@
+{
+  "schema": "ad-astra/gtx-runtime-enforcement/v1",
+  "policyId": "AA-GTX-RUNTIME-ENFORCEMENT-v1",
+  "profileAuthorityBlob": "f1242f99545896a5d5e04544aeebf52a70151a34",
+  "projectionSha256": "a6bb74dcf4ce979662917ef442ecf1c22ef0cc2d250433e837a09755377d0c90",
+  "sourceBases": {
+    "public": "6d271aaeadd12f3d19c4024851e2a3afd76f4097",
+    "internal": "e13e6a52bde371ed2b7e21324db6729465082ef8",
+    "origin": "efe1d3372bc6918e017afa3f078cefc388302e25"
+  },
+  "thresholdMeaning": "browser-submission guard only; actual displayed FPS and hardware VRAM require separate witnessed measurement",
+  "productionAdmission": false,
+  "providerDispatch": false,
+  "publicRelease": false,
+  "independentReceipt": null,
+  "graphicsFoundationAccepted": 0,
+  "adapterRegistryAccepted": 0,
+  "authority": {
+    "publicRepository": "Ad-astra-global/ad-astra-public-source",
+    "internalRepository": "Ad-astra-global/ad-astra-internal-source",
+    "originRepository": "Ad-astra-global/ad-astra-origin",
+    "legacyCrcScope": "governance-only; historical references deny operating admission",
+    "admittedGraphicsDataAuthority": null,
+    "nativeWorkerAdmission": false,
+    "independentProductionReceipt": null
+  },
+  "timingEvidence": "deterministic synthetic callback timestamp fixture; hardware display interval and VRR require separate receipts"
+}

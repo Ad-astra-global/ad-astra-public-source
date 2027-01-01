@@ -1,0 +1,10 @@
+# Ad Astra — seven-chapter integrated Earth-to-stars homepage (private source QA)
+
+Proposed forward revision from Public #104 at 11c1f956be65e233d0209676de77e530cfd882cd. One uninterrupted full-bleed stage, seven chapters mapped to all 33 planned market keys, and a separate orbital poster. All imagery is AI-generated concept artwork at native 1672×941; wide/portrait WebP renditions are not native UHD. Seven scene textures are requested only after explicit prepare; motion-free navigation loads chosen images, with data saver retaining the initial hero. The existing trusted-hardware, procedural neural/liquid WebGL2 compositor is preserved; 36 conceptual channels are not adapter executions. Historical V10 receipts and artwork are retained as history in the previous commit and named evidence records, not inherited acceptance.
+
+Ad Astra services remain unavailable; no public, provider, billing or independent acceptance. The local Logan receipt covers an RTX 5070 42-second 1600×900 submitted-buffer run, 2,368 frames, seven systems; no physical displayed FPS. Fresh source review, protected hosted artifact parity, creative/rights, independent physical/device and GTX qualification, rollback and F60/F70/F80/F90 remain required. Current exact served inventory: evidence/artifact-inventory.json; original and derivative artwork hashes/crosswalk: evidence/journey-artwork.json.
+
+
+## Forward liquid-field QA
+
+The one existing WebGL2 journey adds a bounded double-buffered GPU dye-advection pass. The previous-frame texture evolves through a time-dependent creative flow and is sampled into the existing scene, rather than a separate panel or claiming a neural model. Logan headless runs passed 140/140 responsive/device-emulation and 49/49 UHD checks, with 2,364 UHD submissions and nine nonzero evolving GPU framebuffer readbacks; physical displayed FPS and independent production admission remain unverified. The previous source and protected hosted artifact remain historical and unchanged. See evidence/liquid-forward-qualification.json and the updated exact inventory. The 36 creative channels are not a 36-adapter production registry.

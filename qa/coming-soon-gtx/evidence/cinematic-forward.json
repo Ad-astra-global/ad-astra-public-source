@@ -1,0 +1,68 @@
+{
+  "scope": "private loopback hardware QA only",
+  "archiveSha256": "159918f69b76392f7292033d951b4c6c85fe8ae8cd6d57d309a79328f86565e4",
+  "deviceClass": "RTX 5070",
+  "driver": "610.88",
+  "testOnlyReducedMotionFixture": true,
+  "actualReducedMotionDenied": true,
+  "renderBuffer": "3840x2160",
+  "fullResolutionSamples": 22,
+  "frameSubmissions": 2519,
+  "submissionRateRange": [
+    59.45,
+    59.95
+  ],
+  "displayedFps": null,
+  "sevenSystems": true,
+  "allChecksPassed": 42,
+  "localOnly": true,
+  "productionAdmission": false,
+  "creativeAcceptance": false,
+  "independentHostedAcceptance": false,
+  "assetRightsAccepted": false,
+  "priorRejectedDeployment": "dpl_89mvBh53xSoYVKs2aA1EZpNX2zRJ",
+  "sourceAssets": [
+    {
+      "asset": "ground",
+      "originalSha256": "bfa4dca0e6f2a987a392984c5fcc47bc4f72de2da5fe18d00c6096e9f66ceb3c",
+      "nativeDimensions": [
+        1774,
+        887
+      ],
+      "generation": "OpenAI built-in image generation; AI conceptual, rights review pending",
+      "derivedAsset": "assets/cinematic/ai-ground.jpg"
+    },
+    {
+      "asset": "cloud",
+      "originalSha256": "8fa820143c25523ab790938f3db0b39572c86e8558573b9c1a03e01550d6675b",
+      "nativeDimensions": [
+        1774,
+        887
+      ],
+      "generation": "OpenAI built-in image generation; AI conceptual, rights review pending",
+      "derivedAsset": "assets/cinematic/ai-cloud.jpg"
+    },
+    {
+      "asset": "frontier",
+      "originalSha256": "8bf5d61922af22e2eef324317e9fe0bb60f42ac42c8dbd7241cbab84f612a8cf",
+      "nativeDimensions": [
+        1774,
+        887
+      ],
+      "generation": "OpenAI built-in image generation; AI conceptual, rights review pending",
+      "derivedAsset": "assets/cinematic/ai-frontier.jpg"
+    },
+    {
+      "asset": "orbit",
+      "originalSha256": "f2f82fa85ffab18249f7df173dd0779b93558cff10c53bcd419a308a1828d8aa",
+      "nativeDimensions": [
+        1774,
+        887
+      ],
+      "generation": "OpenAI built-in image generation; AI conceptual, rights review pending",
+      "derivedAsset": "assets/cinematic/ai-orbit.jpg"
+    }
+  ],
+  "sourceNativeResolution": "1774x887, not native 4K imagery",
+  "previousEvidence": "source-inventory.json historical only; preserve prior commit."
+}

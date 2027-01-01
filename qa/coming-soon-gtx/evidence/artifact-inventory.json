@@ -1,0 +1,237 @@
+{
+  "schema": "ad-astra/gtx-seven-market-journey-qa/v1",
+  "parentSourceSha": "2c2f3f2dceb3bd798df0f1e37e9930aeeae0f5d3",
+  "sourceOnly": true,
+  "publicRelease": false,
+  "productionAuthorized": false,
+  "independentAcceptance": false,
+  "creativeAcceptance": false,
+  "independentRightsAcceptance": null,
+  "displayedFps": null,
+  "graphicsFoundationAccepted": 0,
+  "graphicsAdaptersAdmitted": 0,
+  "commandAdaptersAdmitted": 0,
+  "visualEffectsAccepted": 0,
+  "files": [
+    {
+      "path": "site/404.html",
+      "size": 438,
+      "sha256": "67206d7effcc45f819a80a3ab981f9cec0c7b9d12f636743cc59d2d725b391ae"
+    },
+    {
+      "path": "site/assets/journey/arrival-hero-portrait.webp",
+      "size": 95798,
+      "sha256": "47bec97d6f903eae3d5a34e0b01cfd95fa987c04db7bdefebec4572b7b4566d0"
+    },
+    {
+      "path": "site/assets/journey/arrival-hero-wide.webp",
+      "size": 197992,
+      "sha256": "77c293f376eee85271e239a2de4834371e4c067f3bc8fe5f620056f280d0204d"
+    },
+    {
+      "path": "site/assets/journey/scene-1-portrait.webp",
+      "size": 127368,
+      "sha256": "e647b6b5e86dbf25c4b288c815fdc2b85c37e861023e6291255066c5c2169b1c"
+    },
+    {
+      "path": "site/assets/journey/scene-1-wide.webp",
+      "size": 338334,
+      "sha256": "5ebd994e65974d9addfaae043e884a66fec076fbbdf01eec9462cdb859cc7fb1"
+    },
+    {
+      "path": "site/assets/journey/scene-2-portrait.webp",
+      "size": 73912,
+      "sha256": "f98de1e9420c626a5ce9ff5b9d461a81567387d2cd246e52e5bc5f4b2180f773"
+    },
+    {
+      "path": "site/assets/journey/scene-2-wide.webp",
+      "size": 238448,
+      "sha256": "df2c4e53864963362f07e08547f782db0233b08a374aa0ca9bbaf3ea06acbbdb"
+    },
+    {
+      "path": "site/assets/journey/scene-3-portrait.webp",
+      "size": 135124,
+      "sha256": "e0f20f71e129d50dce80693b21b23fd3fd0c1f6da023bca7b564d56a526705c2"
+    },
+    {
+      "path": "site/assets/journey/scene-3-wide.webp",
+      "size": 326412,
+      "sha256": "42f9d43e184585f130aa95562e2ea0c5d80d10e8e1531e6c4b001a191876634e"
+    },
+    {
+      "path": "site/assets/journey/scene-4-portrait.webp",
+      "size": 91120,
+      "sha256": "6ffc67ac5daf498f147954d721202585ecb72c586cd99868b8e3363a6a474c80"
+    },
+    {
+      "path": "site/assets/journey/scene-4-wide.webp",
+      "size": 280666,
+      "sha256": "fcdd566b0fc2a0f43ae66055f29abb3e515a2c74953c28720f3d507e9410795b"
+    },
+    {
+      "path": "site/assets/journey/scene-5-portrait.webp",
+      "size": 118948,
+      "sha256": "83ff07b42b5bf9337755080e30c517a8ab796883a430c3e704bd243cde59a42b"
+    },
+    {
+      "path": "site/assets/journey/scene-5-wide.webp",
+      "size": 283444,
+      "sha256": "2e0f4ff1027b461eb8fc3113758646dbf805368c2e9d712ebe104a7e91168e38"
+    },
+    {
+      "path": "site/assets/journey/scene-6-portrait.webp",
+      "size": 97858,
+      "sha256": "eccd67494fd698d787bc25892a8d8d5d5a6623502052c5a9c1100ae7f4f82da9"
+    },
+    {
+      "path": "site/assets/journey/scene-6-wide.webp",
+      "size": 252632,
+      "sha256": "23db0226c0cb2de6c7b736eacd82ab316c0567c08ed8023197d4db3e87c8c77a"
+    },
+    {
+      "path": "site/assets/journey/scene-7-portrait.webp",
+      "size": 77106,
+      "sha256": "ca952dc88f660d22d9914949c1919a9bd40d2696d55520c7071a2fdfea92c38c"
+    },
+    {
+      "path": "site/assets/journey/scene-7-wide.webp",
+      "size": 169734,
+      "sha256": "b246b0cc204ed25ab2d943cd2fb266868f8e6d7d90558e3bbda5aa1005ee8fa8"
+    },
+    {
+      "path": "site/coming-soon.js",
+      "size": 8709,
+      "sha256": "f4d85956f9991a0d26200e3e786565c3141da51aa88e78443d2d4a4d49a4f810"
+    },
+    {
+      "path": "site/fonts/BarlowCondensed_700Bold.ttf",
+      "size": 104316,
+      "sha256": "53550669f93c07de6221e051905462f862066459eb50148268b5628104a58a30"
+    },
+    {
+      "path": "site/fonts/SpaceGrotesk_400Regular.ttf",
+      "size": 86588,
+      "sha256": "637578d47b0e70e02b3eb5056847dd9add17bd683234d28f5d11a6cf66ff2725"
+    },
+    {
+      "path": "site/fonts/SpaceGrotesk_700Bold.ttf",
+      "size": 86516,
+      "sha256": "8fb63865c6afd083723dc1775548306b7751f20397bebcb79646032c598c81b9"
+    },
+    {
+      "path": "site/fonts/barlow-condensed-OFL.txt",
+      "size": 4377,
+      "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+    },
+    {
+      "path": "site/fonts/space-grotesk-OFL.txt",
+      "size": 4402,
+      "sha256": "c6dec685825f73b18c20926fddc65e8315642e12986f15db0699170940a09efc"
+    },
+    {
+      "path": "site/graphics/adapters/webgl2-scene-renderer.js",
+      "size": 6846,
+      "sha256": "2f283942e8c0c59734a14f2c7ebaef380c69d8e2581715526d41e54699611708"
+    },
+    {
+      "path": "site/graphics/cinematic-compositor.js",
+      "size": 7620,
+      "sha256": "a2b1365350ee6ec9139e36c3316ef45a6fa2fc6c8de117c062b33fa5961a74ed"
+    },
+    {
+      "path": "site/graphics/gtx-runtime-contract.js",
+      "size": 3989,
+      "sha256": "a6bb74dcf4ce979662917ef442ecf1c22ef0cc2d250433e837a09755377d0c90"
+    },
+    {
+      "path": "site/graphics/hardware-gate.js",
+      "size": 2572,
+      "sha256": "8d10de27cd22f4c708483864ffbb7ce306f308b70d2f20eaccecac4cf8324818"
+    },
+    {
+      "path": "site/graphics/one-flight.js",
+      "size": 21003,
+      "sha256": "a712c050fae30c865979910d6d579ef45dc726c71225306c83898ac947ceb967"
+    },
+    {
+      "path": "site/graphics/realism-geometry.js",
+      "size": 6259,
+      "sha256": "d6e2dce08320aa9c7bc7b0aee8155f5ad3675a702f2c99740fe070898ab633da"
+    },
+    {
+      "path": "site/graphics/realism-shaders.js",
+      "size": 8073,
+      "sha256": "791d5f5cd15e14708ce32dbeb1d11e50395dfdfc3f856650f3377aec19df8fb7"
+    },
+    {
+      "path": "site/graphics/scene-atlas.js",
+      "size": 16816,
+      "sha256": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad"
+    },
+    {
+      "path": "site/graphics/universal-field.js",
+      "size": 2086,
+      "sha256": "ce1b45bdf6e92b0f9257190e998ae44621eeadac80397eb58e7af6338911171a"
+    },
+    {
+      "path": "site/humanity-narrative.js",
+      "size": 1881,
+      "sha256": "935070c4553352753a79d29fd614485f2192e80e97fa5855e3d4618598504f9a"
+    },
+    {
+      "path": "site/index.html",
+      "size": 7706,
+      "sha256": "3a1a4bf7764e748d2de305b144d044c98eb93fc11a46ed41db33224bea87ae96"
+    },
+    {
+      "path": "site/style.css",
+      "size": 10619,
+      "sha256": "80ca861f47c04c30bbe474ade63ad0207dcfb9e1a75b9f3848261f9b2d0243a0"
+    },
+    {
+      "path": "site/vercel.json",
+      "size": 1806,
+      "sha256": "93e8cc26ca0ffe4a86734634850ee6e7611f3640c4fc37fa34497b7c9d01d990"
+    }
+  ],
+  "historicalV10": {
+    "archiveSha256": "da54e82ccd6edf99a76113fb0f77f794cdb0686398ab52e6ac6d0fc28e522f2e",
+    "manifestSha256": "2a47ff24dfaa5e6a7b70e4d29a342705a16f92571383fe24fd3d9717ba43660f",
+    "physicalEvidence": "HISTORICAL_NOT_CORRECTED_ARTIFACT"
+  },
+  "historicalV10_1": {
+    "schema": "ad-astra/gtx-v10-1-combined-qa/v1",
+    "orderedServedFilesSha256": "1029641aa7be15a4e4f4b52b0dd92a13165275ca17814ccceee52c6fda5ec9e6",
+    "servedFiles": 27,
+    "historicalV10": {
+      "archiveSha256": "da54e82ccd6edf99a76113fb0f77f794cdb0686398ab52e6ac6d0fc28e522f2e",
+      "manifestSha256": "2a47ff24dfaa5e6a7b70e4d29a342705a16f92571383fe24fd3d9717ba43660f",
+      "physicalEvidence": "HISTORICAL_NOT_CORRECTED_ARTIFACT"
+    },
+    "priorSourceCommit": "11c1f956be65e233d0209676de77e530cfd882cd",
+    "priorSourceTree": "7fdbf40a33f45e43893b73cedfe769106c8d4a0e",
+    "physicalEvidence": "HISTORICAL_NOT_CURRENT"
+  },
+  "orderedServedFilesSha256": "90835cdcea70a503e0a4348d49a281b7292c8e1d7a891fbf4b0fbe881c498c58",
+  "servedFiles": 36,
+  "correction": "One continuous seven-chapter company-facing journey, same source assets, additional bounded GPU dye-advection feedback pass; private QA only",
+  "localFocusedTestsPassed": 19,
+  "localBrowserChecksPassed": 104,
+  "correctedBrowserAcceptance": false,
+  "hostedAcceptance": false,
+  "historicalPriorIntegratedHomepage": {
+    "sourceCommit": "14d992c2df28c55fd94f5c9f508ef799b724c341",
+    "sourceTree": "2a7149735802d949cd480d7b002a411d9b6c3a81",
+    "orderedServedFilesSha256": "c1040b49e73c213d6be5596249954f4ce605be687c8f3b18512615a8cdf7666b",
+    "status": "HISTORICAL_NOT_CURRENT"
+  },
+  "liquidForward": {
+    "baseSourceSha": "2c2f3f2dceb3bd798df0f1e37e9930aeeae0f5d3",
+    "baseTree": "d8556046839d8bed4dfb041a86122bbec609a725",
+    "previousDigest": "5a884c14af0a094f498ab2b1005092776f0d634717ef7a4e9baf0aace94e2bdc",
+    "previousHostedDeployment": "dpl_3CHT5d5jLQwN6kqxnDh6p3vq4wjY",
+    "previousHostedEvidenceDoesNotTransfer": true,
+    "localUhdChecksPassed": 13,
+    "qualification": "evidence/liquid-forward-qualification.json"
+  }
+}

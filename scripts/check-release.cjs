@@ -8,17 +8,8 @@ assert.equal(catalog.MARKET_PROFILES.length,24);
 assert.equal(new Set(catalog.MARKET_PROFILES.map(profile=>profile.id)).size,catalog.MARKET_PROFILES.length);
 for(const profile of catalog.MARKET_PROFILES){assert.ok(/^Astra /.test(profile.name),`Market profile name missing Astra prefix: ${profile.id}`);}
 function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.join(dir,e.name)]);}
-const deploymentTarget = {
-  project: 'prj_FX8QO3TIqUNAfFR4enz0bALmjeg1',
-  organization: 'team_IfWG0oxCyAGP7Cg86T6aWFqX',
-};
-const projectId = process.env.VERCEL_PROJECT_ID;
-const organizationId = process.env.VERCEL_ORG_ID;
-const hostedBuild = process.env.VERCEL === '1' || Boolean(process.env.VERCEL_ENV || process.env.VERCEL_DEPLOYMENT_ID);
-if (hostedBuild || projectId !== undefined || organizationId !== undefined) {
-  assert.equal(projectId, deploymentTarget.project, 'Unexpected or missing Ad Astra Vercel project');
-  assert.equal(organizationId, deploymentTarget.organization, 'Unexpected or missing Ad Astra Vercel organization');
-}
+const {classifyDeployment,assertVisualQaShell}=require('../lib/visual-qa-deployment-boundary.cjs');
+const deploymentMode=classifyDeployment();
 const files=walk(path.join(root,'public'));
 for(const f of files){
  const rel=path.relative(path.join(root,'public'),f).replaceAll('\\','/');
@@ -34,9 +25,10 @@ for(const f of files){
 }
 const film=fs.readFileSync(path.join(root,'public/film/index.html'),'utf8');assert.ok(!/<video|<audio|<iframe/i.test(film));
 const homepage=fs.readFileSync(path.join(root,'public/index.html'),'utf8');
-assert.ok(homepage.includes('ad-astra-runway-orbital-motion.vtt')&&homepage.includes('ad-astra-horizon-motion.vtt'),'Public motion previews missing caption tracks');
-assert.equal((homepage.match(/class="video-transcript"/g)||[]).length,2,'Public motion previews missing text transcripts');
-for(const caption of ['ad-astra-runway-orbital-motion.vtt','ad-astra-horizon-motion.vtt']){const captionPath=path.join(root,'public/assets',caption);assert.ok(fs.existsSync(captionPath),`Missing caption track: ${caption}`);assert.ok(fs.readFileSync(captionPath,'utf8').startsWith('WEBVTT'),`Invalid caption track: ${caption}`);}
+assert.match(homepage,/<track kind="captions"[^>]*src="\/journey\/assets\/film\.vtt"/,'Unified film captions required');
+assert.equal((homepage.match(/class="transcript video-transcript"/g)||[]).length,1,'Unified film transcript required');
+assert.match(homepage,/id="gpu-slot"/);assert.doesNotMatch(homepage,/data-aa-cgi|<section\b|<iframe\b/);assert.equal(homepage,fs.readFileSync(path.join(root,'public/journey/index.html'),'utf8'));
+assert.ok(fs.readFileSync(path.join(root,'public/journey/assets/film.vtt'),'utf8').startsWith('WEBVTT'));
 const evidence=JSON.parse(fs.readFileSync(path.join(root,'public/route-release-evidence.json'),'utf8'));
 const sitemap=fs.readFileSync(path.join(root,'public/sitemap.xml'),'utf8');
 const sitemapRoutes=[...sitemap.matchAll(/<loc>\s*([^<]+)\s*<\/loc>/gi)].map(match=>match[1].trim());
@@ -45,6 +37,7 @@ assert.equal(JSON.parse(fs.readFileSync(path.join(root,'vercel.json'))).git.depl
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'public/release-manifest.json')));
 const experience=JSON.parse(fs.readFileSync(path.join(root,'public/experience-manifest.json')));
 assert.equal(manifest.publicLaunchEnabled,false);assert.equal(manifest.engineAvailable,false);
+assertVisualQaShell(deploymentMode,manifest,evidence,homepage);
 assert.equal(manifest.customerPortal,'authenticated-preview');
 assert.equal(manifest.customerAiModel,'astra-lumen');
 assert.equal(manifest.connectedPublicModelCount,1);
@@ -52,7 +45,7 @@ assert.equal(manifest.publicModelName,'Astra Polaris');
 assert.equal(manifest.marketProfileArchitecture,'one-connected-model-with-sector-profiles');
 assert.equal(manifest.marketProfileCount,catalog.MARKET_PROFILES.length);
 assert.deepEqual(manifest.customerModes,['ask','research','create','learn','explore']);
-assert.deepEqual(experience.visualArchitecture.sceneOrder,['arrival','vision','approach','experiences','horizon','company','signature']);
+assert.deepEqual(experience.visualArchitecture.sceneOrder,['earth','ascent','atmosphere','orbit','beyond','stars']);
 assert.deepEqual(experience.seo.indexableRoutes,evidence.approvedRoutes);
 assert.equal(experience.visualArchitecture.threeD.privatePreviewOnly,true);
 assert.equal(experience.growthAutomation.externalCrmWrites,false);

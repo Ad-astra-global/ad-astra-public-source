@@ -1,0 +1,55 @@
+{
+  "scope": "Private Logan exact forward source QA; not hosted or independently accepted",
+  "proposedServedFileDigest": "5a884c14af0a094f498ab2b1005092776f0d634717ef7a4e9baf0aace94e2bdc",
+  "sourceBase": "14d992c2df28c55fd94f5c9f508ef799b724c341",
+  "sourceTree": "2a7149735802d949cd480d7b002a411d9b6c3a81",
+  "baseArchiveSha256": "85ae370c52f24d19310f8dc2155da4453ead4a17a04a0a454bb277ffadbd2871",
+  "rawReceiptSha256": "4a6f6af53f97512542f6bd497bcf9b9ee86ca0e830afbb2e5921fbb8c21517f2",
+  "tests": {
+    "files": 36,
+    "browser": 102,
+    "focusedSource": 18
+  },
+  "completed": true,
+  "graphics": {
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "seconds": 42,
+    "frames": 2375,
+    "renderBuffer": [
+      1600,
+      900
+    ],
+    "systems": 7,
+    "lastMeasuredSubmissionRate": 56.56,
+    "displayedFps": null,
+    "proceduralNeuralLiquid": true,
+    "actualNeuralInference": false,
+    "independentAcceptance": false
+  },
+  "initialTransfers": [
+    {
+      "device": "desktop",
+      "transferredBytes": 198292,
+      "encodedImageBytes": 197992,
+      "zeroByteRequestCount": 0
+    },
+    {
+      "device": "mobile",
+      "transferredBytes": 96098,
+      "encodedImageBytes": 95798,
+      "zeroByteRequestCount": 1
+    },
+    {
+      "device": "small-mobile",
+      "transferredBytes": 96098,
+      "encodedImageBytes": 95798,
+      "zeroByteRequestCount": 0
+    }
+  ],
+  "browserClosed": true,
+  "uncaughtErrors": 0,
+  "sourceOnly": true,
+  "productionAuthorized": false,
+  "hostedAcceptance": false,
+  "publicRelease": false
+}

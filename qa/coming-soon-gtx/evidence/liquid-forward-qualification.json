@@ -1,0 +1,168 @@
+{
+  "scope": "Private Logan headless GPU QA only; derived source candidate, not deployed nor independently accepted",
+  "baseSourceSha": "2c2f3f2dceb3bd798df0f1e37e9930aeeae0f5d3",
+  "baseTree": "d8556046839d8bed4dfb041a86122bbec609a725",
+  "servedDigest": "90835cdcea70a503e0a4348d49a281b7292c8e1d7a891fbf4b0fbe881c498c58",
+  "servedFiles": 36,
+  "changedServedPaths": [
+    "site/graphics/one-flight.js"
+  ],
+  "sourceTests": 19,
+  "desktopResponsive": {
+    "receiptSha256": "3dda295fed3bd5b5a67c4379749b62438be1c16bf03324add26cc1e6e5dfed61",
+    "checks": 140,
+    "passed": 140,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "frames": 2371,
+    "liquidSteps": 2371,
+    "renderBuffer": [
+      1600,
+      900
+    ],
+    "quality": 1,
+    "systems": 7,
+    "submissionRateAtEnd": 56.41,
+    "displayedFps": null,
+    "browserClosed": true,
+    "uncaughtErrors": 0
+  },
+  "uhd": {
+    "receiptSha256": "f1c4d17ebda1a602622bcf8cfb49cc90f015cd077ec0a507352e36c750f61a21",
+    "checks": 49,
+    "passed": 49,
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 5070 (0x00002F04) Direct3D11 vs_5_0 ps_5_0, D3D11-32.0.16.1088)",
+    "frames": 2364,
+    "liquidSteps": 2364,
+    "renderBuffer": [
+      3840,
+      2160
+    ],
+    "quality": 1,
+    "systems": 7,
+    "submissionRateAtEnd": 56.5,
+    "displayedFps": null,
+    "browserClosed": true,
+    "uncaughtErrors": 0
+  },
+  "gpuReadbacks": [
+    {
+      "steps": 240,
+      "nonzero": 10895,
+      "max": 95,
+      "hash": 342634865,
+      "error": 0
+    },
+    {
+      "steps": 480,
+      "nonzero": 19775,
+      "max": 99,
+      "hash": 2540320880,
+      "error": 0
+    },
+    {
+      "steps": 720,
+      "nonzero": 23513,
+      "max": 102,
+      "hash": 997084055,
+      "error": 0
+    },
+    {
+      "steps": 960,
+      "nonzero": 23743,
+      "max": 99,
+      "hash": 186419395,
+      "error": 0
+    },
+    {
+      "steps": 1200,
+      "nonzero": 24332,
+      "max": 106,
+      "hash": 2008417098,
+      "error": 0
+    },
+    {
+      "steps": 1440,
+      "nonzero": 24507,
+      "max": 103,
+      "hash": 1483600865,
+      "error": 0
+    },
+    {
+      "steps": 1680,
+      "nonzero": 24678,
+      "max": 100,
+      "hash": 3030504759,
+      "error": 0
+    },
+    {
+      "steps": 1920,
+      "nonzero": 25169,
+      "max": 104,
+      "hash": 1273305445,
+      "error": 0
+    },
+    {
+      "steps": 2160,
+      "nonzero": 25355,
+      "max": 99,
+      "hash": 2527139216,
+      "error": 0
+    }
+  ],
+  "uhdSampledBuffers": [
+    {
+      "chapter": 1,
+      "width": 3840,
+      "height": 2160,
+      "submissionRate": 55.94
+    },
+    {
+      "chapter": 2,
+      "width": 3840,
+      "height": 2160,
+      "submissionRate": 56.47
+    },
+    {
+      "chapter": 3,
+      "width": 3840,
+      "height": 2160,
+      "submissionRate": 56.63
+    },
+    {
+      "chapter": 4,
+      "width": 3840,
+      "height": 2160,
+      "submissionRate": 56.43
+    },
+    {
+      "chapter": 5,
+      "width": 3840,
+      "height": 2160,
+      "submissionRate": 56.58
+    },
+    {
+      "chapter": 6,
+      "width": 3840,
+      "height": 2160,
+      "submissionRate": 56.64
+    },
+    {
+      "chapter": 7,
+      "width": 3840,
+      "height": 2160,
+      "submissionRate": 56.5
+    }
+  ],
+  "scopeNotes": [
+    "GPU RGBA8 previous-frame advection and creative dye injection; not validated Navier-Stokes, neural inference, generated frame amplification, physical display timing or GTX production admission",
+    "Native render buffer UHD; source artwork native 1672x941; independent asset rights remain unaccepted",
+    "Mobile responsiveness tested using emulation; no physical mobile GPU receipt"
+  ],
+  "publicRelease": false,
+  "productionAuthorized": false,
+  "hostedAcceptance": false,
+  "independentAcceptance": false,
+  "graphicsAdaptersAdmitted": 0,
+  "commandAdaptersAdmitted": 0,
+  "graphicsFoundationAccepted": 0
+}

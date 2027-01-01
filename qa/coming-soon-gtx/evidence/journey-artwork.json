@@ -1,0 +1,281 @@
+{
+  "purpose": "private QA only; not production admission",
+  "all_native_uhd": false,
+  "asset_ownership_independently_verified": false,
+  "assets": [
+    {
+      "asset": "arrival-hero",
+      "native_width": 1672,
+      "native_height": 941,
+      "original_sha256": "5169e4e531f9c9ff2c4e4175b2b2698ca94a18fc15b7fa27d8ebd9047c2927c9",
+      "origin": "AI-generated concept artwork 2027-01-01; not observational",
+      "independent_rights_and_creative_acceptance": false,
+      "wide": {
+        "path": "assets/journey/arrival-hero-wide.webp",
+        "sha256": "77c293f376eee85271e239a2de4834371e4c067f3bc8fe5f620056f280d0204d",
+        "bytes": 197992,
+        "width": 1672,
+        "height": 941
+      },
+      "portrait": {
+        "path": "assets/journey/arrival-hero-portrait.webp",
+        "sha256": "47bec97d6f903eae3d5a34e0b01cfd95fa987c04db7bdefebec4572b7b4566d0",
+        "bytes": 95798,
+        "width": 435,
+        "height": 941,
+        "crop": [
+          1100,
+          0,
+          1535,
+          941
+        ]
+      }
+    },
+    {
+      "asset": "scene-1",
+      "native_width": 1672,
+      "native_height": 941,
+      "original_sha256": "e1e760dc851e9663edeed28cea864a01473c4be834506b044c8bfbb5295f42f6",
+      "origin": "AI-generated concept artwork 2027-01-01; not observational",
+      "independent_rights_and_creative_acceptance": false,
+      "wide": {
+        "path": "assets/journey/scene-1-wide.webp",
+        "sha256": "5ebd994e65974d9addfaae043e884a66fec076fbbdf01eec9462cdb859cc7fb1",
+        "bytes": 338334,
+        "width": 1672,
+        "height": 941
+      },
+      "portrait": {
+        "path": "assets/journey/scene-1-portrait.webp",
+        "sha256": "e647b6b5e86dbf25c4b288c815fdc2b85c37e861023e6291255066c5c2169b1c",
+        "bytes": 127368,
+        "width": 435,
+        "height": 941,
+        "crop": [
+          1110,
+          0,
+          1545,
+          941
+        ]
+      }
+    },
+    {
+      "asset": "scene-2",
+      "native_width": 1672,
+      "native_height": 941,
+      "original_sha256": "2f6accdcb1f03f937dd267d8b0a660cdaffe1301275513354b747623ce0363fa",
+      "origin": "AI-generated concept artwork 2027-01-01; not observational",
+      "independent_rights_and_creative_acceptance": false,
+      "wide": {
+        "path": "assets/journey/scene-2-wide.webp",
+        "sha256": "df2c4e53864963362f07e08547f782db0233b08a374aa0ca9bbaf3ea06acbbdb",
+        "bytes": 238448,
+        "width": 1672,
+        "height": 941
+      },
+      "portrait": {
+        "path": "assets/journey/scene-2-portrait.webp",
+        "sha256": "f98de1e9420c626a5ce9ff5b9d461a81567387d2cd246e52e5bc5f4b2180f773",
+        "bytes": 73912,
+        "width": 435,
+        "height": 941,
+        "crop": [
+          1090,
+          0,
+          1525,
+          941
+        ]
+      }
+    },
+    {
+      "asset": "scene-3",
+      "native_width": 1672,
+      "native_height": 941,
+      "original_sha256": "dd565a22d9dd85c074808588132241e22784c1304981b5fce9c0ccbb2fcfb520",
+      "origin": "AI-generated concept artwork 2027-01-01; not observational",
+      "independent_rights_and_creative_acceptance": false,
+      "wide": {
+        "path": "assets/journey/scene-3-wide.webp",
+        "sha256": "42f9d43e184585f130aa95562e2ea0c5d80d10e8e1531e6c4b001a191876634e",
+        "bytes": 326412,
+        "width": 1672,
+        "height": 941
+      },
+      "portrait": {
+        "path": "assets/journey/scene-3-portrait.webp",
+        "sha256": "e0f20f71e129d50dce80693b21b23fd3fd0c1f6da023bca7b564d56a526705c2",
+        "bytes": 135124,
+        "width": 435,
+        "height": 941,
+        "crop": [
+          1060,
+          0,
+          1495,
+          941
+        ]
+      }
+    },
+    {
+      "asset": "scene-4",
+      "native_width": 1672,
+      "native_height": 941,
+      "original_sha256": "e1060071373aed32a6fcab3eefacbee0c631ec495907a6e0d00f7745fa23afda",
+      "origin": "AI-generated concept artwork 2027-01-01; not observational",
+      "independent_rights_and_creative_acceptance": false,
+      "wide": {
+        "path": "assets/journey/scene-4-wide.webp",
+        "sha256": "fcdd566b0fc2a0f43ae66055f29abb3e515a2c74953c28720f3d507e9410795b",
+        "bytes": 280666,
+        "width": 1672,
+        "height": 941
+      },
+      "portrait": {
+        "path": "assets/journey/scene-4-portrait.webp",
+        "sha256": "6ffc67ac5daf498f147954d721202585ecb72c586cd99868b8e3363a6a474c80",
+        "bytes": 91120,
+        "width": 435,
+        "height": 941,
+        "crop": [
+          1080,
+          0,
+          1515,
+          941
+        ]
+      }
+    },
+    {
+      "asset": "scene-5",
+      "native_width": 1672,
+      "native_height": 941,
+      "original_sha256": "8eb50ccd82cfb27e7e69282d1ca5345efb09ecf3f0af7987a7a9a0874b29608b",
+      "origin": "AI-generated concept artwork 2027-01-01; not observational",
+      "independent_rights_and_creative_acceptance": false,
+      "wide": {
+        "path": "assets/journey/scene-5-wide.webp",
+        "sha256": "2e0f4ff1027b461eb8fc3113758646dbf805368c2e9d712ebe104a7e91168e38",
+        "bytes": 283444,
+        "width": 1672,
+        "height": 941
+      },
+      "portrait": {
+        "path": "assets/journey/scene-5-portrait.webp",
+        "sha256": "83ff07b42b5bf9337755080e30c517a8ab796883a430c3e704bd243cde59a42b",
+        "bytes": 118948,
+        "width": 435,
+        "height": 941,
+        "crop": [
+          1060,
+          0,
+          1495,
+          941
+        ]
+      }
+    },
+    {
+      "asset": "scene-6",
+      "native_width": 1672,
+      "native_height": 941,
+      "original_sha256": "333175214801cd7b1478e50ee27446390e20912a333d2494f84203feafd961c8",
+      "origin": "AI-generated concept artwork 2027-01-01; not observational",
+      "independent_rights_and_creative_acceptance": false,
+      "wide": {
+        "path": "assets/journey/scene-6-wide.webp",
+        "sha256": "23db0226c0cb2de6c7b736eacd82ab316c0567c08ed8023197d4db3e87c8c77a",
+        "bytes": 252632,
+        "width": 1672,
+        "height": 941
+      },
+      "portrait": {
+        "path": "assets/journey/scene-6-portrait.webp",
+        "sha256": "eccd67494fd698d787bc25892a8d8d5d5a6623502052c5a9c1100ae7f4f82da9",
+        "bytes": 97858,
+        "width": 435,
+        "height": 941,
+        "crop": [
+          1090,
+          0,
+          1525,
+          941
+        ]
+      }
+    },
+    {
+      "asset": "scene-7",
+      "native_width": 1672,
+      "native_height": 941,
+      "original_sha256": "03137de4ca9d2870d384c03245f21f6ae8d2cb07fda3faf6353f763b3bba5cb7",
+      "origin": "AI-generated concept artwork 2027-01-01; not observational",
+      "independent_rights_and_creative_acceptance": false,
+      "wide": {
+        "path": "assets/journey/scene-7-wide.webp",
+        "sha256": "b246b0cc204ed25ab2d943cd2fb266868f8e6d7d90558e3bbda5aa1005ee8fa8",
+        "bytes": 169734,
+        "width": 1672,
+        "height": 941
+      },
+      "portrait": {
+        "path": "assets/journey/scene-7-portrait.webp",
+        "sha256": "ca952dc88f660d22d9914949c1919a9bd40d2696d55520c7071a2fdfea92c38c",
+        "bytes": 77106,
+        "width": 435,
+        "height": 941,
+        "crop": [
+          1085,
+          0,
+          1520,
+          941
+        ]
+      }
+    }
+  ],
+  "market_coverage": [
+    [
+      "consumer_personal_ai",
+      "education_learning",
+      "business_professional_services",
+      "creative_media",
+      "digital_commerce",
+      "travel_hospitality"
+    ],
+    [
+      "healthcare_providers",
+      "health_insurance",
+      "life_sciences_biotech",
+      "finance_banking",
+      "capital_markets",
+      "insurance_reinsurance",
+      "legal_compliance"
+    ],
+    [
+      "renewables_solar",
+      "utilities_grid_storage",
+      "oil_gas_nuclear",
+      "agriculture_food",
+      "water_waste_climate"
+    ],
+    [
+      "manufacturing_heavy_industry",
+      "mining_critical_materials",
+      "chemicals_advanced_materials",
+      "real_estate_construction",
+      "robotics_autonomy"
+    ],
+    [
+      "logistics_supply_chain",
+      "maritime_ports_shipping",
+      "aviation_airports",
+      "rail_transit_automotive"
+    ],
+    [
+      "telecom_digital_infrastructure",
+      "cybersecurity",
+      "government_public",
+      "defense_national_security"
+    ],
+    [
+      "science_research",
+      "space_aerospace"
+    ]
+  ],
+  "defense_national_security": "category only; non-operational and civilian resilience"
+}
