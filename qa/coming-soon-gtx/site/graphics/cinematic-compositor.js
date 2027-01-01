@@ -27,7 +27,8 @@ c*=mix(vec3(1.),cool,shadows*.58)*mix(vec3(1.),warm,highlights*.62);
 c=c/(1.+.075*max(0.,max(max(c.r,c.g),c.b)-.62));
 float grain=fract(sin(dot(uv*vec2(3840.,2160.),vec2(12.9898,78.233))+flight*19.19)*43758.5453)-.5;
 c+=grain*(.0065*clamp(1.-luminance,.2,1.));c*=1.+.025*cue;
-outColor=vec4(clamp(c,0.,1.),1.);}`;
+// Start on the same ungraded arrival still, then continuously grade the flight.
+c=mix(texture(scene,uv).rgb,c,smoothstep(0.,.045,flight));outColor=vec4(clamp(c,0.,1.),1.);}`;
 const starsVS=`#version 300 es
 precision highp float;uniform float flight;uniform float aspect;uniform float sizeScale;out vec3 tint;out float opacity;
 float h(float x){return fract(sin(x*123.731+81.731)*43758.5453);}

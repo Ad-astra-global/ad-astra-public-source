@@ -1,6 +1,6 @@
 {
-  "schema": "ad-astra/gtx-cinematic-private/v2",
-  "parentSourceSha": "2558995bdc6eda3e2b92975e67a668a783bee826",
+  "schema": "ad-astra/gtx-v10-horizon-private/v1",
+  "parentSourceSha": "b04737d63288e1d5fa79bafb1bd3ef0d5d108872",
   "sourceOnly": true,
   "publicRelease": false,
   "productionAuthorized": false,
@@ -10,6 +10,10 @@
   "displayedFps": null,
   "graphicsFoundationAccepted": 0,
   "graphicsAdaptersAdmitted": 0,
+  "commandAdaptersAdmitted": 0,
+  "visualEffectsAccepted": 0,
+  "v10ArchiveSha256": "da54e82ccd6edf99a76113fb0f77f794cdb0686398ab52e6ac6d0fc28e522f2e",
+  "v10ManifestSha256": "2a47ff24dfaa5e6a7b70e4d29a342705a16f92571383fe24fd3d9717ba43660f",
   "files": [
     {
       "path": "site/404.html",
@@ -17,9 +21,9 @@
       "sha256": "67206d7effcc45f819a80a3ab981f9cec0c7b9d12f636743cc59d2d725b391ae"
     },
     {
-      "path": "site/assets/arrival.webp",
-      "size": 205830,
-      "sha256": "904d4303d7b703998f11f5f8ebdf1312b1f527c290a498f6ab62bd69e993c3f7"
+      "path": "site/assets/arrival.png",
+      "size": 1740199,
+      "sha256": "c5997e1c6ae9c6ca4cc2f84d434c74e41e7096a569b1be4aa5f50458377b6d47"
     },
     {
       "path": "site/assets/cinematic/ai-cloud.jpg",
@@ -35,11 +39,6 @@
       "path": "site/assets/cinematic/ai-giant.jpg",
       "size": 633986,
       "sha256": "f13d898c1e1f031e092d1481a9c36c4ba8224c47b88606818fad9e810183a736"
-    },
-    {
-      "path": "site/assets/cinematic/ai-ground.jpg",
-      "size": 376175,
-      "sha256": "050e1c1cba56c5c66f5168868f04fe6328872bf017608a5c3d6fe8df7eeff15e"
     },
     {
       "path": "site/assets/cinematic/ai-orbit.jpg",
@@ -58,8 +57,8 @@
     },
     {
       "path": "site/coming-soon.js",
-      "size": 5305,
-      "sha256": "41f382c7c5c7db33779d0fc9adceb1e0684e1d90d2dbb4b72f0777efbeac2a56"
+      "size": 6081,
+      "sha256": "ebda2a820f8461c4256ab45b270ac1bb207e4498d4e12345db1a898bec46c264"
     },
     {
       "path": "site/fonts/BarlowCondensed_700Bold.ttf",
@@ -93,8 +92,8 @@
     },
     {
       "path": "site/graphics/cinematic-compositor.js",
-      "size": 7481,
-      "sha256": "5e6adb501adb3d3264399a4d81fddf3e66c3fe7a03619ce9956842c767ac4308"
+      "size": 7620,
+      "sha256": "a2b1365350ee6ec9139e36c3316ef45a6fa2fc6c8de117c062b33fa5961a74ed"
     },
     {
       "path": "site/graphics/gtx-runtime-contract.js",
@@ -103,13 +102,13 @@
     },
     {
       "path": "site/graphics/hardware-gate.js",
-      "size": 1550,
-      "sha256": "7f123ee355a1118d94f441f8ea2395032bdf23e2dee43aaac8082d1a182644c3"
+      "size": 2074,
+      "sha256": "0b1b08de65996752065fb841c0b4f57a2689845582d1ffb4886e6a6e8d2c29b0"
     },
     {
       "path": "site/graphics/one-flight.js",
-      "size": 24501,
-      "sha256": "930504c2abf235554ffd874d90b00cabf30638a6db2c92167d6f601afd48d9eb"
+      "size": 17367,
+      "sha256": "978f928f9c351c975b09fd348b5a27dd7d79ca35c50f00f2cfbfe4ffaa05a34b"
     },
     {
       "path": "site/graphics/realism-geometry.js",
@@ -127,19 +126,29 @@
       "sha256": "ef48be13ce098e746c72b5ab1a56722ce6b77b3e1a4345852306b22bf8efefad"
     },
     {
+      "path": "site/graphics/universal-field.js",
+      "size": 2086,
+      "sha256": "ce1b45bdf6e92b0f9257190e998ae44621eeadac80397eb58e7af6338911171a"
+    },
+    {
+      "path": "site/humanity-narrative.js",
+      "size": 1811,
+      "sha256": "1b7e622688ebc951275d3d02a353c6d00fe56e07aede18b54746e13dd7c2db76"
+    },
+    {
       "path": "site/index.html",
-      "size": 3654,
-      "sha256": "23ae9c740ecd4e5068cf704e433cdbcc8c6b43e1ac7f4824e365a47d63d2333f"
+      "size": 5683,
+      "sha256": "8b5bd66b4b2393b46d43cca544578af59f12821c70bc986778940e09fb151b24"
     },
     {
       "path": "site/style.css",
-      "size": 6042,
-      "sha256": "9785ffee532442a8d656042b80a6690ca7b4c35c5b5b0ad3213415d99732ba5b"
+      "size": 15351,
+      "sha256": "0b6f47c6f64048e2b4126c7db2bc6a38777ef7be5aa4e81b403252152f17211b"
     },
     {
       "path": "site/vercel.json",
-      "size": 1794,
-      "sha256": "6e552800207306d6970030fda2de8a52f998e751d7571782a6339a58a9af6fed"
+      "size": 1826,
+      "sha256": "b573be6c99a083031d8bdfca3e2873d2e414fc4e5a4e23d90aa4912043d9a175"
     }
   ]
 }

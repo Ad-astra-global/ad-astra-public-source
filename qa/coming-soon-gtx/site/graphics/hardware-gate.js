@@ -20,3 +20,8 @@ export function assertTrustedWebGL2(gl){
 export function explicitStart(event,ctx={active:globalThis.navigator?.userActivation?.isActive,secure:globalThis.isSecureContext,hidden:globalThis.document?.hidden,reduce:globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches,save:globalThis.navigator?.connection?.saveData}){
  return event?.isTrusted===true&&ctx.active===true&&ctx.secure===true&&!ctx.hidden&&!ctx.reduce&&!ctx.save;
 }
+
+// A distinct trusted gesture, only for this in-memory page session. No OS setting is altered.
+export function explicitSessionMotionConsent(event,ctx={active:globalThis.navigator?.userActivation?.isActive,secure:globalThis.isSecureContext,hidden:globalThis.document?.hidden,reduce:globalThis.matchMedia?.('(prefers-reduced-motion: reduce)').matches,save:globalThis.navigator?.connection?.saveData}){
+ return event?.isTrusted===true&&ctx.active===true&&ctx.secure===true&&ctx.hidden===false&&ctx.reduce===true&&!ctx.save;
+}
